@@ -5,8 +5,39 @@
   const escapeHtml = value => String(value ?? '').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#039;');
   const setText = (id,value) => { $(id).textContent = value; };
   const vectorMarkup = (...args) => window.GlyphUI.vectorMarkup(...args);
+  const target500Ids = new Set(window.SEAL_LIBRARY?.sets?.['500'] || []);
+  const first167Ids = new Set(Object.keys(window.MANUAL_167_ASSETS || {}).slice(0, 167));
+  const compactStoryIds = new Set([...target500Ids, ...first167Ids]);
+  function compactLegacyStoryText(value, mark, field, enabled) {
+    if (!enabled || !value) return value;
+    let text = String(value);
+    const quotedMark = `「${mark}」`;
+    if (text.startsWith(quotedMark)) {
+      text = text.slice(quotedMark.length);
+      if (field === 'headline' && text.startsWith('就是')) text = text.slice(2);
+      if (field === 'original' && text.startsWith('的')) text = text.slice(1);
+    } else if (text.startsWith(mark)) {
+      text = text.slice(mark.length);
+      if (field === 'headline' && text.startsWith('就是')) text = text.slice(2);
+    }
+    text = text.replace(/^[，、：:；;]\s*/, '');
+    if (field === 'headline') {
+      if (mark === '三' && text === '横排排坐。') text = '横画排排坐，正好是三画。';
+      text = text.replace(/^字画/, '画');
+      for (const ending of [`，就是${quotedMark}。`, `，就是${mark}。`]) {
+        if (text.endsWith(ending)) text = `${text.slice(0, -ending.length)}。`;
+      }
+    }
+    return text;
+  }
   function renderRecord(glyph, glyphs, onSelect) {
     const story = window.GLYPH_STORIES?.[glyph.id] || window.GLYPH_STORIES?.[glyph.mark] || {};
+    const compactStoryExperiment = target500Ids.has(glyph.id);
+    const compactLegacyStory = compactStoryIds.has(glyph.id);
+    $('#evolutionSection').hidden = compactStoryExperiment;
+    $('#sourceNote').hidden = compactStoryExperiment;
+    $('.story-type').hidden = compactStoryExperiment;
+    $('#glyphSource').hidden = compactStoryExperiment;
     setText('#glyphTitle', glyph.title);
     setText('#glyphSource', `${glyph.source.collection} · ${glyph.source.section.replace(/^說文‧/, '')}`);
     const description = story.structure_desc || glyph.structure_desc || '';
@@ -14,8 +45,12 @@
     const meaningExtend = story.meaning_extend || glyph.meaning_extend || '';
     const formation = description.match(/形声字|会意字|象形字|指事字|独体字/)?.[0] || '字形观察';
     setText('#formationType', formation);
-    setText('#storyHeadline', story.headline || (originalMeaning ? `「${glyph.mark}」的来处。` : '故事待补。'));
-    $('#glyphOriginalMeaning').innerHTML = originalMeaning ? `${xz(originalMeaning)}` : '释读资料正在整理。';
+    const fallbackHeadline = compactLegacyStory ? '' : (originalMeaning ? `「${glyph.mark}」的来处。` : '故事待补。');
+    const headline = compactLegacyStoryText(story.headline || fallbackHeadline, glyph.mark, 'headline', compactLegacyStory);
+    const compactMeaning = compactLegacyStoryText(originalMeaning, glyph.mark, 'original', compactLegacyStory);
+    setText('#storyHeadline', headline);
+    $('#storyHeadline').hidden = !headline;
+    $('#glyphOriginalMeaning').innerHTML = compactMeaning ? `${xz(compactMeaning)}` : '释读资料正在整理。';
     $('#glyphMeaningExtendBlock').hidden = !meaningExtend;
     $('#glyphMeaningExtend').innerHTML = xz(meaningExtend);
     $('#structureDesc').innerHTML = description ? xz(description) : '构形资料待补。';
@@ -26,7 +61,12 @@
       const card = document.createElement(target ? 'button' : 'div');
       card.className = `component-card${target ? '' : ' component-static'}`;
       if (target) { card.type = 'button'; card.setAttribute('aria-label', `探索部件 ${part.name}`); card.addEventListener('click', () => onSelect(target.id)); }
-      card.innerHTML = `<span class="component-name">${window.renderXiaozhuanChar(part.name)}</span><span class="component-copy"><strong>${escapeHtml(part.name)} · ${escapeHtml(part.kind || '构件')}</strong>${part.comment ? `<p>${xz(part.comment)}</p>` : ''}</span>`;
+      if (target500Ids.has(glyph.id)) {
+        card.classList.add('component-minimal');
+        card.innerHTML = `<span class="component-minimal-art"><span class="component-name">${window.renderXiaozhuanChar(part.name)}</span><span class="component-label">${escapeHtml(part.name)}</span></span>`;
+      } else {
+        card.innerHTML = `<span class="component-name">${window.renderXiaozhuanChar(part.name)}</span><span class="component-copy"><strong>${escapeHtml(part.name)} · ${escapeHtml(part.kind || '构件')}</strong>${part.comment ? `<p>${xz(part.comment)}</p>` : ''}</span>`;
+      }
       components.append(card);
     }
     const milestones = story.timeline?.length ? story.timeline : [

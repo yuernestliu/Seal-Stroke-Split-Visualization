@@ -70,6 +70,13 @@ body.template-focus-active .stage-art { transform:scale(1.34); }
 .component-copy { min-width:0; }
 .component-copy strong { color:#7c7c65; font-size:11px; font-weight:400; }
 .component-copy p { color:#96917c; font-size:10px; line-height:1.6; margin:5px 0 0; }
+.component-card.component-minimal { flex-direction:column; align-items:center; justify-content:center; gap:0; padding:3px 0; }
+.component-minimal-art { position:relative; display:inline-flex; width:58px; height:58px; align-items:center; justify-content:center; }
+.component-minimal-art .component-name { width:100%; height:100%; min-width:0; display:flex; align-items:center; justify-content:center; }
+.component-minimal-art .component-name img { max-width:42px; max-height:48px; }
+.component-label { position:absolute; right:0; bottom:0; color:#7c7c65; font-size:11px; line-height:1; }
+.component-card.component-minimal:hover .component-name { transform:none; }
+.component-card.component-minimal:hover .component-minimal-art { transform:translateY(-3px); }
 .evolution-list { display:flex; justify-content:space-around; align-items:center; gap:15px; padding-top:18px; }
 .evolution-item { flex:1; min-width:0; text-align:center; }
 .evolution-image { display:flex; align-items:center; justify-content:center; height:56px; font:46px var(--serif); color:#49523f; }
