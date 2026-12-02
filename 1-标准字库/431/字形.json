@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "draft-2",
+  "id": 431,
+  "character": "京",
+  "sealMark": "京",
+  "mappingStatus": "exact",
+  "original": {
+    "file": "原图.png",
+    "source": "字库/原始字形/06764_京_Z_說文‧京部.png"
+  },
+  "vector": {
+    "file": "字形.svg",
+    "source": "字库/处理结果-334-500/06764_京_Z_說文‧京部/site-solid.svg",
+    "viewBox": [
+      0,
+      0,
+      55,
+      80
+    ],
+    "status": "candidate_needs_review"
+  },
+  "sourceGlyphId": "06764_京_Z_說文‧京部",
+  "outline": null,
+  "processing": {
+    "centerlineParameters": "字库/处理结果-334-500/06764_京_Z_說文‧京部/parameters.json",
+    "labelMap": "字库/处理结果-334-500/06764_京_Z_說文‧京部/stroke-label.png",
+    "batchParameters": "字库/处理结果-334-500/06764_京_Z_說文‧京部/parameters.json",
+    "batchReview": "字库/处理结果-334-500/06764_京_Z_說文‧京部/review.json",
+    "batchOutlineFile": "字库/处理结果-334-500/06764_京_Z_說文‧京部/outline.svg",
+    "split": {
+      "source": "字库/处理结果-334-500/06764_京_Z_說文‧京部/skeleton.json",
+      "displayOrder": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "basis": "manual_label_order",
+      "writingOrder": null,
+      "review": "字库/处理结果-334-500/06764_京_Z_說文‧京部/review.json"
+    }
+  }
+}

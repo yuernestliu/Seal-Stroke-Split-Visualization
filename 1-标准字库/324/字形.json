@@ -1,0 +1,41 @@
+{
+  "schemaVersion": "draft-2",
+  "id": 324,
+  "character": "交",
+  "sealMark": "交",
+  "mappingStatus": "exact",
+  "original": {
+    "file": "原图.png",
+    "source": "字库/原始字形/06756_交_Z_說文‧交部.png"
+  },
+  "vector": {
+    "file": "字形.svg",
+    "source": "data/cleaned-glyphs/06756_交_Z_說文‧交部.json",
+    "viewBox": [
+      -3,
+      -3,
+      55,
+      86
+    ],
+    "status": "display_checked"
+  },
+  "sourceGlyphId": "06756_交_Z_說文‧交部",
+  "outline": null,
+  "processing": {
+    "centerlineMethod": "centerline-quadratic-v1",
+    "centerlineParameters": "data/cleaned-glyphs/06756_交_Z_說文‧交部.json",
+    "split": {
+      "source": "data/cleaned-glyphs/06756_交_Z_說文‧交部.json",
+      "displayOrder": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "basis": "source_segment_order",
+      "writingOrder": null,
+      "review": "data/cleaned-glyphs/06756_交_Z_說文‧交部.json"
+    }
+  }
+}

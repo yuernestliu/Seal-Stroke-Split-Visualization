@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "draft-2",
+  "id": 478,
+  "character": "布",
+  "sealMark": "布",
+  "mappingStatus": "exact",
+  "original": {
+    "file": "原图.png",
+    "source": "字库/原始字形/10691_布_Z_說文‧巾部.png"
+  },
+  "vector": {
+    "file": "字形.svg",
+    "source": "字库/处理结果-334-500/10691_布_Z_說文‧巾部/site-solid.svg",
+    "viewBox": [
+      0,
+      0,
+      50,
+      80
+    ],
+    "status": "candidate_needs_review"
+  },
+  "sourceGlyphId": "10691_布_Z_說文‧巾部",
+  "outline": null,
+  "processing": {
+    "centerlineParameters": "字库/处理结果-334-500/10691_布_Z_說文‧巾部/parameters.json",
+    "labelMap": "字库/处理结果-334-500/10691_布_Z_說文‧巾部/stroke-label.png",
+    "batchParameters": "字库/处理结果-334-500/10691_布_Z_說文‧巾部/parameters.json",
+    "batchReview": "字库/处理结果-334-500/10691_布_Z_說文‧巾部/review.json",
+    "batchOutlineFile": "字库/处理结果-334-500/10691_布_Z_說文‧巾部/outline.svg",
+    "split": {
+      "source": "字库/处理结果-334-500/10691_布_Z_說文‧巾部/skeleton.json",
+      "displayOrder": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "basis": "manual_label_order",
+      "writingOrder": null,
+      "review": "字库/处理结果-334-500/10691_布_Z_說文‧巾部/review.json"
+    }
+  }
+}

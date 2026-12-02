@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "draft-2",
+  "id": 101,
+  "character": "化",
+  "sealMark": "化",
+  "mappingStatus": "exact",
+  "original": {
+    "file": "原图.png",
+    "source": "字库/原始字形/07894_化_Z_說文‧𠤎部.png"
+  },
+  "vector": {
+    "file": "字形.svg",
+    "source": "字库/处理结果-current-167/07894_化_Z_說文‧𠤎部/site-solid.svg",
+    "viewBox": [
+      0,
+      0,
+      53,
+      80
+    ],
+    "status": "candidate_needs_review"
+  },
+  "sourceGlyphId": "07894_化_Z_說文‧𠤎部",
+  "outline": {
+    "file": "outline.svg",
+    "source": "字库/处理结果-current-167/07894_化_Z_說文‧𠤎部/outline.svg",
+    "kind": "filled_outline"
+  },
+  "processing": {
+    "centerlineParameters": "字库/处理结果-current-167/07894_化_Z_說文‧𠤎部/current-parameters.json",
+    "labelMap": "字库/处理结果-current-167/07894_化_Z_說文‧𠤎部/stroke-label.png",
+    "batchParameters": "字库/处理结果-current-167/07894_化_Z_說文‧𠤎部/parameters.json",
+    "batchReview": "字库/处理结果-current-167/07894_化_Z_說文‧𠤎部/review.json",
+    "split": {
+      "source": "字库/处理结果-current-167/07894_化_Z_說文‧𠤎部/current-skeleton.json",
+      "displayOrder": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "basis": "manual_label_order",
+      "writingOrder": null,
+      "review": "字库/处理结果-current-167/07894_化_Z_說文‧𠤎部/current-review.json"
+    }
+  }
+}

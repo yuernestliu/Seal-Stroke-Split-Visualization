@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "draft-2",
+  "id": 214,
+  "character": "物",
+  "sealMark": "物",
+  "mappingStatus": "exact",
+  "original": {
+    "file": "原图.png",
+    "source": "字库/原始字形/15913_物_Z_說文‧牛部.png"
+  },
+  "vector": {
+    "file": "字形.svg",
+    "source": "data/cleaned-glyphs/15913_物_Z_說文‧牛部.json",
+    "viewBox": [
+      -3,
+      -3,
+      64,
+      86
+    ],
+    "status": "display_checked"
+  },
+  "sourceGlyphId": "15913_物_Z_說文‧牛部",
+  "outline": null,
+  "processing": {
+    "centerlineMethod": "centerline-quadratic-v1",
+    "centerlineParameters": "data/cleaned-glyphs/15913_物_Z_說文‧牛部.json",
+    "split": {
+      "source": "data/cleaned-glyphs/15913_物_Z_說文‧牛部.json",
+      "displayOrder": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "basis": "source_segment_order",
+      "writingOrder": null,
+      "review": "data/cleaned-glyphs/15913_物_Z_說文‧牛部.json"
+    }
+  }
+}

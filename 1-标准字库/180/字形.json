@@ -1,0 +1,39 @@
+{
+  "schemaVersion": "draft-2",
+  "id": 180,
+  "character": "气",
+  "sealMark": "气",
+  "mappingStatus": "exact",
+  "original": {
+    "file": "原图.png",
+    "source": "字库/原始字形/14292_气_Z_說文‧气部.png"
+  },
+  "vector": {
+    "file": "字形.svg",
+    "source": "data/cleaned-glyphs/14292_气_Z_說文‧气部.json",
+    "viewBox": [
+      -3,
+      -3,
+      42,
+      86
+    ],
+    "status": "display_checked"
+  },
+  "sourceGlyphId": "14292_气_Z_說文‧气部",
+  "outline": null,
+  "processing": {
+    "centerlineMethod": "centerline-quadratic-v1",
+    "centerlineParameters": "data/cleaned-glyphs/14292_气_Z_說文‧气部.json",
+    "split": {
+      "source": "data/cleaned-glyphs/14292_气_Z_說文‧气部.json",
+      "displayOrder": [
+        "1",
+        "2",
+        "3"
+      ],
+      "basis": "source_segment_order",
+      "writingOrder": null,
+      "review": "data/cleaned-glyphs/14292_气_Z_說文‧气部.json"
+    }
+  }
+}

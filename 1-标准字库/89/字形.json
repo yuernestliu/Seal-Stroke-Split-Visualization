@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "draft-2",
+  "id": 89,
+  "character": "很",
+  "sealMark": "很",
+  "mappingStatus": "exact",
+  "original": {
+    "file": "原图.png",
+    "source": "字库/原始字形/11080_很_Z_說文‧彳部.png"
+  },
+  "vector": {
+    "file": "字形.svg",
+    "source": "字库/处理结果-current-167/11080_很_Z_說文‧彳部/site-solid.svg",
+    "viewBox": [
+      0,
+      0,
+      55,
+      80
+    ],
+    "status": "candidate_needs_review"
+  },
+  "sourceGlyphId": "11080_很_Z_說文‧彳部",
+  "outline": {
+    "file": "outline.svg",
+    "source": "字库/处理结果-current-167/11080_很_Z_說文‧彳部/outline.svg",
+    "kind": "filled_outline"
+  },
+  "processing": {
+    "centerlineParameters": "字库/处理结果-current-167/11080_很_Z_說文‧彳部/current-parameters.json",
+    "labelMap": "字库/处理结果-current-167/11080_很_Z_說文‧彳部/stroke-label.png",
+    "batchParameters": "字库/处理结果-current-167/11080_很_Z_說文‧彳部/parameters.json",
+    "batchReview": "字库/处理结果-current-167/11080_很_Z_說文‧彳部/review.json",
+    "split": {
+      "source": "字库/处理结果-current-167/11080_很_Z_說文‧彳部/current-skeleton.json",
+      "displayOrder": [
+        "S1",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S9",
+        "S10"
+      ],
+      "basis": "manual_label_order",
+      "writingOrder": null,
+      "review": "字库/处理结果-current-167/11080_很_Z_說文‧彳部/current-review.json"
+    }
+  }
+}

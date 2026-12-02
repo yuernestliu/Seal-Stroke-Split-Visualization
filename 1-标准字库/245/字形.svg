@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-3 -3 64 86" fill="none">
+  <path d="M4 29 Q9.9 24.98 10.9 22.99 Q11.9 21 11.9 18.5 Q11.9 16 9 8" stroke="#eadfbb" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" data-stroke-id="1" />
+  <path d="M10 74 Q8.1 61 8.05 55.5 Q8 50 8.05 46.55 Q8.1 43.1 10 33" stroke="#eadfbb" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" data-stroke-id="2" />
+  <path d="M26 7 Q27.9 14.1 27.89 17.55 Q27.88 21 26.44 22.82 Q25 24.65 20 26" stroke="#eadfbb" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" data-stroke-id="3" />
+  <path d="M21 76 Q18.1 68.9 17.06 63.45 Q16.02 58 16.06 50.5 Q16.1 43 18 31 Q19.9 19 19.95 16.5 Q20 14 19.33 10.5 Q18.67 7 16 2" stroke="#eadfbb" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" data-stroke-id="4" />
+  <path d="M25 35 Q24.02 38 24.06 46.5 Q24.1 55 28 70" stroke="#eadfbb" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" data-stroke-id="5" />
+  <path d="M42 29 Q49 29.1 50.94 29.93 Q52.88 30.77 53.43 31.89 Q53.98 33.02 53.6 34.95 Q53.22 36.89 51.11 37.89 Q49 38.9 43.01 38.77 Q37.02 38.65 35.63 37.32 Q34.25 35.98 33.63 33.49 Q33 31 33.18 28.51 Q33.35 26.02 34.35 24.63 Q35.35 23.25 37.67 22.18 Q40 21.1 45.49 20.83 Q50.98 20.55 51.93 19.27 Q52.88 18 52.88 16 Q52.88 14 52.38 13.05 Q51.88 12.1 50.44 11.23 Q49 10.35 45 10.13 Q41 9.9 39.51 9.27 Q38.02 8.65 36.9 7.32 Q35.78 6 35 3" stroke="#eadfbb" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" data-stroke-id="6" />
+  <path d="M37 45 Q36.02 51 36.18 57.5 Q36.35 64 37.72 66.11 Q39.1 68.22 41.55 68.61 Q44 69 46.5 68.82 Q49 68.65 49.94 68.15 Q50.89 67.65 51.43 66.82 Q51.98 65.98 52.44 64.49 Q52.9 63 53.35 57.5 Q53.8 52 53 45" stroke="#eadfbb" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" data-stroke-id="7" />
+  <path d="M52 52 L38 52" stroke="#eadfbb" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" data-stroke-id="8" />
+</svg>

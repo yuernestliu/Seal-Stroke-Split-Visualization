@@ -1,0 +1,51 @@
+{
+  "schemaVersion": "draft-2",
+  "id": 163,
+  "character": "提",
+  "sealMark": "提",
+  "mappingStatus": "exact",
+  "original": {
+    "file": "原图.png",
+    "source": "字库/原始字形/12176_提_Z_說文‧手部.png"
+  },
+  "vector": {
+    "file": "字形.svg",
+    "source": "字库/处理结果-current-167/12176_提_Z_說文‧手部/site-solid.svg",
+    "viewBox": [
+      0,
+      0,
+      63,
+      80
+    ],
+    "status": "candidate_needs_review"
+  },
+  "sourceGlyphId": "12176_提_Z_說文‧手部",
+  "outline": {
+    "file": "outline.svg",
+    "source": "字库/处理结果-current-167/12176_提_Z_說文‧手部/outline.svg",
+    "kind": "filled_outline"
+  },
+  "processing": {
+    "centerlineParameters": "字库/处理结果-current-167/12176_提_Z_說文‧手部/current-parameters.json",
+    "labelMap": "字库/处理结果-current-167/12176_提_Z_說文‧手部/stroke-label.png",
+    "batchParameters": "字库/处理结果-current-167/12176_提_Z_說文‧手部/parameters.json",
+    "batchReview": "字库/处理结果-current-167/12176_提_Z_說文‧手部/review.json",
+    "split": {
+      "source": "字库/处理结果-current-167/12176_提_Z_說文‧手部/current-skeleton.json",
+      "displayOrder": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9"
+      ],
+      "basis": "manual_label_order",
+      "writingOrder": null,
+      "review": "字库/处理结果-current-167/12176_提_Z_說文‧手部/current-review.json"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "schemaVersion": "draft-2",
+  "id": 401,
+  "character": "精",
+  "sealMark": "精",
+  "mappingStatus": "exact",
+  "original": {
+    "file": "原图.png",
+    "source": "字库/原始字形/18558_精_Z_說文‧米部.png"
+  },
+  "vector": {
+    "file": "字形.svg",
+    "source": "字库/处理结果-334-500/18558_精_Z_說文‧米部/site-solid.svg",
+    "viewBox": [
+      0,
+      0,
+      58,
+      80
+    ],
+    "status": "candidate_needs_review"
+  },
+  "sourceGlyphId": "18558_精_Z_說文‧米部",
+  "outline": null,
+  "processing": {
+    "centerlineParameters": "字库/处理结果-334-500/18558_精_Z_說文‧米部/parameters.json",
+    "labelMap": "字库/处理结果-334-500/18558_精_Z_說文‧米部/stroke-label.png",
+    "batchParameters": "字库/处理结果-334-500/18558_精_Z_說文‧米部/parameters.json",
+    "batchReview": "字库/处理结果-334-500/18558_精_Z_說文‧米部/review.json",
+    "batchOutlineFile": "字库/处理结果-334-500/18558_精_Z_說文‧米部/outline.svg",
+    "split": {
+      "source": "字库/处理结果-334-500/18558_精_Z_說文‧米部/skeleton.json",
+      "displayOrder": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14"
+      ],
+      "basis": "manual_label_order",
+      "writingOrder": null,
+      "review": "字库/处理结果-334-500/18558_精_Z_說文‧米部/review.json"
+    }
+  }
+}

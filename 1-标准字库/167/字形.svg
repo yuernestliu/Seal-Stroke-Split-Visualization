@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-3 -3 50 86" fill="none">
+  <path d="M25 76 Q21.11 63.9 21.73 60.95 Q22.35 58 23.3 56.17 Q24.25 54.33 29.95 47 Q35.65 39.67 36.66 36.83 Q37.66 34 38.32 30.5 Q38.98 27 38.94 22.5 Q38.9 18 38.07 15 Q37.23 12 35.24 8.88 Q33.25 5.77 30.96 4.05 Q28.66 2.34 25.83 1.72 Q23 1.1 20.67 1.22 Q18.34 1.34 14.66 3.72 Q10.98 6.1 8.66 9.05 Q6.34 12 4.72 18 Q3.1 24 3.1 27.45 Q3.1 30.9 4.72 36.45 Q6.33 42 11 51" stroke="#eadfbb" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" data-stroke-id="1" />
+  <path d="M34 39 Q22 35.1 18 34.56 Q14 34.02 6 34" stroke="#eadfbb" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" data-stroke-id="2" />
+  <path d="M15 18 Q19 17.1 30 20" stroke="#eadfbb" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" data-stroke-id="3" />
+</svg>

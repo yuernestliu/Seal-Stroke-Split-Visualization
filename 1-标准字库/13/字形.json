@@ -1,0 +1,45 @@
+{
+  "schemaVersion": "draft-2",
+  "id": 13,
+  "character": "大",
+  "sealMark": "大",
+  "mappingStatus": "exact",
+  "original": {
+    "file": "原图.png",
+    "source": "字库/原始字形/09447_大_Z_說文‧大部.png"
+  },
+  "vector": {
+    "file": "字形.svg",
+    "source": "字库/处理结果-current-167/09447_大_Z_說文‧大部/site-solid.svg",
+    "viewBox": [
+      0,
+      0,
+      59,
+      80
+    ],
+    "status": "candidate_needs_review"
+  },
+  "sourceGlyphId": "09447_大_Z_說文‧大部",
+  "outline": {
+    "file": "outline.svg",
+    "source": "字库/处理结果-current-167/09447_大_Z_說文‧大部/outline.svg",
+    "kind": "filled_outline"
+  },
+  "processing": {
+    "centerlineParameters": "字库/处理结果-current-167/09447_大_Z_說文‧大部/current-parameters.json",
+    "labelMap": "字库/处理结果-current-167/09447_大_Z_說文‧大部/stroke-label.png",
+    "batchParameters": "字库/处理结果-current-167/09447_大_Z_說文‧大部/parameters.json",
+    "batchReview": "字库/处理结果-current-167/09447_大_Z_說文‧大部/review.json",
+    "split": {
+      "source": "字库/处理结果-current-167/09447_大_Z_說文‧大部/current-skeleton.json",
+      "displayOrder": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "basis": "manual_label_order",
+      "writingOrder": null,
+      "review": "字库/处理结果-current-167/09447_大_Z_說文‧大部/current-review.json"
+    }
+  }
+}

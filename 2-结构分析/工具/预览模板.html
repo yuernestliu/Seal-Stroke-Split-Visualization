@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>小篆 · 字形结构</title>
+<style>
+*{box-sizing:border-box}
+:root{--paper:#f5f0e5;--ink:#263e38;--muted:#536660;--rule:#c8cebe;--accent:#a64935;--serif:"Songti SC","Noto Serif CJK SC",STSong,serif;--sans:"PingFang SC","Microsoft YaHei",sans-serif}
+body{margin:0;background:var(--paper);color:var(--ink);font:14px var(--sans)}
+main{max-width:1320px;margin:auto;padding:36px clamp(16px,4vw,46px) 56px}
+h1,h2{font:600 38px/1.2 var(--serif);margin:0 0 12px}
+h2{font-size:23px} h3,p,figure{margin:0} p{line-height:1.6}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+input,select,button{border:1px solid var(--rule);background:#fcf9f1;border-radius:6px;padding:8px 10px}
+[hidden]{display:none!important}
+.counts{display:flex;flex-wrap:wrap;gap:6px 19px;margin:16px 0;color:var(--muted)}
+.counts strong{color:var(--accent);font:600 17px var(--serif)}
+.mode{display:flex;gap:8px;border-block:1px solid var(--rule);padding:12px 0;margin-bottom:18px}
+[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:white}
+.layout{display:grid;grid-template-columns:205px minmax(0,1fr);gap:22px}
+.glyph-search{width:100%;margin-bottom:8px}
+.glyph-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;max-height:62vh;overflow:auto;padding:2px}
+.glyph-list button{display:flex;align-items:center;justify-content:space-between;gap:3px;padding-inline:6px;text-align:left}
+.glyph-list .glyph-id{font-size:12px;font-variant-numeric:tabular-nums}
+.surface{background:#fcf9f1;border:1px solid var(--rule);border-radius:10px;padding:18px}
+.drawings{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:13px 0}
+.drawings figure{min-width:0;display:grid;grid-template-rows:140px auto;gap:9px;padding:13px 8px;border:1px solid #dce1d5;border-radius:7px;text-align:center;background:#f5f0e5}
+.drawings figure:first-child{background:#eaf0e8;border-color:#b7c9b9}
+.drawings svg,.drawings img{height:100%;width:100%;object-fit:contain}
+.drawings #original{image-rendering:crisp-edges;image-rendering:pixelated}
+.drawings figcaption,.summary{font-size:13px;color:var(--muted)}
+.meta{margin:7px 0 14px}
+.table-wrap{overflow:auto;margin-top:13px}
+table{width:100%;border-collapse:collapse;white-space:nowrap;font-variant-numeric:tabular-nums}
+th,td{padding:6px 8px;border-bottom:1px solid var(--rule);text-align:left}
+td button{padding:4px 7px}
+.prototype-cell.is-match{background:#deead8;color:#274737;font-weight:600}
+.standard-stroke.is-match{stroke:#a64631}
+details{margin-top:18px;color:var(--muted)}
+summary{cursor:pointer}
+.distribution{display:grid;grid-template-columns:repeat(auto-fit,minmax(115px,1fr));gap:6px 14px;margin:10px 0}
+.distribution div{display:flex;justify-content:space-between;border-bottom:1px solid var(--rule);padding:3px 0}
+.categories,.shapes,.occurrences{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:8px;margin:10px 0}
+.categories{grid-template-columns:repeat(auto-fill,minmax(132px,1fr));margin-bottom:18px}
+.category,.shape,.occurrence{display:grid;justify-items:center;align-content:center;gap:4px;font-size:12px}
+.category{min-height:108px;padding:9px 8px}
+.category strong{font-size:15px}
+.shape svg,.category svg,.occurrence svg{height:45px;width:64px}
+.category[aria-expanded=true],.shape[aria-expanded=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.uses{margin-top:12px}
+@media(max-width:930px){.drawings{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:680px){
+ main{padding-top:25px} h1{font-size:31px}
+ .layout{grid-template-columns:1fr;gap:12px}
+ .glyph-list{max-height:126px}
+ .surface{padding:12px} .drawings figure{grid-template-rows:105px auto;padding:8px}
+}
+</style>
+</head>
+<body>
+<main>
+  <h1>小篆字形结构</h1>
+  <p class="counts" id="counts"></p>
+  <div class="mode" role="group" aria-label="查看方式">
+    <button id="glyphMode" type="button" aria-pressed="true">逐字查看</button>
+    <button id="shapeMode" type="button" aria-pressed="false">笔画原型</button>
+  </div>
+  <section id="glyphs" class="layout" aria-label="逐字结构">
+    <div><input type="search" id="glyphSearch" class="glyph-search" aria-label="搜索字或编号" placeholder="搜索字或编号"><div id="glyphList" class="glyph-list"></div></div>
+    <article class="surface">
+      <h2 id="glyphHeading"></h2>
+      <p id="glyphMeta" class="summary meta"></p>
+      <div class="drawings">
+        <figure><div id="standardized"></div><figcaption>标准化字形</figcaption></figure>
+        <figure><img id="outline" alt=""><figcaption>原批次填充轮廓</figcaption></figure>
+        <figure><div id="reconstruction"></div><figcaption>现行中心线重建</figcaption></figure>
+        <figure><img id="original" alt=""><figcaption>原始像素</figcaption></figure>
+      </div>
+      <p id="coverage" class="summary"></p>
+      <p id="version" class="summary"></p>
+      <div class="table-wrap"><table aria-label="笔段位置、缩放与归类">
+        <thead><tr><th scope="col">笔段</th><th scope="col">共享原型</th><th scope="col">锚点 X / Y</th><th scope="col">缩放 X / Y</th><th scope="col">旋转</th></tr></thead>
+        <tbody id="placements"></tbody>
+      </table></div>
+      <p id="pilotRule" class="summary meta"></p>
+      <details><summary>各笔段数对应的字数</summary><div id="distribution" class="distribution"></div></details>
+    </article>
+  </section>
+  <section id="shapes" aria-label="笔画原型" hidden>
+    <div id="categories" class="categories" aria-label="笔画类别"></div>
+    <section id="samplePanel" class="surface" aria-labelledby="sampleTitle" hidden>
+      <h2 id="sampleTitle"></h2>
+      <p class="summary" id="sampleSummary"></p>
+      <div id="shapeList" class="shapes"></div>
+      <button id="moreSamples" type="button" hidden>再看一些样本</button>
+      <div id="uses" class="uses" hidden></div>
+    </section>
+  </section>
+</main>
+<script id="analysisData" type="application/json">{{ANALYSIS_DATA}}</script>
+<script>
+(() => {
+  const $ = id => document.getElementById(id);
+  const [data,library] = JSON.parse($('analysisData').textContent);
+  const byId = new Map(library.shapes.map(s => [s.id,s]));
+  const sharedById = new Map(library.sharedTemplates.map(shape => [shape.id,shape]));
+  const categories = new Map(library.sharedTemplates.map(template => [template.label,{template,samples:new Map()}]));
+  const colors = ['#304e47','#a64631','#40748c','#93593c','#684f7b','#6d7444'];
+  let selected = data.glyphs[0];
+  let activeFamily = null;
+  let selectedSample = null;
+  const samplePageSize = 48;
+  let sampleCount = 0;
+  const create = (tag,text) => {const node = document.createElement(tag); if (text) node.textContent = text; return node;};
+  function svg(tag,attributes) {
+    const node = document.createElementNS('http://www.w3.org/2000/svg',tag);
+    for (const [key,value] of Object.entries(attributes)) node.setAttribute(key,value);
+    return node;
+  }
+  function pathData(commands,transform) {
+    return commands.map(([op,...values]) => {
+      const points = [];
+      for (let i = 0; i < values.length; i += 2) points.push(...transform(values[i],values[i+1]));
+      return op + ' ' + points.join(' ');
+    }).join(' ');
+  }
+  for (const glyph of data.glyphs) {
+    for (const stroke of glyph.strokes) {
+      const family = stroke.standard.family;
+      if (!categories.has(family)) categories.set(family,{samples:new Map()});
+      const samples = categories.get(family).samples;
+      if (!samples.has(stroke.shapeId)) samples.set(stroke.shapeId,[]);
+      samples.get(stroke.shapeId).push({glyph,stroke});
+    }
+  }
+  function showMode(mode) {
+    $('glyphs').hidden = mode !== 'glyphs';
+    $('shapes').hidden = mode !== 'shapes';
+    $('glyphMode').setAttribute('aria-pressed',String(mode === 'glyphs'));
+    $('shapeMode').setAttribute('aria-pressed',String(mode === 'shapes'));
+  }
+  const exactCoordinates = (glyph,stroke) => (u,v) => [
+    glyph.width * (stroke.x + stroke.scaleX * u),
+    glyph.height * (1 - stroke.y - stroke.scaleY * v),
+  ];
+  function standardPath(glyph, placement) {
+    const anchorX = placement.anchorX * glyph.width;
+    const anchorY = placement.anchorY * glyph.height;
+    const scaleX = placement.scaleX * glyph.width;
+    const scaleY = placement.scaleY * glyph.height;
+    const theta = placement.rotationDeg * Math.PI / 180;
+    const cos = Math.cos(theta), sin = Math.sin(theta);
+    return pathData(sharedById.get(placement.templateId).commands,(u,v) => [
+      anchorX + u * scaleX * cos - v * scaleY * sin,
+      glyph.height - anchorY - u * scaleX * sin - v * scaleY * cos,
+    ]);
+  }
+  function paintGlyph() {
+    const glyph = selected;
+    $('glyphHeading').textContent = glyph.character + ' · ' + glyph.id;
+    $('glyphMeta').textContent = glyph.width + ' × ' + glyph.height + ' · ' + glyph.strokeCount + ' 笔段 · 左下角为原点';
+    $('outline').src = '../' + glyph.source.outline;
+    $('outline').alt = glyph.character + '的填充轮廓';
+    $('original').src = '../' + glyph.source.original;
+    $('original').alt = glyph.character + '的原始像素图';
+    const pending = glyph.strokes.filter(stroke => stroke.standard.status === 'pending').length;
+    $('coverage').textContent = pending ? pending + ' 笔沿用现行路径，待复核。' : '各笔均使用共享原型。';
+    const notes = [];
+    if (glyph.source.legacySkeletonStrokeIds) notes.push('旧骨架编号为 ' + glyph.source.legacySkeletonStrokeIds.join('、') + '。');
+    if (glyph.source.usesDifferentVersionFromStandardCenterline) notes.push('中心线采用与这批轮廓配套的版本。');
+    $('version').textContent = notes.join(' ');
+    $('version').hidden = !notes.length;
+    const viewBox = '0 0 ' + glyph.width + ' ' + glyph.height;
+    const reconstruction = svg('svg',{viewBox,role:'img','aria-label':glyph.character + '重建中心线'});
+    const standardized = svg('svg',{viewBox,role:'img','aria-label':glyph.character + '标准化字形'});
+    const anchor = svg('circle',{r:2.4,fill:'#f8efda',stroke:'#a64631','stroke-width':1.1,visibility:'hidden'});
+    const rows = document.createDocumentFragment();
+    const paths = [];
+    for (const [index,stroke] of glyph.strokes.entries()) {
+      const template = byId.get(stroke.shapeId);
+      const d = pathData(template.commands,exactCoordinates(glyph,stroke));
+      const line = svg('path',{d,fill:'none',stroke:colors[index % colors.length],'stroke-width':3.2,'stroke-linecap':'round','stroke-linejoin':'round'});
+      const placement = stroke.standard;
+      const shared = placement.status === 'shared';
+      const standardLine = svg('path',{d:shared ? standardPath(glyph,placement) : d,
+        fill:'none',stroke:shared?'#263e38':'#827c71','stroke-width':1.05,'vector-effect':'non-scaling-stroke',
+        'stroke-linecap':'round','stroke-linejoin':'round','data-status':placement.status,'class':'standard-stroke'});
+      reconstruction.append(line);
+      standardized.append(standardLine);
+      const row = create('tr');
+      const button = create('button',stroke.sourceStrokeId);
+      button.type = 'button';
+      button.setAttribute('aria-pressed','false');
+      const prototype = create('td',shared ? placement.templateId + '（' + placement.family + '）' : '待核（' + placement.family + '）');
+      prototype.className = 'prototype-cell';
+      if (stroke.classificationCandidate?.nearThreshold) prototype.title = '接近角度分类边界';
+      paths.push({line,standardLine,prototype,templateId:placement.templateId});
+      button.addEventListener('click',() => {
+        const highlight = button.getAttribute('aria-pressed') === 'false';
+        rowsForGlyph().forEach(b => b.setAttribute('aria-pressed',String(b === button && highlight)));
+        paths.forEach(pair => {
+          const match = highlight && shared && placement.templateId === pair.templateId;
+          pair.line.style.opacity = !highlight || pair.line === line ? '1' : '.18';
+          pair.standardLine.style.opacity = !highlight || match || pair.line === line ? '1' : '.18';
+          pair.standardLine.classList.toggle('is-match',match);
+          pair.prototype.classList.toggle('is-match',match);
+        });
+        anchor.setAttribute('visibility',highlight && shared ? 'visible' : 'hidden');
+        if (highlight && shared) {
+          anchor.setAttribute('cx',placement.anchorX * glyph.width);
+          anchor.setAttribute('cy',(1 - placement.anchorY) * glyph.height);
+        }
+      });
+      const label = create('td'); label.append(button); row.append(label);
+      const pair = (a,b) => a.toFixed(4) + ' / ' + b.toFixed(4);
+      row.append(prototype,
+        create('td',shared ? pair(placement.anchorX,placement.anchorY) : '—'),
+        create('td',shared ? pair(placement.scaleX,placement.scaleY) : '—'),
+        create('td',shared ? Number(placement.rotationDeg.toFixed(2)) + '°' : '—'));
+      rows.append(row);
+    }
+    $('reconstruction').replaceChildren(reconstruction);
+    standardized.append(anchor);
+    $('standardized').replaceChildren(standardized);
+    $('placements').replaceChildren(rows);
+  }
+  const rowsForGlyph = () => $('placements').querySelectorAll('button');
+  function selectGlyph(glyph) {
+    selected = glyph;
+    for (const entry of $('glyphList').querySelectorAll('button')) {
+      entry.setAttribute('aria-pressed',String(entry.dataset.id === String(glyph.id)));
+    }
+    paintGlyph();
+  }
+  function renderGlyphList() {
+    const q = $('glyphSearch').value.trim();
+    const list = document.createDocumentFragment();
+    for (const glyph of data.glyphs.filter(g => !q || g.character.includes(q) || String(g.id) === q)) {
+      const button = create('button');
+      button.type = 'button';
+      button.dataset.id = glyph.id;
+      button.setAttribute('aria-pressed',String(glyph === selected));
+      const number = create('span',String(glyph.id));
+      number.className = 'glyph-id';
+      button.append(number,create('strong',glyph.character));
+      button.addEventListener('click',() => selectGlyph(glyph));
+      list.append(button);
+    }
+    if (!list.childNodes.length) list.append(create('p','没有找到这个字。'));
+    $('glyphList').replaceChildren(list);
+  }
+  function thumbnail(commands, transform) {
+    const points = [];
+    for (const [, ...values] of commands) {
+      for (let i=0; i<values.length; i+=2) points.push(transform(values[i],values[i+1]));
+    }
+    const xs = points.map(point => point[0]), ys = points.map(point => point[1]);
+    const left = Math.min(...xs), right = Math.max(...xs), top = Math.min(...ys), bottom = Math.max(...ys);
+    const scale = 44 / (Math.max(right-left,bottom-top) || 1);
+    const picture = svg('svg',{viewBox:'0 0 56 56','aria-hidden':'true'});
+    const d = pathData(commands,(u,v) => {
+      const [x,y] = transform(u,v);
+      return [28+(x-(left+right)/2)*scale,28+(y-(top+bottom)/2)*scale];
+    });
+    picture.append(svg('path',{d,fill:'none',stroke:'currentColor','stroke-width':1.5,'stroke-linecap':'round','stroke-linejoin':'round'}));
+    return picture;
+  }
+  const sampleThumb = ({glyph,stroke}) => thumbnail(byId.get(stroke.shapeId).commands,exactCoordinates(glyph,stroke));
+  function renderUses() {
+    const box = $('uses');
+    box.hidden = !selectedSample;
+    box.replaceChildren();
+    if (!selectedSample) return;
+    const members = categories.get(activeFamily).samples.get(selectedSample);
+    const list = create('div');
+    list.className = 'occurrences';
+    for (const item of members) {
+      const {glyph,stroke} = item;
+      const button = create('button');
+      button.type = 'button';
+      button.className = 'occurrence';
+      button.append(sampleThumb(item),create('span',glyph.id + ' ' + glyph.character + ' · ' + stroke.sourceStrokeId));
+      button.addEventListener('click',() => {
+        $('glyphSearch').value = '';
+        selectGlyph(glyph);
+        renderGlyphList();
+        showMode('glyphs');
+        [...rowsForGlyph()].find(row => row.textContent === stroke.sourceStrokeId).click();
+      });
+      list.append(button);
+    }
+    box.append(create('h3',selectedSample + ' 的 ' + members.length + ' 个字内样本'),list);
+  }
+  function appendSamples() {
+    const entries = [...categories.get(activeFamily).samples];
+    for (const [id,members] of entries.slice(sampleCount,sampleCount + samplePageSize)) {
+      const tile = create('button');
+      tile.type = 'button';
+      tile.className = 'shape';
+      tile.setAttribute('aria-controls','uses');
+      tile.setAttribute('aria-expanded','false');
+      const first = members[0];
+      tile.append(sampleThumb(first),create('strong',first.glyph.id + ' ' + first.glyph.character + ' · ' + first.stroke.sourceStrokeId),
+        create('span',id + ' · ' + members.length + ' 笔'));
+      tile.addEventListener('click',() => {
+        selectedSample = selectedSample === id ? null : id;
+        for (const entry of $('shapeList').querySelectorAll('button')) {
+          entry.setAttribute('aria-expanded',String(entry === tile && Boolean(selectedSample)));
+        }
+        renderUses();
+      });
+      $('shapeList').append(tile);
+    }
+    sampleCount = Math.min(sampleCount + samplePageSize,entries.length);
+    $('moreSamples').hidden = sampleCount >= entries.length;
+  }
+  for (const [family,{template,samples}] of categories) {
+    const card = create('button');
+    card.type = 'button';
+    card.className = 'category';
+    card.setAttribute('aria-controls','samplePanel');
+    card.setAttribute('aria-expanded','false');
+    const count = [...samples.values()].reduce((sum,members) => sum + members.length,0);
+    const first = samples.values().next().value?.[0];
+    if (template) card.append(thumbnail(template.commands,(u,v) => [u,-v]));
+    else if (first) card.append(sampleThumb(first));
+    card.append(create('strong',family),create('span',count + ' 笔 · ' + samples.size + ' 种路径'));
+    card.addEventListener('click',() => {
+      activeFamily = activeFamily === family ? null : family;
+      selectedSample = null;
+      for (const entry of $('categories').querySelectorAll('button')) {
+        entry.setAttribute('aria-expanded',String(entry === card && Boolean(activeFamily)));
+      }
+      $('samplePanel').hidden = !activeFamily;
+      $('shapeList').replaceChildren();
+      sampleCount = 0;
+      renderUses();
+      if (!activeFamily) return;
+      $('sampleTitle').textContent = family + ' · 真实路径';
+      $('sampleSummary').textContent = template ? '细线标准原型 ' + template.id + '。下方按精确路径汇总，点击样本可查看每次出现。'
+        : '保留真实路径供人工对比。点击样本可查看每次出现。';
+      appendSamples();
+    });
+    $('categories').append(card);
+  }
+  for (const [value,label] of [[data.summary.glyphCount,'字形'],[data.summary.strokeCount,'标注笔段'],[data.summary.sharedTemplateCount,'共享原型'],[data.summary.pendingStrokeCount,'笔段待核']]) {
+    const span = create('span');
+    span.append(create('strong',String(value)),' ' + label);
+    $('counts').append(span);
+  }
+  $('pilotRule').textContent = '点击笔段可查看锚点，并高亮同字复用的原型。旋转范围 ±' + data.classificationPilot.axisToleranceDeg + '°。';
+  for (const [count,glyphs] of Object.entries(data.summary.strokeCountDistribution)) {
+    const row = create('div'); row.append(create('span',count + ' 笔段'),create('span',glyphs + ' 字')); $('distribution').append(row);
+  }
+  $('glyphMode').addEventListener('click',() => showMode('glyphs'));
+  $('shapeMode').addEventListener('click',() => showMode('shapes'));
+  $('glyphSearch').addEventListener('input',renderGlyphList);
+  $('moreSamples').addEventListener('click',appendSamples);
+  renderGlyphList(); paintGlyph();
+})();
+</script>
+</body>
+</html>

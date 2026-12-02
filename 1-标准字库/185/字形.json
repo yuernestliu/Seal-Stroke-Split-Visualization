@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "draft-2",
+  "id": 185,
+  "character": "儿",
+  "sealMark": "儿",
+  "mappingStatus": "exact",
+  "original": {
+    "file": "原图.png",
+    "source": "字库/原始字形/07423_儿_Z_說文‧儿部.png"
+  },
+  "vector": {
+    "file": "字形.svg",
+    "source": "data/cleaned-glyphs/07423_儿_Z_說文‧儿部.json",
+    "viewBox": [
+      -3,
+      -3,
+      59,
+      84
+    ],
+    "status": "display_checked"
+  },
+  "sourceGlyphId": "07423_儿_Z_說文‧儿部",
+  "outline": null,
+  "processing": {
+    "centerlineMethod": "centerline-quadratic-v1",
+    "centerlineParameters": "data/cleaned-glyphs/07423_儿_Z_說文‧儿部.json",
+    "split": {
+      "source": "data/cleaned-glyphs/07423_儿_Z_說文‧儿部.json",
+      "displayOrder": [
+        "1",
+        "2"
+      ],
+      "basis": "source_segment_order",
+      "writingOrder": null,
+      "review": "data/cleaned-glyphs/07423_儿_Z_說文‧儿部.json"
+    }
+  }
+}

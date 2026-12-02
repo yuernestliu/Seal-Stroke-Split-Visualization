@@ -56,7 +56,7 @@ def main():
     args = parser.parse_args()
     output = allowed_path(args.output)
     if output.exists(): raise ValueError('Existing output preserved; choose a new --output directory')
-    if output == ROOT or any(p in {'src','data','assets','public','模块','字库','scripts','docs','资料','research','archive','.git','.github','node_modules'} for p in Path(args.output).parts):
+    if output == ROOT or any(p in {'src','data','assets','public','模块','字库','1-标准字库','scripts','docs','资料','research','archive','.git','.github','node_modules'} for p in Path(args.output).parts):
         raise ValueError('Output must be separate from source directories')
     needed = {'.nojekyll'}
     overrides = {}
@@ -117,6 +117,11 @@ def main():
     for record in template_display['partsByMark'].values():
         for part in record['parts']: add_url(part['mask'])
     inventory = payload('字库/浏览索引.js')
+    standard_ids = payload('1-标准字库/编号索引.js')
+    for number in standard_ids:
+        if not re.fullmatch(r'[1-9][0-9]*', number):
+            raise ValueError('Invalid standard glyph ID')
+        add_url(f'1-标准字库/{number}/字形.svg')
     for glyph_id,mark,section in inventory['entries']: add_url(inventory['imageBase']+glyph_id+'.png')
     for filename in payload('data/xiaozhuan-index.js').values(): add_url('./字库/原始字形/'+filename)
     story_source = allowed_path('模块/字源故事/故事数据.js')

@@ -1,0 +1,41 @@
+{
+  "schemaVersion": "draft-2",
+  "id": 200,
+  "character": "各",
+  "sealMark": "各",
+  "mappingStatus": "exact",
+  "original": {
+    "file": "原图.png",
+    "source": "字库/原始字形/08132_各_Z_說文‧口部.png"
+  },
+  "vector": {
+    "file": "字形.svg",
+    "source": "data/cleaned-glyphs/08132_各_Z_說文‧口部.json",
+    "viewBox": [
+      -3,
+      -3,
+      59,
+      86
+    ],
+    "status": "display_checked"
+  },
+  "sourceGlyphId": "08132_各_Z_說文‧口部",
+  "outline": null,
+  "processing": {
+    "centerlineMethod": "centerline-quadratic-v1",
+    "centerlineParameters": "data/cleaned-glyphs/08132_各_Z_說文‧口部.json",
+    "split": {
+      "source": "data/cleaned-glyphs/08132_各_Z_說文‧口部.json",
+      "displayOrder": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "basis": "source_segment_order",
+      "writingOrder": null,
+      "review": "data/cleaned-glyphs/08132_各_Z_說文‧口部.json"
+    }
+  }
+}

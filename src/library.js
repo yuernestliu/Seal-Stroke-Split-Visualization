@@ -34,6 +34,15 @@
     return glyph;
   });
   const byId = new Map(glyphs.map(g => [g.id,g]));
+  const sourceByStandardId = new Map(Object.entries(window.STANDARD_GLYPH_IDS));
+  const standardBySource = new Map([...sourceByStandardId].map(([number,source]) => [source,number]));
+  const standardGlyphs = [...sourceByStandardId.values()].map(id => byId.get(id)).filter(Boolean);
+  const standardId = glyph => standardBySource.get(glyph.id);
+  function standardVector(glyph) {
+    const number = standardId(glyph);
+    return number ? `./1-标准字库/${number}/字形.svg` : null;
+  }
+  const resolveId = id => sourceByStandardId.get(id) || id;
   function forScope(scope='500') {
     return scope === 'all' ? glyphs : (inventory.sets[scope] || []).map(id => byId.get(id)).filter(Boolean);
   }
@@ -42,5 +51,5 @@
     if (window.CLEANED_GLYPHS?.[glyph.id] || glyph.segments?.length) return 'strokes';
     return glyph.templateParts?.length > 1 ? 'parts' : null;
   }
-  window.GlyphLibrary = {glyphs,byId,forScope,splitKind,stats:inventory.stats};
+  window.GlyphLibrary = {glyphs,byId,forScope,splitKind,standardGlyphs,standardId,standardVector,resolveId,stats:inventory.stats};
 })();

@@ -35,7 +35,6 @@
     const compactStoryExperiment = target500Ids.has(glyph.id);
     const compactLegacyStory = compactStoryIds.has(glyph.id);
     $('#evolutionSection').hidden = compactStoryExperiment;
-    $('#sourceNote').hidden = compactStoryExperiment;
     $('.story-type').hidden = compactStoryExperiment;
     $('#glyphSource').hidden = compactStoryExperiment;
     setText('#glyphTitle', glyph.title);
@@ -84,7 +83,8 @@
       timeline.append(item);
     }
     setText('#evolutionNote', story.timeline?.length ? '字形与说明依据已登记材料呈现。' : '先看小篆与今字的形态差异。更多时代的字形，随资料补充。');
-    $('#sourceDetails').innerHTML = [['材料',glyph.source.collection],['分部',glyph.source.section],['编号',glyph.sourceId],['校核',glyph.reviewStatus]].map(([k,v]) => `<div><dt>${escapeHtml(k)}</dt><dd>${escapeHtml(v)}</dd></div>`).join('');
+    const number = window.GlyphLibrary.standardId(glyph) || glyph.sourceId;
+    $('#sourceDetails').innerHTML = [['材料',glyph.source.collection],['分部',glyph.source.section],['编号',number],['校核',glyph.reviewStatus]].map(([k,v]) => `<div><dt>${escapeHtml(k)}</dt><dd>${escapeHtml(v)}</dd></div>`).join('');
     setText('#storySource', story.source || '');
     $('#sourceOriginal').src = glyph.assets.original; $('#sourceOriginal').alt = `${glyph.mark} 的原始样本`;
     document.querySelector('.source-note').open = false;

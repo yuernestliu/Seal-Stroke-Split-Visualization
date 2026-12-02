@@ -35,6 +35,8 @@ jobs:
             /public/assets/
             /模块/
             /字库/
+            /1-标准字库/*/字形.svg
+            /1-标准字库/编号索引.js
             !**/_FORBIDDEN_*
             !**/_FORBIDDEN_*/**
       - name: Check browser scripts

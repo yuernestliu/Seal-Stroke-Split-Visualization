@@ -258,7 +258,9 @@
   }
   function renderCatalog(glyphs,state,onSelect) {
     const query = state.query.trim().toLowerCase();
-    const filtered = glyphs.filter(glyph => !query || [glyph.mark,glyph.title,glyph.sourceId,glyph.source.section,...(glyph.parts || []),...(glyph.aliases || [])].join(' ').toLowerCase().includes(query));
+    const linkedId = window.GlyphLibrary.resolveId(query);
+    const numberMatch = linkedId !== query && glyphs.find(glyph => glyph.id === linkedId);
+    const filtered = numberMatch ? [numberMatch] : glyphs.filter(glyph => !query || [glyph.mark,glyph.title,glyph.sourceId,glyph.source.section,...(glyph.parts || []),...(glyph.aliases || [])].join(' ').toLowerCase().includes(query));
     $('#catalogResult').textContent = `${filtered.length} 个字形${filtered.length > (state.catalogLimit || 96) ? ' · 分批加载' : ''}`;
     $('#catalogMore').hidden = filtered.length <= (state.catalogLimit || 96);
     const list = $('#glyphList'); list.replaceChildren();

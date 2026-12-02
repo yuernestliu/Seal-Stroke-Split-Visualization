@@ -1,0 +1,51 @@
+{
+  "schemaVersion": "draft-2",
+  "id": 335,
+  "character": "深",
+  "sealMark": "深",
+  "mappingStatus": "exact",
+  "original": {
+    "file": "原图.png",
+    "source": "字库/原始字形/14769_深_Z_說文‧水部.png"
+  },
+  "vector": {
+    "file": "字形.svg",
+    "source": "字库/处理结果-334-500/14769_深_Z_說文‧水部/site-solid.svg",
+    "viewBox": [
+      0,
+      0,
+      60,
+      80
+    ],
+    "status": "candidate_needs_review"
+  },
+  "sourceGlyphId": "14769_深_Z_說文‧水部",
+  "outline": null,
+  "processing": {
+    "centerlineParameters": "字库/处理结果-334-500/14769_深_Z_說文‧水部/parameters.json",
+    "labelMap": "字库/处理结果-334-500/14769_深_Z_說文‧水部/stroke-label.png",
+    "batchParameters": "字库/处理结果-334-500/14769_深_Z_說文‧水部/parameters.json",
+    "batchReview": "字库/处理结果-334-500/14769_深_Z_說文‧水部/review.json",
+    "batchOutlineFile": "字库/处理结果-334-500/14769_深_Z_說文‧水部/outline.svg",
+    "split": {
+      "source": "字库/处理结果-334-500/14769_深_Z_說文‧水部/skeleton.json",
+      "displayOrder": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11",
+        "S12"
+      ],
+      "basis": "manual_label_order",
+      "writingOrder": null,
+      "review": "字库/处理结果-334-500/14769_深_Z_說文‧水部/review.json"
+    }
+  }
+}
