@@ -1,0 +1,66 @@
+{
+  "id": "B05",
+  "label": "圆圈",
+  "variants": [
+    {
+      "shapeId": "P0037",
+      "strokes": [
+        {
+          "glyphId": 11,
+          "character": "好",
+          "sourceStrokeId": "S7"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0152",
+      "strokes": [
+        {
+          "glyphId": 37,
+          "character": "子",
+          "sourceStrokeId": "S3"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0163",
+      "strokes": [
+        {
+          "glyphId": 39,
+          "character": "那",
+          "sourceStrokeId": "S9"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0188",
+      "strokes": [
+        {
+          "glyphId": 42,
+          "character": "得",
+          "sourceStrokeId": "S11"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0208",
+      "strokes": [
+        {
+          "glyphId": 46,
+          "character": "学",
+          "sourceStrokeId": "S13"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0448",
+      "strokes": [
+        {
+          "glyphId": 100,
+          "character": "部",
+          "sourceStrokeId": "S9"
+        }
+      ]
+    }
+  ]
+}

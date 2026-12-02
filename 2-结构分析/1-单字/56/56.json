@@ -1,0 +1,40 @@
+{
+  "id": 56,
+  "character": "后",
+  "width": 50.0,
+  "height": 80.0,
+  "strokeCount": 4,
+  "writingOrder": null,
+  "strokes": [
+    {
+      "sourceStrokeId": "S1",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S2",
+      "status": "shared",
+      "templateId": "B01",
+      "anchorX": 0.26,
+      "anchorY": 0.8125,
+      "scaleX": 0.6203224968,
+      "scaleY": 0.0,
+      "rotationDeg": 1.847610266
+    },
+    {
+      "sourceStrokeId": "S3",
+      "status": "pending",
+      "family": "多子路径"
+    },
+    {
+      "sourceStrokeId": "S4",
+      "status": "shared",
+      "templateId": "B01",
+      "anchorX": 0.34,
+      "anchorY": 0.5875,
+      "scaleX": 0.42,
+      "scaleY": 0.0,
+      "rotationDeg": 0.0
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "id": "B06",
+  "label": "方块",
+  "variants": [
+    {
+      "shapeId": "P0001",
+      "strokes": [
+        {
+          "glyphId": 1,
+          "character": "的",
+          "sourceStrokeId": "S1"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0005",
+      "strokes": [
+        {
+          "glyphId": 2,
+          "character": "了",
+          "sourceStrokeId": "S1"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0031",
+      "strokes": [
+        {
+          "glyphId": 10,
+          "character": "个",
+          "sourceStrokeId": "S9"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0083",
+      "strokes": [
+        {
+          "glyphId": 22,
+          "character": "国",
+          "sourceStrokeId": "S9"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0088",
+      "strokes": [
+        {
+          "glyphId": 23,
+          "character": "会",
+          "sourceStrokeId": "S6"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0105",
+      "strokes": [
+        {
+          "glyphId": 26,
+          "character": "么",
+          "sourceStrokeId": "S12"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0170",
+      "strokes": [
+        {
+          "glyphId": 40,
+          "character": "还",
+          "sourceStrokeId": "S12"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0193",
+      "strokes": [
+        {
+          "glyphId": 43,
+          "character": "看",
+          "sourceStrokeId": "S4"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0279",
+      "strokes": [
+        {
+          "glyphId": 63,
+          "character": "经",
+          "sourceStrokeId": "S4"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0310",
+      "strokes": [
+        {
+          "glyphId": 70,
+          "character": "实",
+          "sourceStrokeId": "S6"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0337",
+      "strokes": [
+        {
+          "glyphId": 78,
+          "character": "高",
+          "sourceStrokeId": "S1"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0443",
+      "strokes": [
+        {
+          "glyphId": 99,
+          "character": "重",
+          "sourceStrokeId": "S5"
+        }
+      ]
+    }
+  ]
+}

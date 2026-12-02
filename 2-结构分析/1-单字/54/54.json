@@ -1,0 +1,45 @@
+{
+  "id": 54,
+  "character": "自",
+  "width": 49.0,
+  "height": 80.0,
+  "strokeCount": 5,
+  "writingOrder": null,
+  "strokes": [
+    {
+      "sourceStrokeId": "S1",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S3",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S4",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S5",
+      "status": "shared",
+      "templateId": "B01",
+      "anchorX": 0.2448979592,
+      "anchorY": 0.475,
+      "scaleX": 0.4693877551,
+      "scaleY": 0.0,
+      "rotationDeg": 0.0
+    },
+    {
+      "sourceStrokeId": "S6",
+      "status": "shared",
+      "templateId": "B01",
+      "anchorX": 0.2857142857,
+      "anchorY": 0.275,
+      "scaleX": 0.4285714286,
+      "scaleY": 0.0,
+      "rotationDeg": 0.0
+    }
+  ]
+}

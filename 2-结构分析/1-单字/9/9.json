@@ -1,0 +1,20 @@
+{
+  "id": 9,
+  "character": "人",
+  "width": 59.0,
+  "height": 80.0,
+  "strokeCount": 2,
+  "writingOrder": null,
+  "strokes": [
+    {
+      "sourceStrokeId": "S1",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S2",
+      "status": "pending",
+      "family": "曲线"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": 14,
+  "character": "他",
+  "width": 50.0,
+  "height": 79.0,
+  "strokeCount": 5,
+  "writingOrder": null,
+  "strokes": [
+    {
+      "sourceStrokeId": "S1",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S2",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S3",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S4",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S5",
+      "status": "pending",
+      "family": "曲线"
+    }
+  ]
+}

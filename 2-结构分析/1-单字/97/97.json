@@ -1,0 +1,35 @@
+{
+  "id": 97,
+  "character": "本",
+  "width": 43.0,
+  "height": 80.0,
+  "strokeCount": 4,
+  "writingOrder": null,
+  "strokes": [
+    {
+      "sourceStrokeId": "S1",
+      "status": "pending",
+      "family": "多子路径"
+    },
+    {
+      "sourceStrokeId": "S2",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S3",
+      "status": "shared",
+      "templateId": "B01",
+      "anchorX": 0.1162790698,
+      "anchorY": 0.425,
+      "scaleX": 0.7209302326,
+      "scaleY": 0.0,
+      "rotationDeg": 0.0
+    },
+    {
+      "sourceStrokeId": "S4",
+      "status": "pending",
+      "family": "曲线"
+    }
+  ]
+}

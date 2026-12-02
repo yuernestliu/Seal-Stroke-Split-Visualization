@@ -1,0 +1,130 @@
+{
+  "id": 26,
+  "character": "么",
+  "width": 43.0,
+  "height": 75.0,
+  "strokeCount": 14,
+  "writingOrder": null,
+  "strokes": [
+    {
+      "sourceStrokeId": "S1",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S2",
+      "status": "shared",
+      "templateId": "B02",
+      "anchorX": 0.4186046512,
+      "anchorY": 0.8133333333,
+      "scaleX": 0.0,
+      "scaleY": 0.32,
+      "rotationDeg": 0.0
+    },
+    {
+      "sourceStrokeId": "S3",
+      "status": "shared",
+      "templateId": "B02",
+      "anchorX": 0.7674418605,
+      "anchorY": 0.8133333333,
+      "scaleX": 0.0,
+      "scaleY": 0.3466666667,
+      "rotationDeg": 0.0
+    },
+    {
+      "sourceStrokeId": "S4",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S5",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S6",
+      "status": "shared",
+      "templateId": "B02",
+      "anchorX": 0.5348837209,
+      "anchorY": 0.9466666667,
+      "scaleX": 0.0,
+      "scaleY": 0.0533333333,
+      "rotationDeg": 0.0
+    },
+    {
+      "sourceStrokeId": "S7",
+      "status": "shared",
+      "templateId": "B02",
+      "anchorX": 0.3255813953,
+      "anchorY": 0.6133333333,
+      "scaleX": 0.0,
+      "scaleY": 0.1207384685,
+      "rotationDeg": -6.3401917459
+    },
+    {
+      "sourceStrokeId": "S8",
+      "status": "shared",
+      "templateId": "B04",
+      "anchorX": 0.8604651163,
+      "anchorY": 0.6133333333,
+      "scaleX": 0.0465116279,
+      "scaleY": 0.1066666667,
+      "rotationDeg": 0.0
+    },
+    {
+      "sourceStrokeId": "S9",
+      "status": "shared",
+      "templateId": "B02",
+      "anchorX": 0.511627907,
+      "anchorY": 0.6133333333,
+      "scaleX": 0.0,
+      "scaleY": 0.1207384685,
+      "rotationDeg": 6.3401917459
+    },
+    {
+      "sourceStrokeId": "S11",
+      "status": "pending",
+      "family": "闭环待判"
+    },
+    {
+      "sourceStrokeId": "S12",
+      "status": "shared",
+      "templateId": "B06",
+      "anchorX": 0.3333484738,
+      "anchorY": 0.16,
+      "scaleX": 0.5271166424,
+      "scaleY": 0.1333333333,
+      "rotationDeg": 0.0
+    },
+    {
+      "sourceStrokeId": "S13",
+      "status": "shared",
+      "templateId": "B03",
+      "anchorX": 0.6976744186,
+      "anchorY": 0.6133333333,
+      "scaleX": 0.0465116279,
+      "scaleY": 0.1066666667,
+      "rotationDeg": 0.0
+    },
+    {
+      "sourceStrokeId": "S14",
+      "status": "shared",
+      "templateId": "B04",
+      "anchorX": 0.5581395349,
+      "anchorY": 0.28,
+      "scaleX": 0.023255814,
+      "scaleY": 0.0533333333,
+      "rotationDeg": 0.0
+    },
+    {
+      "sourceStrokeId": "S15",
+      "status": "shared",
+      "templateId": "B02",
+      "anchorX": 0.5813953488,
+      "anchorY": 0.4666666667,
+      "scaleX": 0.0,
+      "scaleY": 0.04,
+      "rotationDeg": 0.0
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-"""Extract and verify the first 100 standard glyphs from the 167-outline batch."""
+"""核对前 100 字的逐字笔画记录并生成结构预览。"""
 
 import argparse
 from collections import Counter
@@ -13,32 +13,22 @@ from xml.etree import ElementTree as ET
 ROOT = Path(__file__).absolute().parents[2]
 STANDARD = Path("1-标准字库")
 ANALYSIS = Path("2-结构分析")
+GLYPHS = ANALYSIS / "1-单字"
+STROKES = ANALYSIS / "2-标准笔画"
+INDEX = STROKES / "索引"
+REVIEW = STROKES / "待整理"
+PREVIEW = ANALYSIS / "预览.html"
 BATCH = Path("字库/处理结果-current-167")
 PILOT_IDS = range(1,101)
 AXIS_TOLERANCE_DEG = 10
 REVIEW_BAND_DEG = 2
 SAMPLES = 33
-LOOP_FIT_MARGIN = 0.02
-LOOP_FIT_MAX_ERROR = 0.12
-CIRCLE = [
-    ("M",0,0),("C",0,0.276142,0.223858,0.5,0.5,0.5),
-    ("C",0.776142,0.5,1,0.276142,1,0),
-    ("C",1,-0.276142,0.776142,-0.5,0.5,-0.5),
-    ("C",0.223858,-0.5,0,-0.276142,0,0),
-]
-SQUARE = [
-    ("M",0,0),("L",0,0.38),("Q",0,0.5,0.12,0.5),
-    ("L",0.88,0.5),("Q",1,0.5,1,0.38),("L",1,-0.38),
-    ("Q",1,-0.5,0.88,-0.5),("L",0.12,-0.5),("Q",0,-0.5,0,-0.38),("L",0,0),
-]
-TEMPLATES = [
-    ("N01","横线",[("M",0,0),("L",1,0)]),
-    ("N02","竖线",[("M",0,0),("L",0,-1)]),
-    ("N03","左斜线",[("M",0,0),("L",-1,-1)]),
-    ("N04","右斜线",[("M",0,0),("L",1,-1)]),
-    ("N05","圆圈",CIRCLE),
-    ("N06","方块",SQUARE),
-]
+BOX_MAX_RADIUS = 0.82
+BOX_MAX_ERROR = 0.075
+ROUND_MIN_RADIUS = 0.90
+ROUND_MAX_ERROR = 0.08
+EDGE_MAX_DEVIATION = 0.055
+PENDING_FAMILIES = ("曲线", "闭环待判", "多子路径")
 SVG = "{http://www.w3.org/2000/svg}"
 TOKEN = re.compile(r"[MLQ]|[-+]?(?:[0-9]+(?:\.[0-9]*)?|\.[0-9]+)(?:[eE][-+]?[0-9]+)?")
 ARITY = {"M": 2, "L": 2, "Q": 4}
@@ -214,14 +204,37 @@ def place_line(points, family, glyph):
     if family == "横":
         start,end = sorted((points[0],points[-1]))
         angle = math.atan2(end[1]-start[1],end[0]-start[0])
-        return place_stroke("N01","横线",start,(math.dist(start,end),0),angle,glyph)
+        return place_stroke("B01","横线",start,(math.dist(start,end),0),angle,glyph)
     start,end = sorted((points[0],points[-1]),key=lambda point:-point[1])
     dx,dy = end[0]-start[0],end[1]-start[1]
     if family == "竖":
         angle = math.atan2(dx,-dy)
-        return place_stroke("N02","竖线",start,(0,math.dist(start,end)),angle,glyph)
-    template,family = ("N03","左斜线") if dx < 0 else ("N04","右斜线")
+        return place_stroke("B02","竖线",start,(0,math.dist(start,end)),angle,glyph)
+    template,family = ("B03","左斜线") if dx < 0 else ("B04","右斜线")
     return place_stroke(template,family,start,(abs(dx),abs(dy)),0,glyph)
+
+
+def rounded_box_error(points, radius):
+    distances = []
+    for x, y in points:
+        dx, dy = abs(x) - 1 + radius, abs(y) - 1 + radius
+        distance = math.hypot(max(dx, 0), max(dy, 0)) + min(max(dx, dy), 0) - radius
+        distances.append(distance)
+    return math.sqrt(sum(distance ** 2 for distance in distances) / len(distances))
+
+
+def has_straight_edge(points, axis, sign):
+    # 取每侧中间的 45%，用截线找边缘，避免把圆角纳入直边检测。
+    coordinates = [(point[axis], sign * point[1 - axis]) for point in points]
+    edge = []
+    for position in (-0.45, -0.30, -0.15, 0, 0.15, 0.30, 0.45):
+        crossings = [y0 + (y1 - y0) * (position - x0) / (x1 - x0)
+                     for (x0, y0), (x1, y1) in zip(coordinates, coordinates[1:])
+                     if x0 != x1 and min(x0, x1) <= position <= max(x0, x1)]
+        edge.append(max(crossings, default=-1))
+    rise = edge[-1] - edge[0]
+    deviation = max(abs(y - (edge[0] + rise * i / 6)) for i, y in enumerate(edge))
+    return min(edge) >= 0.65 and abs(rise) <= 0.24 and deviation <= EDGE_MAX_DEVIATION
 
 
 def place_loop(points, glyph):
@@ -230,12 +243,20 @@ def place_loop(points, glyph):
     width,height = max(xs)-left,max(ys)-bottom
     if not width or not height:
         return {"status":"pending","family":"闭环待判"}
-    scaled = resample([(2*(x-left)/width-1,2*(y-bottom)/height-1) for x,y in points])
-    circle = math.sqrt(sum((math.hypot(x,y)-1)**2 for x,y in scaled)/len(scaled))
-    square = math.sqrt(sum((max(abs(x),abs(y))-1)**2 for x,y in scaled)/len(scaled))
-    if abs(circle-square) < LOOP_FIT_MARGIN or min(circle,square) > LOOP_FIT_MAX_ERROR:
+    normalized = [(2 * (x - left) / width - 1, 2 * (y - bottom) / height - 1) for x, y in points]
+    scaled = resample(normalized)
+    # 圆角半径从 0 到 1 时，模型从直角方框连续变为圆。
+    errors = [rounded_box_error(scaled, step / 100) for step in range(101)]
+    best = min(range(len(errors)), key=errors.__getitem__)
+    radius = best / 100
+    horizontal = any(has_straight_edge(normalized, 0, sign) for sign in (-1, 1))
+    vertical = any(has_straight_edge(normalized, 1, sign) for sign in (-1, 1))
+    if horizontal and vertical and radius <= BOX_MAX_RADIUS and errors[best] <= BOX_MAX_ERROR:
+        template, family = "B06", "方块"
+    elif not horizontal and not vertical and radius >= ROUND_MIN_RADIUS and errors[-1] <= ROUND_MAX_ERROR:
+        template, family = "B05", "圆圈"
+    else:
         return {"status":"pending","family":"闭环待判"}
-    template,family = ("N05","圆圈") if circle < square else ("N06","方块")
     return place_stroke(template,family,(left,bottom+height/2),(width,height),0,glyph)
 
 
@@ -253,9 +274,6 @@ def standardize(glyphs, shapes, originals):
                                     lambda x,y:(float(x-vx),float(vy+height-y)))
             points = sample_path(commands)
             stroke["standard"] = place_line(points,candidate["family"],glyph) if candidate else place_loop(points,glyph)
-    occurrences = Counter(stroke["standard"].get("templateId") for glyph in glyphs for stroke in glyph["strokes"])
-    return [{"id":id,"label":name,"commands":commands,"occurrences":occurrences[id]}
-            for id,name,commands in TEMPLATES]
 
 
 def extract():
@@ -356,7 +374,6 @@ def verify(glyphs, shapes, originals):
 
 def verify_standard(glyphs, templates, originals):
     by_id = {template["id"]:template for template in templates}
-    occurrences = Counter()
     for glyph in glyphs:
         (vx,vy,_,height), groups = originals[glyph["id"]]
         for stroke in glyph["strokes"]:
@@ -366,7 +383,6 @@ def verify_standard(glyphs, templates, originals):
                     raise ValueError("A pending stroke cannot cite a shared template")
                 continue
             template = by_id[placement["templateId"]]
-            occurrences[template["id"]] += 1
             width,height_px = glyph["width"],glyph["height"]
             anchor = (placement["anchorX"]*width,placement["anchorY"]*height_px)
             sx,sy = placement["scaleX"]*width,placement["scaleY"]*height_px
@@ -389,8 +405,6 @@ def verify_standard(glyphs, templates, originals):
                 for original,standard in zip(zip(*source),zip(*fitted)):
                     if max(abs(min(original)-min(standard)),abs(max(original)-max(standard))) > 1e-6:
                         raise ValueError("A shared loop changed its bounds")
-    if any(occurrences[t["id"]] != t["occurrences"] for t in templates):
-        raise ValueError("Shared template counts do not match the standardized placements")
 
 
 def statistics(glyphs,shapes,templates):
@@ -402,7 +416,7 @@ def statistics(glyphs,shapes,templates):
     pending_families = Counter()
     for glyph in glyphs:
         for stroke in glyph["strokes"]:
-            candidate = stroke["classificationCandidate"]
+            candidate = stroke.get("classificationCandidate")
             if candidate:
                 candidates[candidate["family"]] += 1
                 borderline += candidate["nearThreshold"]
@@ -431,42 +445,180 @@ def statistics(glyphs,shapes,templates):
     }
 
 
-def emit(filename, content, check):
-    path = safe(ANALYSIS / filename)
-    if check:
-        if path.read_text(encoding="utf-8") != content:
-            raise ValueError(f"Outdated generated file: {filename}")
-    else:
+def json_text(data):
+    return json.dumps(data, ensure_ascii=False, indent=2) + "\n"
+
+
+def original_record(glyph, by_shape):
+    record = {key: value for key, value in glyph.items() if key not in {"strokes", "writingOrder"}}
+    record["strokes"] = []
+    for stroke in glyph["strokes"]:
+        shape = by_shape[stroke["shapeId"]]
+        record["strokes"].append({**stroke, "geometryClass": shape["geometryClass"], "commands": shape["commands"]})
+    return record
+
+
+def prepare_glyph_files(glyphs, original_records):
+    for glyph, original in zip(glyphs, original_records):
+        number = str(glyph["id"])
+        directory = GLYPHS / number
+        original_path = safe(directory / f"{number}-orig.json")
+        standard_path = safe(directory / f"{number}.json")
+        original_path.parent.mkdir(parents=True, exist_ok=True)
+        original_path.write_text(json_text(original), encoding="utf-8")
+        if standard_path.exists():
+            continue
+        record = {key: glyph[key] for key in ("id", "character", "width", "height", "strokeCount", "writingOrder")}
+        record["strokes"] = []
+        for stroke in glyph["strokes"]:
+            placement = {**stroke["standard"]}
+            if placement["status"] == "shared":
+                del placement["family"]
+            record["strokes"].append({"sourceStrokeId": stroke["sourceStrokeId"], **placement})
+        standard_path.write_text(json_text(record), encoding="utf-8")
+
+
+def load_glyph(expected_original, templates):
+    number = str(expected_original["id"])
+    directory = GLYPHS / number
+    original_path = directory / f"{number}-orig.json"
+    has_original = safe(original_path).exists()
+    if has_original and read_json(original_path) != expected_original:
+        raise ValueError(f"{number}-orig.json 的原笔画记录与来源不一致")
+    record = read_json(directory / f"{number}.json")
+    if any(record[key] != expected_original[key] for key in ("id", "character", "width", "height", "strokeCount")):
+        raise ValueError(f"{number}.json 的字形信息与原笔画记录不一致")
+    placements = {stroke["sourceStrokeId"]: stroke for stroke in record["strokes"]}
+    source_ids = {stroke["sourceStrokeId"] for stroke in expected_original["strokes"]}
+    if len(placements) != len(record["strokes"]) or placements.keys() != source_ids:
+        raise ValueError(f"{number}.json 的笔段编号与原笔画记录不一致")
+    glyph = {**record, "source": expected_original["source"], "strokes": []}
+    for source in expected_original["strokes"]:
+        stroke_id = source["sourceStrokeId"]
+        standard = {key: value for key, value in placements[stroke_id].items() if key != "sourceStrokeId"}
+        if standard["status"] == "shared":
+            keys = ("anchorX", "anchorY", "scaleX", "scaleY", "rotationDeg")
+            if standard.get("templateId") not in templates or any(
+                type(standard.get(key)) not in {int, float} or not math.isfinite(standard[key]) for key in keys
+            ):
+                raise ValueError(f"{number}.json 的 {stroke_id} 原型编号或放置参数无效")
+            standard["family"] = templates[standard["templateId"]]["label"]
+        else:
+            if standard["status"] != "pending" or "templateId" in standard or standard.get("family") not in PENDING_FAMILIES:
+                raise ValueError(f"{number}.json 的 {stroke_id} 待核记录无效")
+            if not has_original:
+                raise ValueError(f"{number}.json 的 {stroke_id} 待核，仍需 {number}-orig.json")
+        stroke = {"sourceStrokeId": stroke_id}
+        if has_original:
+            stroke.update({key: value for key, value in source.items() if key not in {"geometryClass", "commands"}})
+        glyph["strokes"].append({**stroke, "standard": standard})
+    return glyph
+
+
+def collect_samples(glyphs, templates):
+    variants = {template["id"]: {} for template in templates}
+    pending = {family: [] for family in PENDING_FAMILIES}
+    for glyph in glyphs:
+        for stroke in glyph["strokes"]:
+            standard = stroke["standard"]
+            entry = {"glyphId": glyph["id"], "character": glyph["character"],
+                     "sourceStrokeId": stroke["sourceStrokeId"]}
+            if standard["status"] == "shared":
+                variants[standard["templateId"]].setdefault(stroke.get("shapeId"), []).append(entry)
+            else:
+                pending[standard["family"]].append({**entry, "shapeId": stroke["shapeId"]})
+    return variants, pending
+
+
+def pending_records(pending, templates):
+    previous = {}
+    marks = {}
+    for family in pending:
+        path = REVIEW / f"{family}.json"
+        if not safe(path).is_file():
+            continue
+        previous[family] = read_json(path)
+        for entry in previous[family]["strokes"]:
+            key = (entry["glyphId"], entry["sourceStrokeId"])
+            if key in marks:
+                raise ValueError(f"待整理笔段重复：{key}")
+            marks[key] = {"suggestedTemplateId": entry.get("suggestedTemplateId"), "note": entry.get("note", "")}
+    records = []
+    for family, entries in pending.items():
+        record = {**previous.get(family, {}), "label": family, "strokes": []}
+        for entry in entries:
+            key = (entry["glyphId"], entry["sourceStrokeId"])
+            mark = marks.get(key, {"suggestedTemplateId": None, "note": ""})
+            suggestion = mark["suggestedTemplateId"]
+            if (suggestion is not None and suggestion not in templates) or not isinstance(mark["note"], str):
+                raise ValueError(f"待整理笔段 {key} 的建议编号或备注无效")
+            record["strokes"].append({**entry, **mark})
+        records.append(record)
+    return records
+
+
+def emit(relative, content, check):
+    path = safe(relative)
+    if check and (not path.is_file() or path.read_text(encoding="utf-8") != content):
+        raise ValueError(f"{relative} 需要重新生成")
+    if not check:
+        path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(content, encoding="utf-8")
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--check", action="store_true", help="Check existing outputs without changing files.")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--check", action="store_true", help="只核对逐字记录和预览。")
+    mode.add_argument("--prepare-glyphs", action="store_true", help="更新原笔画记录，只补建缺失的标准化 JSON。")
     args = parser.parse_args()
     glyphs, shapes, originals = extract()
     if [g["id"] for g in glyphs] != list(PILOT_IDS):
         raise ValueError("The pilot must contain exactly IDs 1–100 in order")
-    templates = standardize(glyphs,shapes,originals)
+    templates = read_json(STROKES / "标准笔画.json")["strokes"]
+    by_template = {template["id"]: template for template in templates}
+    if len(by_template) != len(templates) or any(not re.fullmatch(r"B[0-9]{2,}", number) for number in by_template):
+        raise ValueError("标准笔画须使用唯一的 B 编号")
+    by_shape = {shape["id"]: shape for shape in shapes}
+    original_records = [original_record(glyph, by_shape) for glyph in glyphs]
+    if args.prepare_glyphs:
+        standardize(glyphs, shapes, originals)
+        verify_standard(glyphs, templates, originals)
+        prepare_glyph_files(glyphs, original_records)
+    error = verify(glyphs, shapes, originals)
+    glyphs = [load_glyph(record, by_template) for record in original_records]
+    shape_counts = Counter(s["shapeId"] for g in glyphs for s in g["strokes"] if "shapeId" in s)
+    shapes = [{**shape, "occurrences": shape_counts[shape["id"]]} for shape in shapes if shape["id"] in shape_counts]
     glyph_data = {"schemaVersion": "draft-4", "origin": "bottom-left", "axes": {"x":"right", "y":"up"},
                   "classificationPilot": {"status":"candidate", "axisToleranceDeg":AXIS_TOLERANCE_DEG,
-                                          "reviewBandDeg":REVIEW_BAND_DEG,"loopFitMargin":LOOP_FIT_MARGIN,
-                                          "loopFitMaxError":LOOP_FIT_MAX_ERROR},
+                                          "reviewBandDeg":REVIEW_BAND_DEG,
+                                          "boxMaxRadius":BOX_MAX_RADIUS, "boxMaxError":BOX_MAX_ERROR,
+                                          "roundMinRadius":ROUND_MIN_RADIUS, "roundMaxError":ROUND_MAX_ERROR,
+                                          "edgeMaxDeviation":EDGE_MAX_DEVIATION},
                   "units": "proportion-of-canvas", "summary": statistics(glyphs,shapes,templates), "glyphs": glyphs}
-    stroke_data = {"schemaVersion": "draft-3", "commands": "M L Q C, absolute; multiple M denote separate subpaths.",
-                   "deduplication": "identical normalized command sequence; translation and independent positive axis scaling",
-                   "shapes": shapes,"sharedTemplates":templates}
-    texts = [json.dumps(data,ensure_ascii=False,indent=2) + "\n" for data in (glyph_data,stroke_data)]
-    exported_glyphs, exported_strokes = (json.loads(t) for t in texts)
-    error = verify(exported_glyphs["glyphs"],exported_strokes["shapes"],originals)
-    verify_standard(exported_glyphs["glyphs"],exported_strokes["sharedTemplates"],originals)
-    emit("逐字结构.json",texts[0],args.check)
-    emit("笔画原型.json",texts[1],args.check)
-    preview = safe(ANALYSIS / "工具/预览模板.html").read_text(encoding="utf-8")
+    variants, pending = collect_samples(glyphs, templates)
+    review = pending_records(pending, by_template)
+    stroke_data = {"shapes": shapes, "standards": templates, "pending": review}
+    preview = safe(PREVIEW).read_text(encoding="utf-8")
     payload = json.dumps([glyph_data,stroke_data],ensure_ascii=False,separators=(",",":")).replace("<","\\u003c")
-    if preview.count("{{ANALYSIS_DATA}}") != 1:
-        raise ValueError("The preview template must have one data placeholder")
-    emit("预览.html",preview.replace("{{ANALYSIS_DATA}}",payload),args.check)
+    pattern = r'(<script id="analysisData" type="application/json">).*?(</script>)'
+    preview, count = re.subn(pattern, lambda match: match[1] + payload + match[2], preview, flags=re.S)
+    if count != 1:
+        raise ValueError("预览.html 应有一个内嵌数据区")
+    if shape_counts or safe(INDEX).is_dir():
+        for template in templates:
+            number = template["id"]
+            instances = variants[number]
+            index = {"id": number, "label": template["label"], "variants": [
+                {"shapeId": shape, "strokes": entries} for shape, entries in instances.items() if shape is not None
+            ]}
+            if None in instances:
+                index["withoutOriginal"] = instances[None]
+            emit(INDEX / f"{number}.json", json_text(index), args.check)
+    if any(pending.values()) or safe(REVIEW).is_dir():
+        for record in review:
+            emit(REVIEW / f'{record["label"]}.json', json_text(record), args.check)
+    emit(PREVIEW, preview, args.check)
     print(json.dumps({**glyph_data["summary"],"maxSourceCoordinateError":error},ensure_ascii=False,indent=2))
 
 

@@ -1,0 +1,40 @@
+{
+  "id": 15,
+  "character": "和",
+  "width": 50.0,
+  "height": 80.0,
+  "strokeCount": 5,
+  "writingOrder": null,
+  "strokes": [
+    {
+      "sourceStrokeId": "S1",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S2",
+      "status": "shared",
+      "templateId": "B01",
+      "anchorX": 0.06,
+      "anchorY": 0.7,
+      "scaleX": 0.24,
+      "scaleY": 0.0,
+      "rotationDeg": 0.0
+    },
+    {
+      "sourceStrokeId": "S3",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S4",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S5",
+      "status": "pending",
+      "family": "曲线"
+    }
+  ]
+}

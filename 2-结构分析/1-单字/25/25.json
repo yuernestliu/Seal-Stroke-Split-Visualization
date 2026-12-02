@@ -1,0 +1,100 @@
+{
+  "id": 25,
+  "character": "说",
+  "width": 53.0,
+  "height": 78.0,
+  "strokeCount": 13,
+  "writingOrder": null,
+  "strokes": [
+    {
+      "sourceStrokeId": "S1",
+      "status": "shared",
+      "templateId": "B01",
+      "anchorX": 0.1132075472,
+      "anchorY": 0.8974358974,
+      "scaleX": 0.2075471698,
+      "scaleY": 0.0,
+      "rotationDeg": 0.0
+    },
+    {
+      "sourceStrokeId": "S2",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S3",
+      "status": "shared",
+      "templateId": "B01",
+      "anchorX": 0.0566037736,
+      "anchorY": 0.7435897436,
+      "scaleX": 0.3213091767,
+      "scaleY": 0.0,
+      "rotationDeg": 3.3664606634
+    },
+    {
+      "sourceStrokeId": "S4",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S5",
+      "status": "pending",
+      "family": "多子路径"
+    },
+    {
+      "sourceStrokeId": "S6",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S7",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S8",
+      "status": "shared",
+      "templateId": "B01",
+      "anchorX": 0.1320754717,
+      "anchorY": 0.3076923077,
+      "scaleX": 0.1886792453,
+      "scaleY": 0.0,
+      "rotationDeg": 0.0
+    },
+    {
+      "sourceStrokeId": "S9",
+      "status": "pending",
+      "family": "多子路径"
+    },
+    {
+      "sourceStrokeId": "S10",
+      "status": "shared",
+      "templateId": "B04",
+      "anchorX": 0.6037735849,
+      "anchorY": 0.5,
+      "scaleX": 0.0188679245,
+      "scaleY": 0.0256410256,
+      "rotationDeg": 0.0
+    },
+    {
+      "sourceStrokeId": "S11",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S12",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S13",
+      "status": "shared",
+      "templateId": "B01",
+      "anchorX": 0.5094339623,
+      "anchorY": 0.6538461538,
+      "scaleX": 0.2648239405,
+      "scaleY": 0.0,
+      "rotationDeg": 4.08561678
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": 20,
+  "character": "就",
+  "width": 60.0,
+  "height": 80.0,
+  "strokeCount": 8,
+  "writingOrder": null,
+  "strokes": [
+    {
+      "sourceStrokeId": "S1",
+      "status": "shared",
+      "templateId": "B04",
+      "anchorX": 0.3,
+      "anchorY": 0.875,
+      "scaleX": 0.25,
+      "scaleY": 0.1125,
+      "rotationDeg": 0.0
+    },
+    {
+      "sourceStrokeId": "S3",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S4",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S5",
+      "status": "shared",
+      "templateId": "B02",
+      "anchorX": 0.3,
+      "anchorY": 0.525,
+      "scaleX": 0.0,
+      "scaleY": 0.4625,
+      "rotationDeg": 0.0
+    },
+    {
+      "sourceStrokeId": "S6",
+      "status": "pending",
+      "family": "闭环待判"
+    },
+    {
+      "sourceStrokeId": "S7",
+      "status": "pending",
+      "family": "多子路径"
+    },
+    {
+      "sourceStrokeId": "S8",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S9",
+      "status": "pending",
+      "family": "曲线"
+    }
+  ]
+}

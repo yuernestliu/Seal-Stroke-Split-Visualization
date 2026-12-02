@@ -1,0 +1,20 @@
+{
+  "id": 5,
+  "character": "一",
+  "width": 64.0,
+  "height": 9.0,
+  "strokeCount": 1,
+  "writingOrder": null,
+  "strokes": [
+    {
+      "sourceStrokeId": "S1",
+      "status": "shared",
+      "templateId": "B01",
+      "anchorX": 0.0625,
+      "anchorY": 0.5555555556,
+      "scaleX": 0.859375,
+      "scaleY": 0.0,
+      "rotationDeg": 0.0
+    }
+  ]
+}

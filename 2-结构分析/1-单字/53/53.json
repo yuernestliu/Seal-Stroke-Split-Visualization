@@ -1,0 +1,105 @@
+{
+  "id": 53,
+  "character": "着",
+  "width": 45.0,
+  "height": 79.0,
+  "strokeCount": 13,
+  "writingOrder": null,
+  "strokes": [
+    {
+      "sourceStrokeId": "S1",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S2",
+      "status": "shared",
+      "templateId": "B02",
+      "anchorX": 0.2444444444,
+      "anchorY": 0.9746835443,
+      "scaleX": 0.0,
+      "scaleY": 0.2025316456,
+      "rotationDeg": 0.0
+    },
+    {
+      "sourceStrokeId": "S3",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S4",
+      "status": "shared",
+      "templateId": "B02",
+      "anchorX": 0.7111111111,
+      "anchorY": 0.9493670886,
+      "scaleX": 0.0,
+      "scaleY": 0.1776666943,
+      "rotationDeg": 4.08561678
+    },
+    {
+      "sourceStrokeId": "S5",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S6",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S7",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S8",
+      "status": "shared",
+      "templateId": "B01",
+      "anchorX": 0.3111111111,
+      "anchorY": 0.2151898734,
+      "scaleX": 0.3555555556,
+      "scaleY": 0.0,
+      "rotationDeg": 0.0
+    },
+    {
+      "sourceStrokeId": "S9",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S10",
+      "status": "shared",
+      "templateId": "B02",
+      "anchorX": 0.4666666667,
+      "anchorY": 0.7341772152,
+      "scaleX": 0.0,
+      "scaleY": 0.430565857,
+      "rotationDeg": 1.6846843179
+    },
+    {
+      "sourceStrokeId": "S11",
+      "status": "shared",
+      "templateId": "B01",
+      "anchorX": 0.3333333333,
+      "anchorY": 0.3037974684,
+      "scaleX": 0.3111111111,
+      "scaleY": 0.0,
+      "rotationDeg": 0.0
+    },
+    {
+      "sourceStrokeId": "S12",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S13",
+      "status": "shared",
+      "templateId": "B02",
+      "anchorX": 0.7555555556,
+      "anchorY": 0.4050632911,
+      "scaleX": 0.0,
+      "scaleY": 0.3455023814,
+      "rotationDeg": 8.4269690215
+    }
+  ]
+}

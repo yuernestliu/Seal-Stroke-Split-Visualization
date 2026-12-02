@@ -1,0 +1,125 @@
+{
+  "id": 13,
+  "character": "大",
+  "width": 59.0,
+  "height": 80.0,
+  "strokeCount": 3,
+  "source": {
+    "centerline": "字库/处理结果-current-167/09447_大_Z_說文‧大部/site-solid.svg",
+    "outline": "1-标准字库/13/outline.svg",
+    "original": "1-标准字库/13/原图.png",
+    "originalViewBoxOrigin": [
+      0.0,
+      0.0
+    ]
+  },
+  "strokes": [
+    {
+      "sourceStrokeId": "S1",
+      "shapeId": "P0041",
+      "x": 0.0338983051,
+      "y": 0.675,
+      "scaleX": 0.8983050847,
+      "scaleY": 0.15,
+      "classificationCandidate": null,
+      "geometryClass": "曲线",
+      "commands": [
+        [
+          "M",
+          0.0,
+          0.0833333333
+        ],
+        [
+          "Q",
+          0.358490566,
+          0.9166666667,
+          0.4716981132,
+          0.9583333333
+        ],
+        [
+          "Q",
+          0.5849056604,
+          1.0,
+          0.7924528302,
+          0.5
+        ],
+        [
+          "Q",
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "sourceStrokeId": "S2",
+      "shapeId": "P0042",
+      "x": 0.1355932203,
+      "y": 0.0625,
+      "scaleX": 0.3559322034,
+      "scaleY": 0.925,
+      "classificationCandidate": null,
+      "geometryClass": "曲线",
+      "commands": [
+        [
+          "M",
+          1.0,
+          1.0
+        ],
+        [
+          "Q",
+          0.9523809524,
+          0.4594594595,
+          0.8333333333,
+          0.3648648649
+        ],
+        [
+          "Q",
+          0.7142857143,
+          0.2702702703,
+          0.3571428571,
+          0.1351351351
+        ],
+        [
+          "Q",
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "sourceStrokeId": "S3",
+      "shapeId": "P0043",
+      "x": 0.5084745763,
+      "y": 0.05,
+      "scaleX": 0.3559322034,
+      "scaleY": 0.4375,
+      "classificationCandidate": null,
+      "geometryClass": "曲线",
+      "commands": [
+        [
+          "M",
+          0.0,
+          1.0
+        ],
+        [
+          "Q",
+          0.1904761905,
+          0.6285714286,
+          0.5952380952,
+          0.3142857143
+        ],
+        [
+          "Q",
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    }
+  ]
+}

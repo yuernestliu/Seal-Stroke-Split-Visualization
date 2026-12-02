@@ -1,0 +1,75 @@
+{
+  "id": 34,
+  "character": "时",
+  "width": 49.0,
+  "height": 79.0,
+  "strokeCount": 9,
+  "writingOrder": null,
+  "strokes": [
+    {
+      "sourceStrokeId": "S1",
+      "status": "pending",
+      "family": "闭环待判"
+    },
+    {
+      "sourceStrokeId": "S2",
+      "status": "shared",
+      "templateId": "B01",
+      "anchorX": 0.1020408163,
+      "anchorY": 0.582278481,
+      "scaleX": 0.1645358724,
+      "scaleY": 0.0,
+      "rotationDeg": 7.1250163489
+    },
+    {
+      "sourceStrokeId": "S3",
+      "status": "shared",
+      "templateId": "B01",
+      "anchorX": 0.387755102,
+      "anchorY": 0.6202531646,
+      "scaleX": 0.5106120818,
+      "scaleY": 0.0,
+      "rotationDeg": 2.2906100426
+    },
+    {
+      "sourceStrokeId": "S4",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S5",
+      "status": "shared",
+      "templateId": "B02",
+      "anchorX": 0.6530612245,
+      "anchorY": 0.9493670886,
+      "scaleX": 0.0,
+      "scaleY": 0.3037974684,
+      "rotationDeg": 0.0
+    },
+    {
+      "sourceStrokeId": "S6",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S7",
+      "status": "shared",
+      "templateId": "B01",
+      "anchorX": 0.4285714286,
+      "anchorY": 0.2151898734,
+      "scaleX": 0.3068019669,
+      "scaleY": 0.0,
+      "rotationDeg": 3.8140748343
+    },
+    {
+      "sourceStrokeId": "S9",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S10",
+      "status": "pending",
+      "family": "曲线"
+    }
+  ]
+}

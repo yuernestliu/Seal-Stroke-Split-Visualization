@@ -1,0 +1,110 @@
+{
+  "id": 40,
+  "character": "还",
+  "width": 53.0,
+  "height": 78.0,
+  "strokeCount": 14,
+  "writingOrder": null,
+  "strokes": [
+    {
+      "sourceStrokeId": "S1",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S2",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S3",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S4",
+      "status": "shared",
+      "templateId": "B02",
+      "anchorX": 0.2452830189,
+      "anchorY": 0.4871794872,
+      "scaleX": 0.0,
+      "scaleY": 0.2695358467,
+      "rotationDeg": -2.7263109939
+    },
+    {
+      "sourceStrokeId": "S5",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S6",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S7",
+      "status": "shared",
+      "templateId": "B04",
+      "anchorX": 0.641509434,
+      "anchorY": 0.9358974359,
+      "scaleX": 0.0566037736,
+      "scaleY": 0.1153846154,
+      "rotationDeg": 0.0
+    },
+    {
+      "sourceStrokeId": "S8",
+      "status": "shared",
+      "templateId": "B04",
+      "anchorX": 0.5283018868,
+      "anchorY": 0.9230769231,
+      "scaleX": 0.0566037736,
+      "scaleY": 0.1282051282,
+      "rotationDeg": 0.0
+    },
+    {
+      "sourceStrokeId": "S9",
+      "status": "shared",
+      "templateId": "B02",
+      "anchorX": 0.641509434,
+      "anchorY": 0.7435897436,
+      "scaleX": 0.0,
+      "scaleY": 0.1282051282,
+      "rotationDeg": 0.0
+    },
+    {
+      "sourceStrokeId": "S10",
+      "status": "shared",
+      "templateId": "B01",
+      "anchorX": 0.4528301887,
+      "anchorY": 0.5897435897,
+      "scaleX": 0.4339622642,
+      "scaleY": 0.0,
+      "rotationDeg": 0.0
+    },
+    {
+      "sourceStrokeId": "S11",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S12",
+      "status": "shared",
+      "templateId": "B06",
+      "anchorX": 0.4830483491,
+      "anchorY": 0.4743589744,
+      "scaleX": 0.3377063679,
+      "scaleY": 0.1025641026,
+      "rotationDeg": 0.0
+    },
+    {
+      "sourceStrokeId": "S13",
+      "status": "pending",
+      "family": "多子路径"
+    },
+    {
+      "sourceStrokeId": "S14",
+      "status": "pending",
+      "family": "多子路径"
+    }
+  ]
+}

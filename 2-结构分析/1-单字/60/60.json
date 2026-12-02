@@ -1,0 +1,30 @@
+{
+  "id": 60,
+  "character": "小",
+  "width": 52.0,
+  "height": 80.0,
+  "strokeCount": 3,
+  "writingOrder": null,
+  "strokes": [
+    {
+      "sourceStrokeId": "S1",
+      "status": "shared",
+      "templateId": "B02",
+      "anchorX": 0.4807692308,
+      "anchorY": 0.975,
+      "scaleX": 0.0,
+      "scaleY": 0.925,
+      "rotationDeg": 0.0
+    },
+    {
+      "sourceStrokeId": "S2",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S3",
+      "status": "pending",
+      "family": "曲线"
+    }
+  ]
+}

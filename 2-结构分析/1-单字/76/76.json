@@ -1,0 +1,55 @@
+{
+  "id": 76,
+  "character": "面",
+  "width": 55.0,
+  "height": 77.0,
+  "strokeCount": 6,
+  "writingOrder": null,
+  "strokes": [
+    {
+      "sourceStrokeId": "S1",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S2",
+      "status": "pending",
+      "family": "多子路径"
+    },
+    {
+      "sourceStrokeId": "S3",
+      "status": "shared",
+      "templateId": "B01",
+      "anchorX": 0.2909090909,
+      "anchorY": 0.3766233766,
+      "scaleX": 0.4363636364,
+      "scaleY": 0.0,
+      "rotationDeg": 0.0
+    },
+    {
+      "sourceStrokeId": "S4",
+      "status": "shared",
+      "templateId": "B01",
+      "anchorX": 0.2545454545,
+      "anchorY": 0.5324675325,
+      "scaleX": 0.4909090909,
+      "scaleY": 0.0,
+      "rotationDeg": 0.0
+    },
+    {
+      "sourceStrokeId": "S6",
+      "status": "shared",
+      "templateId": "B04",
+      "anchorX": 0.5272727273,
+      "anchorY": 0.7012987013,
+      "scaleX": 0.1454545455,
+      "scaleY": 0.0779220779,
+      "rotationDeg": 0.0
+    },
+    {
+      "sourceStrokeId": "S7",
+      "status": "pending",
+      "family": "曲线"
+    }
+  ]
+}

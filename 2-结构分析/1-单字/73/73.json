@@ -1,0 +1,55 @@
+{
+  "id": 73,
+  "character": "起",
+  "width": 66.0,
+  "height": 80.0,
+  "strokeCount": 7,
+  "writingOrder": null,
+  "strokes": [
+    {
+      "sourceStrokeId": "S1",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S3",
+      "status": "shared",
+      "templateId": "B04",
+      "anchorX": 0.2575757576,
+      "anchorY": 0.7,
+      "scaleX": 0.2272727273,
+      "scaleY": 0.15,
+      "rotationDeg": 0.0
+    },
+    {
+      "sourceStrokeId": "S4",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S5",
+      "status": "shared",
+      "templateId": "B02",
+      "anchorX": 0.2727272727,
+      "anchorY": 0.5875,
+      "scaleX": 0.0,
+      "scaleY": 0.425,
+      "rotationDeg": 0.0
+    },
+    {
+      "sourceStrokeId": "S6",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S7",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S8",
+      "status": "pending",
+      "family": "曲线"
+    }
+  ]
+}

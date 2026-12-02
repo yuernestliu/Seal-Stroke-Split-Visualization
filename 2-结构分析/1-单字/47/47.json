@@ -1,0 +1,35 @@
+{
+  "id": 47,
+  "character": "去",
+  "width": 62.0,
+  "height": 80.0,
+  "strokeCount": 4,
+  "writingOrder": null,
+  "strokes": [
+    {
+      "sourceStrokeId": "S1",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S2",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S3",
+      "status": "shared",
+      "templateId": "B02",
+      "anchorX": 0.5,
+      "anchorY": 0.9875,
+      "scaleX": 0.0,
+      "scaleY": 0.3752082755,
+      "rotationDeg": -1.909152433
+    },
+    {
+      "sourceStrokeId": "S4",
+      "status": "pending",
+      "family": "曲线"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": 8,
+  "character": "在",
+  "width": 62.0,
+  "height": 80.0,
+  "strokeCount": 6,
+  "writingOrder": null,
+  "strokes": [
+    {
+      "sourceStrokeId": "S1",
+      "status": "shared",
+      "templateId": "B02",
+      "anchorX": 0.2580645161,
+      "anchorY": 1.0,
+      "scaleX": 0.0,
+      "scaleY": 0.9375,
+      "rotationDeg": 0.0
+    },
+    {
+      "sourceStrokeId": "S2",
+      "status": "shared",
+      "templateId": "B01",
+      "anchorX": 0.0483870968,
+      "anchorY": 0.7875,
+      "scaleX": 0.4196648978,
+      "scaleY": 0.0,
+      "rotationDeg": -2.2025981618
+    },
+    {
+      "sourceStrokeId": "S3",
+      "status": "shared",
+      "templateId": "B01",
+      "anchorX": 0.0806451613,
+      "anchorY": 0.55,
+      "scaleX": 0.3548387097,
+      "scaleY": 0.0,
+      "rotationDeg": 0.0
+    },
+    {
+      "sourceStrokeId": "S4",
+      "status": "shared",
+      "templateId": "B02",
+      "anchorX": 0.7096774194,
+      "anchorY": 0.95,
+      "scaleX": 0.0,
+      "scaleY": 0.6376225372,
+      "rotationDeg": -1.1233027141
+    },
+    {
+      "sourceStrokeId": "S5",
+      "status": "shared",
+      "templateId": "B01",
+      "anchorX": 0.5161290323,
+      "anchorY": 0.5625,
+      "scaleX": 0.38743265,
+      "scaleY": 0.0,
+      "rotationDeg": 2.3859440304
+    },
+    {
+      "sourceStrokeId": "S6",
+      "status": "shared",
+      "templateId": "B01",
+      "anchorX": 0.5,
+      "anchorY": 0.3,
+      "scaleX": 0.435483871,
+      "scaleY": 0.0,
+      "rotationDeg": 0.0
+    }
+  ]
+}

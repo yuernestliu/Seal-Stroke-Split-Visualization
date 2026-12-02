@@ -1,0 +1,75 @@
+{
+  "id": 61,
+  "character": "想",
+  "width": 50.0,
+  "height": 80.0,
+  "strokeCount": 10,
+  "writingOrder": null,
+  "strokes": [
+    {
+      "sourceStrokeId": "S1",
+      "status": "shared",
+      "templateId": "B02",
+      "anchorX": 0.26,
+      "anchorY": 0.9875,
+      "scaleX": 0.0,
+      "scaleY": 0.4875,
+      "rotationDeg": 0.0
+    },
+    {
+      "sourceStrokeId": "S2",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S3",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S4",
+      "status": "pending",
+      "family": "多子路径"
+    },
+    {
+      "sourceStrokeId": "S5",
+      "status": "shared",
+      "templateId": "B01",
+      "anchorX": 0.62,
+      "anchorY": 0.7125,
+      "scaleX": 0.280713377,
+      "scaleY": 0.0,
+      "rotationDeg": -4.08561678
+    },
+    {
+      "sourceStrokeId": "S6",
+      "status": "shared",
+      "templateId": "B01",
+      "anchorX": 0.6,
+      "anchorY": 0.8,
+      "scaleX": 0.3,
+      "scaleY": 0.0,
+      "rotationDeg": 0.0
+    },
+    {
+      "sourceStrokeId": "S7",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S9",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S10",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S11",
+      "status": "pending",
+      "family": "曲线"
+    }
+  ]
+}

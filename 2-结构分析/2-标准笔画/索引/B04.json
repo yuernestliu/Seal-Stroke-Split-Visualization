@@ -1,0 +1,156 @@
+{
+  "id": "B04",
+  "label": "右斜线",
+  "variants": [
+    {
+      "shapeId": "P0003",
+      "strokes": [
+        {
+          "glyphId": 20,
+          "character": "就",
+          "sourceStrokeId": "S1"
+        },
+        {
+          "glyphId": 25,
+          "character": "说",
+          "sourceStrokeId": "S10"
+        },
+        {
+          "glyphId": 26,
+          "character": "么",
+          "sourceStrokeId": "S8"
+        },
+        {
+          "glyphId": 26,
+          "character": "么",
+          "sourceStrokeId": "S14"
+        },
+        {
+          "glyphId": 38,
+          "character": "能",
+          "sourceStrokeId": "S2"
+        },
+        {
+          "glyphId": 38,
+          "character": "能",
+          "sourceStrokeId": "S5"
+        },
+        {
+          "glyphId": 38,
+          "character": "能",
+          "sourceStrokeId": "S7"
+        },
+        {
+          "glyphId": 38,
+          "character": "能",
+          "sourceStrokeId": "S9"
+        },
+        {
+          "glyphId": 40,
+          "character": "还",
+          "sourceStrokeId": "S7"
+        },
+        {
+          "glyphId": 40,
+          "character": "还",
+          "sourceStrokeId": "S8"
+        },
+        {
+          "glyphId": 45,
+          "character": "都",
+          "sourceStrokeId": "S6"
+        },
+        {
+          "glyphId": 46,
+          "character": "学",
+          "sourceStrokeId": "S3"
+        },
+        {
+          "glyphId": 46,
+          "character": "学",
+          "sourceStrokeId": "S5"
+        },
+        {
+          "glyphId": 46,
+          "character": "学",
+          "sourceStrokeId": "S16"
+        },
+        {
+          "glyphId": 49,
+          "character": "多",
+          "sourceStrokeId": "S6"
+        },
+        {
+          "glyphId": 58,
+          "character": "成",
+          "sourceStrokeId": "S5"
+        },
+        {
+          "glyphId": 70,
+          "character": "实",
+          "sourceStrokeId": "S9"
+        },
+        {
+          "glyphId": 72,
+          "character": "进",
+          "sourceStrokeId": "S8"
+        },
+        {
+          "glyphId": 72,
+          "character": "进",
+          "sourceStrokeId": "S13"
+        },
+        {
+          "glyphId": 72,
+          "character": "进",
+          "sourceStrokeId": "S14"
+        },
+        {
+          "glyphId": 73,
+          "character": "起",
+          "sourceStrokeId": "S3"
+        },
+        {
+          "glyphId": 76,
+          "character": "面",
+          "sourceStrokeId": "S6"
+        },
+        {
+          "glyphId": 77,
+          "character": "点",
+          "sourceStrokeId": "S4"
+        },
+        {
+          "glyphId": 77,
+          "character": "点",
+          "sourceStrokeId": "S8"
+        },
+        {
+          "glyphId": 77,
+          "character": "点",
+          "sourceStrokeId": "S14"
+        },
+        {
+          "glyphId": 87,
+          "character": "样",
+          "sourceStrokeId": "S2"
+        },
+        {
+          "glyphId": 87,
+          "character": "样",
+          "sourceStrokeId": "S4"
+        },
+        {
+          "glyphId": 92,
+          "character": "前",
+          "sourceStrokeId": "S3"
+        },
+        {
+          "glyphId": 95,
+          "character": "产",
+          "sourceStrokeId": "S6"
+        }
+      ]
+    }
+  ]
+}

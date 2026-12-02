@@ -1,0 +1,45 @@
+{
+  "id": 12,
+  "character": "来",
+  "width": 48.0,
+  "height": 81.0,
+  "strokeCount": 5,
+  "writingOrder": null,
+  "strokes": [
+    {
+      "sourceStrokeId": "S1",
+      "status": "shared",
+      "templateId": "B02",
+      "anchorX": 0.5,
+      "anchorY": 0.975308642,
+      "scaleX": 0.0,
+      "scaleY": 0.9136636599,
+      "rotationDeg": -0.7742201649
+    },
+    {
+      "sourceStrokeId": "S2",
+      "status": "pending",
+      "family": "多子路径"
+    },
+    {
+      "sourceStrokeId": "S4",
+      "status": "pending",
+      "family": "多子路径"
+    },
+    {
+      "sourceStrokeId": "S5",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S6",
+      "status": "shared",
+      "templateId": "B01",
+      "anchorX": 0.2083333333,
+      "anchorY": 0.8395061728,
+      "scaleX": 0.5833333333,
+      "scaleY": 0.0,
+      "rotationDeg": 0.0
+    }
+  ]
+}

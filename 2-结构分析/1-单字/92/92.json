@@ -1,0 +1,70 @@
+{
+  "id": 92,
+  "character": "前",
+  "width": 46.0,
+  "height": 80.0,
+  "strokeCount": 8,
+  "writingOrder": null,
+  "strokes": [
+    {
+      "sourceStrokeId": "S1",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S2",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S3",
+      "status": "shared",
+      "templateId": "B04",
+      "anchorX": 0.2608695652,
+      "anchorY": 0.2875,
+      "scaleX": 0.1956521739,
+      "scaleY": 0.025,
+      "rotationDeg": 0.0
+    },
+    {
+      "sourceStrokeId": "S4",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S5",
+      "status": "pending",
+      "family": "多子路径"
+    },
+    {
+      "sourceStrokeId": "S6",
+      "status": "shared",
+      "templateId": "B02",
+      "anchorX": 0.4130434783,
+      "anchorY": 0.9875,
+      "scaleX": 0.0,
+      "scaleY": 0.2625,
+      "rotationDeg": 0.0
+    },
+    {
+      "sourceStrokeId": "S7",
+      "status": "shared",
+      "templateId": "B01",
+      "anchorX": 0.3043478261,
+      "anchorY": 0.5,
+      "scaleX": 0.2401165439,
+      "scaleY": 0.0,
+      "rotationDeg": -5.1944289077
+    },
+    {
+      "sourceStrokeId": "S8",
+      "status": "shared",
+      "templateId": "B01",
+      "anchorX": 0.2608695652,
+      "anchorY": 0.4,
+      "scaleX": 0.3721139732,
+      "scaleY": 0.0,
+      "rotationDeg": -6.7098368078
+    }
+  ]
+}

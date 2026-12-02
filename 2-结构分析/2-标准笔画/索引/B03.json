@@ -1,0 +1,101 @@
+{
+  "id": "B03",
+  "label": "左斜线",
+  "variants": [
+    {
+      "shapeId": "P0024",
+      "strokes": [
+        {
+          "glyphId": 19,
+          "character": "为",
+          "sourceStrokeId": "S9"
+        },
+        {
+          "glyphId": 21,
+          "character": "到",
+          "sourceStrokeId": "S9"
+        },
+        {
+          "glyphId": 26,
+          "character": "么",
+          "sourceStrokeId": "S13"
+        },
+        {
+          "glyphId": 32,
+          "character": "发",
+          "sourceStrokeId": "S3"
+        },
+        {
+          "glyphId": 41,
+          "character": "过",
+          "sourceStrokeId": "S2"
+        },
+        {
+          "glyphId": 46,
+          "character": "学",
+          "sourceStrokeId": "S4"
+        },
+        {
+          "glyphId": 46,
+          "character": "学",
+          "sourceStrokeId": "S7"
+        },
+        {
+          "glyphId": 46,
+          "character": "学",
+          "sourceStrokeId": "S8"
+        },
+        {
+          "glyphId": 46,
+          "character": "学",
+          "sourceStrokeId": "S9"
+        },
+        {
+          "glyphId": 50,
+          "character": "家",
+          "sourceStrokeId": "S3"
+        },
+        {
+          "glyphId": 69,
+          "character": "方",
+          "sourceStrokeId": "S4"
+        },
+        {
+          "glyphId": 77,
+          "character": "点",
+          "sourceStrokeId": "S1"
+        },
+        {
+          "glyphId": 77,
+          "character": "点",
+          "sourceStrokeId": "S13"
+        },
+        {
+          "glyphId": 83,
+          "character": "法",
+          "sourceStrokeId": "S9"
+        },
+        {
+          "glyphId": 83,
+          "character": "法",
+          "sourceStrokeId": "S18"
+        },
+        {
+          "glyphId": 87,
+          "character": "样",
+          "sourceStrokeId": "S1"
+        },
+        {
+          "glyphId": 87,
+          "character": "样",
+          "sourceStrokeId": "S18"
+        },
+        {
+          "glyphId": 90,
+          "character": "长",
+          "sourceStrokeId": "S1"
+        }
+      ]
+    }
+  ]
+}

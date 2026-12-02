@@ -1,0 +1,35 @@
+{
+  "id": 17,
+  "character": "上",
+  "width": 56.0,
+  "height": 73.0,
+  "strokeCount": 3,
+  "writingOrder": null,
+  "strokes": [
+    {
+      "sourceStrokeId": "S1",
+      "status": "shared",
+      "templateId": "B01",
+      "anchorX": 0.4464285714,
+      "anchorY": 0.3424657534,
+      "scaleX": 0.375,
+      "scaleY": 0.0,
+      "rotationDeg": 0.0
+    },
+    {
+      "sourceStrokeId": "S2",
+      "status": "shared",
+      "templateId": "B01",
+      "anchorX": 0.0714285714,
+      "anchorY": 0.0547945205,
+      "scaleX": 0.8573288489,
+      "scaleY": 0.0,
+      "rotationDeg": 1.193489424
+    },
+    {
+      "sourceStrokeId": "S3",
+      "status": "pending",
+      "family": "曲线"
+    }
+  ]
+}

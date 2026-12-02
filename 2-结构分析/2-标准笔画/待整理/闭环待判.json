@@ -1,0 +1,129 @@
+{
+  "label": "闭环待判",
+  "draftDrawing": {
+    "description": "暂用扁圆角闭环作为试画，逐例判断可否归到圆圈或方块。",
+    "commands": [
+      [
+        "M",
+        0,
+        0
+      ],
+      [
+        "C",
+        0.42,
+        0.02,
+        0.64,
+        0.02,
+        0.72,
+        -0.14
+      ],
+      [
+        "C",
+        0.78,
+        -0.3,
+        0.69,
+        -0.56,
+        0.49,
+        -0.59
+      ],
+      [
+        "C",
+        0.2,
+        -0.64,
+        -0.23,
+        -0.55,
+        -0.25,
+        -0.31
+      ],
+      [
+        "Q",
+        -0.26,
+        -0.09,
+        0,
+        0
+      ]
+    ]
+  },
+  "strokes": [
+    {
+      "glyphId": 3,
+      "character": "是",
+      "sourceStrokeId": "S1",
+      "shapeId": "P0007",
+      "suggestedTemplateId": null,
+      "note": ""
+    },
+    {
+      "glyphId": 16,
+      "character": "要",
+      "sourceStrokeId": "S12",
+      "shapeId": "P0057",
+      "suggestedTemplateId": null,
+      "note": ""
+    },
+    {
+      "glyphId": 20,
+      "character": "就",
+      "sourceStrokeId": "S6",
+      "shapeId": "P0071",
+      "suggestedTemplateId": null,
+      "note": ""
+    },
+    {
+      "glyphId": 22,
+      "character": "国",
+      "sourceStrokeId": "S1",
+      "shapeId": "P0078",
+      "suggestedTemplateId": null,
+      "note": ""
+    },
+    {
+      "glyphId": 26,
+      "character": "么",
+      "sourceStrokeId": "S11",
+      "shapeId": "P0104",
+      "suggestedTemplateId": null,
+      "note": ""
+    },
+    {
+      "glyphId": 34,
+      "character": "时",
+      "sourceStrokeId": "S1",
+      "shapeId": "P0133",
+      "suggestedTemplateId": null,
+      "note": ""
+    },
+    {
+      "glyphId": 45,
+      "character": "都",
+      "sourceStrokeId": "S4",
+      "shapeId": "P0198",
+      "suggestedTemplateId": null,
+      "note": ""
+    },
+    {
+      "glyphId": 63,
+      "character": "经",
+      "sourceStrokeId": "S3",
+      "shapeId": "P0278",
+      "suggestedTemplateId": null,
+      "note": ""
+    },
+    {
+      "glyphId": 78,
+      "character": "高",
+      "sourceStrokeId": "S5",
+      "shapeId": "P0340",
+      "suggestedTemplateId": null,
+      "note": ""
+    },
+    {
+      "glyphId": 82,
+      "character": "事",
+      "sourceStrokeId": "S4",
+      "shapeId": "P0351",
+      "suggestedTemplateId": null,
+      "note": ""
+    }
+  ]
+}

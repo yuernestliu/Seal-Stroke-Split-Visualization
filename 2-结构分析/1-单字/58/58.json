@@ -1,0 +1,65 @@
+{
+  "id": 58,
+  "character": "成",
+  "width": 51.0,
+  "height": 80.0,
+  "strokeCount": 8,
+  "writingOrder": null,
+  "strokes": [
+    {
+      "sourceStrokeId": "S1",
+      "status": "shared",
+      "templateId": "B01",
+      "anchorX": 0.1176470588,
+      "anchorY": 0.7625,
+      "scaleX": 0.7450980392,
+      "scaleY": 0.0,
+      "rotationDeg": 0.0
+    },
+    {
+      "sourceStrokeId": "S2",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S3",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S4",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S5",
+      "status": "shared",
+      "templateId": "B04",
+      "anchorX": 0.3725490196,
+      "anchorY": 0.6,
+      "scaleX": 0.1960784314,
+      "scaleY": 0.075,
+      "rotationDeg": 0.0
+    },
+    {
+      "sourceStrokeId": "S7",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S10",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S11",
+      "status": "shared",
+      "templateId": "B02",
+      "anchorX": 0.3725490196,
+      "anchorY": 0.5375,
+      "scaleX": 0.0,
+      "scaleY": 0.45,
+      "rotationDeg": 0.0
+    }
+  ]
+}

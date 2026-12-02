@@ -1,0 +1,25 @@
+{
+  "id": 2,
+  "character": "了",
+  "width": 40.0,
+  "height": 80.0,
+  "strokeCount": 2,
+  "writingOrder": null,
+  "strokes": [
+    {
+      "sourceStrokeId": "S1",
+      "status": "shared",
+      "templateId": "B06",
+      "anchorX": 0.08125,
+      "anchorY": 0.85234375,
+      "scaleX": 0.78125,
+      "scaleY": 0.2703125,
+      "rotationDeg": 0.0
+    },
+    {
+      "sourceStrokeId": "S2",
+      "status": "pending",
+      "family": "曲线"
+    }
+  ]
+}

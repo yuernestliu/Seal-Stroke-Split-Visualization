@@ -1,0 +1,290 @@
+{
+  "id": 58,
+  "character": "成",
+  "width": 51.0,
+  "height": 80.0,
+  "strokeCount": 8,
+  "source": {
+    "centerline": "字库/处理结果-current-167/11728_成_Z_說文‧戊部/site-solid.svg",
+    "outline": "1-标准字库/58/outline.svg",
+    "original": "1-标准字库/58/原图.png",
+    "originalViewBoxOrigin": [
+      0.0,
+      0.0
+    ],
+    "legacySkeletonStrokeIds": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S10",
+      "S11"
+    ]
+  },
+  "strokes": [
+    {
+      "sourceStrokeId": "S1",
+      "shapeId": "P0002",
+      "x": 0.1176470588,
+      "y": 0.7625,
+      "scaleX": 0.7450980392,
+      "scaleY": 0.0,
+      "classificationCandidate": {
+        "family": "横",
+        "directionAngleDeg": 0.0,
+        "nearThreshold": false
+      },
+      "geometryClass": "横直线",
+      "commands": [
+        [
+          "M",
+          0.0,
+          0.0
+        ],
+        [
+          "L",
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "sourceStrokeId": "S2",
+      "shapeId": "P0252",
+      "x": 0.5882352941,
+      "y": 0.225,
+      "scaleX": 0.3333333333,
+      "scaleY": 0.75,
+      "classificationCandidate": null,
+      "geometryClass": "曲线",
+      "commands": [
+        [
+          "M",
+          0.0,
+          1.0
+        ],
+        [
+          "Q",
+          0.1176470588,
+          0.3833333333,
+          0.2352941176,
+          0.3
+        ],
+        [
+          "Q",
+          0.3529411765,
+          0.2166666667,
+          0.6764705882,
+          0.1083333333
+        ],
+        [
+          "Q",
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "sourceStrokeId": "S3",
+      "shapeId": "P0253",
+      "x": 0.0588235294,
+      "y": 0.0875,
+      "scaleX": 0.0392156863,
+      "scaleY": 0.725,
+      "classificationCandidate": null,
+      "geometryClass": "曲线",
+      "commands": [
+        [
+          "M",
+          0.5,
+          1.0
+        ],
+        [
+          "Q",
+          1.0,
+          0.3448275862,
+          0.5,
+          0.1724137931
+        ],
+        [
+          "Q",
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "sourceStrokeId": "S4",
+      "shapeId": "P0254",
+      "x": 0.5882352941,
+      "y": 0.85,
+      "scaleX": 0.1764705882,
+      "scaleY": 0.1125,
+      "classificationCandidate": null,
+      "geometryClass": "曲线",
+      "commands": [
+        [
+          "M",
+          1.0,
+          1.0
+        ],
+        [
+          "Q",
+          1.0,
+          0.2222222222,
+          0.5,
+          0.1111111111
+        ],
+        [
+          "Q",
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "sourceStrokeId": "S5",
+      "shapeId": "P0003",
+      "x": 0.3725490196,
+      "y": 0.525,
+      "scaleX": 0.1960784314,
+      "scaleY": 0.075,
+      "classificationCandidate": {
+        "family": "斜",
+        "directionAngleDeg": -30.96,
+        "nearThreshold": false
+      },
+      "geometryClass": "斜直线",
+      "commands": [
+        [
+          "M",
+          0.0,
+          1.0
+        ],
+        [
+          "L",
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "sourceStrokeId": "S7",
+      "shapeId": "P0255",
+      "x": 0.568627451,
+      "y": 0.0625,
+      "scaleX": 0.3137254902,
+      "scaleY": 0.6,
+      "classificationCandidate": null,
+      "geometryClass": "曲线",
+      "commands": [
+        [
+          "M",
+          1.0,
+          1.0
+        ],
+        [
+          "Q",
+          0.375,
+          0.8333333333,
+          0.21875,
+          0.7083333333
+        ],
+        [
+          "Q",
+          0.0625,
+          0.5833333333,
+          0.03125,
+          0.4270833333
+        ],
+        [
+          "Q",
+          0.0,
+          0.2708333333,
+          0.125,
+          0.1354166667
+        ],
+        [
+          "Q",
+          0.25,
+          0.0,
+          0.25,
+          0.0
+        ]
+      ]
+    },
+    {
+      "sourceStrokeId": "S10",
+      "shapeId": "P0256",
+      "x": 0.1960784314,
+      "y": 0.5375,
+      "scaleX": 0.1764705882,
+      "scaleY": 0.2375,
+      "classificationCandidate": null,
+      "geometryClass": "曲线",
+      "commands": [
+        [
+          "M",
+          1.0,
+          1.0
+        ],
+        [
+          "Q",
+          1.0,
+          0.3684210526,
+          0.7777777778,
+          0.2368421053
+        ],
+        [
+          "Q",
+          0.5555555556,
+          0.1052631579,
+          0.2777777778,
+          0.0526315789
+        ],
+        [
+          "Q",
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "sourceStrokeId": "S11",
+      "shapeId": "P0010",
+      "x": 0.3725490196,
+      "y": 0.0875,
+      "scaleX": 0.0,
+      "scaleY": 0.45,
+      "classificationCandidate": {
+        "family": "竖",
+        "directionAngleDeg": -90.0,
+        "nearThreshold": false
+      },
+      "geometryClass": "纵直线",
+      "commands": [
+        [
+          "M",
+          0.0,
+          1.0
+        ],
+        [
+          "L",
+          0.0,
+          0.0
+        ]
+      ]
+    }
+  ]
+}

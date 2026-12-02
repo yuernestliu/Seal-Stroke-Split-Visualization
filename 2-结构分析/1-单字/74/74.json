@@ -1,0 +1,55 @@
+{
+  "id": 74,
+  "character": "主",
+  "width": 52.0,
+  "height": 80.0,
+  "strokeCount": 5,
+  "writingOrder": null,
+  "strokes": [
+    {
+      "sourceStrokeId": "S1",
+      "status": "shared",
+      "templateId": "B02",
+      "anchorX": 0.5,
+      "anchorY": 0.95,
+      "scaleX": 0.0,
+      "scaleY": 0.3375,
+      "rotationDeg": 0.0
+    },
+    {
+      "sourceStrokeId": "S2",
+      "status": "shared",
+      "templateId": "B01",
+      "anchorX": 0.1346153846,
+      "anchorY": 0.275,
+      "scaleX": 0.7310222234,
+      "scaleY": 0.0,
+      "rotationDeg": 1.5074357588
+    },
+    {
+      "sourceStrokeId": "S3",
+      "status": "shared",
+      "templateId": "B02",
+      "anchorX": 0.5,
+      "anchorY": 0.475,
+      "scaleX": 0.0,
+      "scaleY": 0.4001952648,
+      "rotationDeg": -1.7899106082
+    },
+    {
+      "sourceStrokeId": "S4",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S5",
+      "status": "shared",
+      "templateId": "B01",
+      "anchorX": 0.0576923077,
+      "anchorY": 0.05,
+      "scaleX": 0.88482439,
+      "scaleY": 0.0,
+      "rotationDeg": 1.2453642668
+    }
+  ]
+}

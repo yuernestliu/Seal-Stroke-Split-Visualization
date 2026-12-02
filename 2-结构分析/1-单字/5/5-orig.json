@@ -1,0 +1,44 @@
+{
+  "id": 5,
+  "character": "一",
+  "width": 64.0,
+  "height": 9.0,
+  "strokeCount": 1,
+  "source": {
+    "centerline": "字库/处理结果-current-167/06592_一_Z_說文‧一部/site-solid.svg",
+    "outline": "1-标准字库/5/outline.svg",
+    "original": "1-标准字库/5/原图.png",
+    "originalViewBoxOrigin": [
+      0.0,
+      0.0
+    ]
+  },
+  "strokes": [
+    {
+      "sourceStrokeId": "S1",
+      "shapeId": "P0002",
+      "x": 0.0625,
+      "y": 0.5555555556,
+      "scaleX": 0.859375,
+      "scaleY": 0.0,
+      "classificationCandidate": {
+        "family": "横",
+        "directionAngleDeg": 0.0,
+        "nearThreshold": false
+      },
+      "geometryClass": "横直线",
+      "commands": [
+        [
+          "M",
+          0.0,
+          0.0
+        ],
+        [
+          "L",
+          1.0,
+          0.0
+        ]
+      ]
+    }
+  ]
+}

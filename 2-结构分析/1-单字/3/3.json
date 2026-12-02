@@ -1,0 +1,55 @@
+{
+  "id": 3,
+  "character": "是",
+  "width": 56.0,
+  "height": 80.0,
+  "strokeCount": 6,
+  "writingOrder": null,
+  "strokes": [
+    {
+      "sourceStrokeId": "S1",
+      "status": "pending",
+      "family": "闭环待判"
+    },
+    {
+      "sourceStrokeId": "S2",
+      "status": "shared",
+      "templateId": "B01",
+      "anchorX": 0.2321428571,
+      "anchorY": 0.875,
+      "scaleX": 0.5357142857,
+      "scaleY": 0.0,
+      "rotationDeg": 0.0
+    },
+    {
+      "sourceStrokeId": "S3",
+      "status": "shared",
+      "templateId": "B01",
+      "anchorX": 0.0714285714,
+      "anchorY": 0.575,
+      "scaleX": 0.8392857143,
+      "scaleY": 0.0,
+      "rotationDeg": 0.0
+    },
+    {
+      "sourceStrokeId": "S4",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S5",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S6",
+      "status": "shared",
+      "templateId": "B02",
+      "anchorX": 0.4464285714,
+      "anchorY": 0.5875,
+      "scaleX": 0.0,
+      "scaleY": 0.4625,
+      "rotationDeg": 0.0
+    }
+  ]
+}

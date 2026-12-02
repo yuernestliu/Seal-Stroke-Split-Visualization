@@ -1,0 +1,40 @@
+{
+  "id": 64,
+  "character": "工",
+  "width": 63.0,
+  "height": 67.0,
+  "strokeCount": 3,
+  "writingOrder": null,
+  "strokes": [
+    {
+      "sourceStrokeId": "S1",
+      "status": "shared",
+      "templateId": "B02",
+      "anchorX": 0.4920634921,
+      "anchorY": 0.9552238806,
+      "scaleX": 0.0,
+      "scaleY": 0.8956467575,
+      "rotationDeg": 0.9548412539
+    },
+    {
+      "sourceStrokeId": "S2",
+      "status": "shared",
+      "templateId": "B01",
+      "anchorX": 0.0634920635,
+      "anchorY": 0.0746268657,
+      "scaleX": 0.8572898169,
+      "scaleY": 0.0,
+      "rotationDeg": 1.0609116903
+    },
+    {
+      "sourceStrokeId": "S3",
+      "status": "shared",
+      "templateId": "B01",
+      "anchorX": 0.0952380952,
+      "anchorY": 0.9402985075,
+      "scaleX": 0.7619047619,
+      "scaleY": 0.0,
+      "rotationDeg": 0.0
+    }
+  ]
+}

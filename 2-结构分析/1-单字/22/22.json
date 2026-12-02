@@ -1,0 +1,55 @@
+{
+  "id": 22,
+  "character": "国",
+  "width": 46.0,
+  "height": 69.0,
+  "strokeCount": 7,
+  "writingOrder": null,
+  "strokes": [
+    {
+      "sourceStrokeId": "S1",
+      "status": "pending",
+      "family": "闭环待判"
+    },
+    {
+      "sourceStrokeId": "S2",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S3",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S6",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S7",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S8",
+      "status": "shared",
+      "templateId": "B01",
+      "anchorX": 0.1956521739,
+      "anchorY": 0.6811594203,
+      "scaleX": 0.5873589603,
+      "scaleY": 0.0,
+      "rotationDeg": 2.1210963967
+    },
+    {
+      "sourceStrokeId": "S9",
+      "status": "shared",
+      "templateId": "B06",
+      "anchorX": 0.0652173913,
+      "anchorY": 0.5029013813,
+      "scaleX": 0.8260869565,
+      "scaleY": 0.8782552083,
+      "rotationDeg": 0.0
+    }
+  ]
+}

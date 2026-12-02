@@ -1,0 +1,65 @@
+{
+  "id": 50,
+  "character": "家",
+  "width": 55.0,
+  "height": 80.0,
+  "strokeCount": 8,
+  "writingOrder": null,
+  "strokes": [
+    {
+      "sourceStrokeId": "S1",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S2",
+      "status": "shared",
+      "templateId": "B02",
+      "anchorX": 0.4909090909,
+      "anchorY": 0.9875,
+      "scaleX": 0.0,
+      "scaleY": 0.0883883476,
+      "rotationDeg": -8.1301023542
+    },
+    {
+      "sourceStrokeId": "S3",
+      "status": "shared",
+      "templateId": "B03",
+      "anchorX": 0.4909090909,
+      "anchorY": 0.5625,
+      "scaleX": 0.2181818182,
+      "scaleY": 0.125,
+      "rotationDeg": 0.0
+    },
+    {
+      "sourceStrokeId": "S4",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S5",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S6",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S7",
+      "status": "shared",
+      "templateId": "B01",
+      "anchorX": 0.2363636364,
+      "anchorY": 0.7625,
+      "scaleX": 0.5275861138,
+      "scaleY": 0.0,
+      "rotationDeg": 1.9749340109
+    },
+    {
+      "sourceStrokeId": "S8",
+      "status": "pending",
+      "family": "曲线"
+    }
+  ]
+}

@@ -1,0 +1,240 @@
+{
+  "label": "多子路径",
+  "draftDrawing": {
+    "description": "暂用两段分开的中心线作为试画，待逐例核对各段是否应归为一笔。",
+    "commands": [
+      [
+        "M",
+        0,
+        0
+      ],
+      [
+        "L",
+        -0.3,
+        -0.21
+      ],
+      [
+        "M",
+        -0.41,
+        -0.33
+      ],
+      [
+        "Q",
+        -0.67,
+        -0.54,
+        -0.9,
+        -1
+      ]
+    ]
+  },
+  "strokes": [
+    {
+      "glyphId": 4,
+      "character": "我",
+      "sourceStrokeId": "S7",
+      "shapeId": "P0016",
+      "suggestedTemplateId": null,
+      "note": ""
+    },
+    {
+      "glyphId": 7,
+      "character": "有",
+      "sourceStrokeId": "S1",
+      "shapeId": "P0019",
+      "suggestedTemplateId": null,
+      "note": ""
+    },
+    {
+      "glyphId": 12,
+      "character": "来",
+      "sourceStrokeId": "S2",
+      "shapeId": "P0038",
+      "suggestedTemplateId": null,
+      "note": ""
+    },
+    {
+      "glyphId": 12,
+      "character": "来",
+      "sourceStrokeId": "S4",
+      "shapeId": "P0039",
+      "suggestedTemplateId": null,
+      "note": ""
+    },
+    {
+      "glyphId": 16,
+      "character": "要",
+      "sourceStrokeId": "S10",
+      "shapeId": "P0056",
+      "suggestedTemplateId": null,
+      "note": ""
+    },
+    {
+      "glyphId": 19,
+      "character": "为",
+      "sourceStrokeId": "S12",
+      "shapeId": "P0067",
+      "suggestedTemplateId": null,
+      "note": ""
+    },
+    {
+      "glyphId": 20,
+      "character": "就",
+      "sourceStrokeId": "S7",
+      "shapeId": "P0072",
+      "suggestedTemplateId": null,
+      "note": ""
+    },
+    {
+      "glyphId": 21,
+      "character": "到",
+      "sourceStrokeId": "S2",
+      "shapeId": "P0076",
+      "suggestedTemplateId": null,
+      "note": ""
+    },
+    {
+      "glyphId": 25,
+      "character": "说",
+      "sourceStrokeId": "S5",
+      "shapeId": "P0095",
+      "suggestedTemplateId": null,
+      "note": ""
+    },
+    {
+      "glyphId": 25,
+      "character": "说",
+      "sourceStrokeId": "S9",
+      "shapeId": "P0098",
+      "suggestedTemplateId": null,
+      "note": ""
+    },
+    {
+      "glyphId": 40,
+      "character": "还",
+      "sourceStrokeId": "S13",
+      "shapeId": "P0171",
+      "suggestedTemplateId": null,
+      "note": ""
+    },
+    {
+      "glyphId": 40,
+      "character": "还",
+      "sourceStrokeId": "S14",
+      "shapeId": "P0172",
+      "suggestedTemplateId": null,
+      "note": ""
+    },
+    {
+      "glyphId": 41,
+      "character": "过",
+      "sourceStrokeId": "S11",
+      "shapeId": "P0179",
+      "suggestedTemplateId": null,
+      "note": ""
+    },
+    {
+      "glyphId": 56,
+      "character": "后",
+      "sourceStrokeId": "S3",
+      "shapeId": "P0247",
+      "suggestedTemplateId": null,
+      "note": ""
+    },
+    {
+      "glyphId": 61,
+      "character": "想",
+      "sourceStrokeId": "S4",
+      "shapeId": "P0272",
+      "suggestedTemplateId": null,
+      "note": ""
+    },
+    {
+      "glyphId": 66,
+      "character": "动",
+      "sourceStrokeId": "S1",
+      "shapeId": "P0292",
+      "suggestedTemplateId": null,
+      "note": ""
+    },
+    {
+      "glyphId": 68,
+      "character": "业",
+      "sourceStrokeId": "S1",
+      "shapeId": "P0300",
+      "suggestedTemplateId": null,
+      "note": ""
+    },
+    {
+      "glyphId": 76,
+      "character": "面",
+      "sourceStrokeId": "S2",
+      "shapeId": "P0331",
+      "suggestedTemplateId": null,
+      "note": ""
+    },
+    {
+      "glyphId": 83,
+      "character": "法",
+      "sourceStrokeId": "S7",
+      "shapeId": "P0358",
+      "suggestedTemplateId": null,
+      "note": ""
+    },
+    {
+      "glyphId": 84,
+      "character": "新",
+      "sourceStrokeId": "S3",
+      "shapeId": "P0367",
+      "suggestedTemplateId": null,
+      "note": ""
+    },
+    {
+      "glyphId": 86,
+      "character": "全",
+      "sourceStrokeId": "S2",
+      "shapeId": "P0383",
+      "suggestedTemplateId": null,
+      "note": ""
+    },
+    {
+      "glyphId": 89,
+      "character": "很",
+      "sourceStrokeId": "S3",
+      "shapeId": "P0399",
+      "suggestedTemplateId": null,
+      "note": ""
+    },
+    {
+      "glyphId": 92,
+      "character": "前",
+      "sourceStrokeId": "S5",
+      "shapeId": "P0414",
+      "suggestedTemplateId": null,
+      "note": ""
+    },
+    {
+      "glyphId": 96,
+      "character": "民",
+      "sourceStrokeId": "S1",
+      "shapeId": "P0428",
+      "suggestedTemplateId": null,
+      "note": ""
+    },
+    {
+      "glyphId": 97,
+      "character": "本",
+      "sourceStrokeId": "S1",
+      "shapeId": "P0431",
+      "suggestedTemplateId": null,
+      "note": ""
+    },
+    {
+      "glyphId": 99,
+      "character": "重",
+      "sourceStrokeId": "S1",
+      "shapeId": "P0440",
+      "suggestedTemplateId": null,
+      "note": ""
+    }
+  ]
+}

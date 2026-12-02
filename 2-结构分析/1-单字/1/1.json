@@ -1,0 +1,45 @@
+{
+  "id": 1,
+  "character": "的",
+  "width": 49.0,
+  "height": 80.0,
+  "strokeCount": 4,
+  "writingOrder": null,
+  "strokes": [
+    {
+      "sourceStrokeId": "S1",
+      "status": "shared",
+      "templateId": "B06",
+      "anchorX": 0.0816326531,
+      "anchorY": 0.58125,
+      "scaleX": 0.306122449,
+      "scaleY": 0.4375,
+      "rotationDeg": 0.0
+    },
+    {
+      "sourceStrokeId": "S2",
+      "status": "shared",
+      "templateId": "B01",
+      "anchorX": 0.1020408163,
+      "anchorY": 0.5875,
+      "scaleX": 0.2857142857,
+      "scaleY": 0.0,
+      "rotationDeg": 0.0
+    },
+    {
+      "sourceStrokeId": "S3",
+      "status": "shared",
+      "templateId": "B01",
+      "anchorX": 0.5306122449,
+      "anchorY": 0.6,
+      "scaleX": 0.2864422214,
+      "scaleY": 0.0,
+      "rotationDeg": -4.08561678
+    },
+    {
+      "sourceStrokeId": "S4",
+      "status": "pending",
+      "family": "曲线"
+    }
+  ]
+}

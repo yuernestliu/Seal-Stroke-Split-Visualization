@@ -1,0 +1,95 @@
+{
+  "id": 70,
+  "character": "实",
+  "width": 47.0,
+  "height": 80.0,
+  "strokeCount": 10,
+  "writingOrder": null,
+  "strokes": [
+    {
+      "sourceStrokeId": "S1",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S2",
+      "status": "shared",
+      "templateId": "B01",
+      "anchorX": 0.1489361702,
+      "anchorY": 0.7125,
+      "scaleX": 0.6595744681,
+      "scaleY": 0.0,
+      "rotationDeg": 0.0
+    },
+    {
+      "sourceStrokeId": "S3",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S4",
+      "status": "shared",
+      "templateId": "B02",
+      "anchorX": 0.4468085106,
+      "anchorY": 0.9625,
+      "scaleX": 0.0,
+      "scaleY": 0.0760345316,
+      "rotationDeg": 9.462322208
+    },
+    {
+      "sourceStrokeId": "S5",
+      "status": "shared",
+      "templateId": "B02",
+      "anchorX": 0.4680851064,
+      "anchorY": 0.825,
+      "scaleX": 0.0,
+      "scaleY": 0.1625,
+      "rotationDeg": 0.0
+    },
+    {
+      "sourceStrokeId": "S6",
+      "status": "shared",
+      "templateId": "B06",
+      "anchorX": 0.2492935505,
+      "anchorY": 0.43125,
+      "scaleX": 0.4598986037,
+      "scaleY": 0.2375,
+      "rotationDeg": 0.0
+    },
+    {
+      "sourceStrokeId": "S7",
+      "status": "shared",
+      "templateId": "B01",
+      "anchorX": 0.2978723404,
+      "anchorY": 0.3875,
+      "scaleX": 0.3835692846,
+      "scaleY": 0.0,
+      "rotationDeg": 3.1798301199
+    },
+    {
+      "sourceStrokeId": "S8",
+      "status": "pending",
+      "family": "曲线"
+    },
+    {
+      "sourceStrokeId": "S9",
+      "status": "shared",
+      "templateId": "B04",
+      "anchorX": 0.5531914894,
+      "anchorY": 0.2875,
+      "scaleX": 0.085106383,
+      "scaleY": 0.225,
+      "rotationDeg": 0.0
+    },
+    {
+      "sourceStrokeId": "S10",
+      "status": "shared",
+      "templateId": "B01",
+      "anchorX": 0.2553191489,
+      "anchorY": 0.4625,
+      "scaleX": 0.4473148094,
+      "scaleY": 0.0,
+      "rotationDeg": 2.7263109939
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": 67,
+  "character": "于",
+  "width": 55.0,
+  "height": 80.0,
+  "strokeCount": 3,
+  "writingOrder": null,
+  "strokes": [
+    {
+      "sourceStrokeId": "S1",
+      "status": "shared",
+      "templateId": "B01",
+      "anchorX": 0.1818181818,
+      "anchorY": 0.9875,
+      "scaleX": 0.5818181818,
+      "scaleY": 0.0,
+      "rotationDeg": 0.0
+    },
+    {
+      "sourceStrokeId": "S2",
+      "status": "shared",
+      "templateId": "B01",
+      "anchorX": 0.0363636364,
+      "anchorY": 0.8375,
+      "scaleX": 0.8909090909,
+      "scaleY": 0.0,
+      "rotationDeg": 0.0
+    },
+    {
+      "sourceStrokeId": "S3",
+      "status": "pending",
+      "family": "曲线"
+    }
+  ]
+}
