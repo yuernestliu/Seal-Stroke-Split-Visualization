@@ -8,23 +8,55 @@
   "strokes": [
     {
       "sourceStrokeId": "S1",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B04",
+      "anchorX": 0.5102040816,
+      "anchorY": 0.923076923,
+      "scaleX": 0.4081632653,
+      "scaleY": 0.3974358974,
+      "rotationDeg": 0.0,
+      "slantControls": [
+        0.1862870555,
+        0.6599181728
+      ]
     },
     {
       "sourceStrokeId": "S2",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B19",
+      "anchorX": 0.3265306122,
+      "anchorY": 0.4230769231,
+      "scaleX": 0.2265359269,
+      "scaleY": 0.141025641,
+      "rotationDeg": -0.0
     },
     {
       "sourceStrokeId": "S3",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B03",
+      "anchorX": 0.4489795918,
+      "anchorY": 0.9615384616,
+      "scaleX": 0.387755102,
+      "scaleY": 0.4230769231,
+      "rotationDeg": 0.0,
+      "slantControls": [
+        0.1515112232,
+        0.6373784944
+      ]
     },
     {
       "sourceStrokeId": "S4",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B01",
+      "anchorX": 0.2857142857,
+      "anchorY": 0.7435897435,
+      "scaleX": 0.3882917875,
+      "scaleY": 0.0,
+      "rotationDeg": -3.0127874997,
+      "lineBend": [
+        -0.16,
+        0.0003171698
+      ]
     },
     {
       "sourceStrokeId": "S5",
@@ -48,18 +80,53 @@
     },
     {
       "sourceStrokeId": "S7",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B02",
+      "anchorX": 0.6326530612,
+      "anchorY": 0.576923077,
+      "scaleX": 0.0,
+      "scaleY": 0.1671590361,
+      "rotationDeg": 4.398705354,
+      "lineBend": [
+        -0.1325264388,
+        -0.16
+      ]
     },
     {
       "sourceStrokeId": "S9",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B08",
+      "anchorX": 0.4285714286,
+      "anchorY": 0.3461538461,
+      "scaleX": 0.2653061224,
+      "scaleY": 0.0769230769,
+      "rotationDeg": 0.0,
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "glyphId": 23,
+          "character": "会",
+          "sourceStrokeId": "S9",
+          "shapeId": "P0090",
+          "suggestedTemplateId": "B08",
+          "note": "撤回本轮归入 B08 的操作，恢复待整理。",
+          "draftClass": "折转 · 左下向右收尾",
+          "draftBasis": "原中心线复核：左侧下行，经左下转折后向右延伸。",
+          "draftConfidence": "已复核笔形 · 标准体待核",
+          "draftSourceClass": "折转 · 左下向右收尾"
+        }
+      },
+      "cornerRadius": 0.28
     },
     {
       "sourceStrokeId": "S10",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B11",
+      "anchorX": 0.2857142857,
+      "anchorY": 0.0641025641,
+      "scaleX": 0.4489795918,
+      "scaleY": 0.2435897436,
+      "rotationDeg": 0.0
     },
     {
       "sourceStrokeId": "S11",

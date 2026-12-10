@@ -8,8 +8,13 @@
   "strokes": [
     {
       "sourceStrokeId": "S1",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B20",
+      "anchorX": 0.0638297872,
+      "anchorY": 0.075,
+      "scaleX": 0.8510638298,
+      "scaleY": 1.2692307692,
+      "rotationDeg": 0.0
     },
     {
       "sourceStrokeId": "S2",
@@ -23,8 +28,13 @@
     },
     {
       "sourceStrokeId": "S3",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B06",
+      "anchorX": 0.2420212766,
+      "anchorY": 0.725,
+      "scaleX": 0.4388297872,
+      "scaleY": 0.2,
+      "rotationDeg": 0.0
     },
     {
       "sourceStrokeId": "S4",
@@ -68,8 +78,17 @@
     },
     {
       "sourceStrokeId": "S8",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B03",
+      "anchorX": 0.4255319149,
+      "anchorY": 0.2875,
+      "scaleX": 0.1063829787,
+      "scaleY": 0.2125,
+      "rotationDeg": 0.0,
+      "slantControls": [
+        0.2486809378,
+        0.2486809378
+      ]
     },
     {
       "sourceStrokeId": "S9",

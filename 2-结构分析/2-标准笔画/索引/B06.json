@@ -23,12 +23,32 @@
       ]
     },
     {
+      "shapeId": "P0007",
+      "strokes": [
+        {
+          "glyphId": 3,
+          "character": "是",
+          "sourceStrokeId": "S1"
+        }
+      ]
+    },
+    {
       "shapeId": "P0031",
       "strokes": [
         {
           "glyphId": 10,
           "character": "个",
           "sourceStrokeId": "S9"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0047",
+      "strokes": [
+        {
+          "glyphId": 14,
+          "character": "他",
+          "sourceStrokeId": "S4"
         }
       ]
     },
@@ -63,12 +83,52 @@
       ]
     },
     {
+      "shapeId": "P0107",
+      "strokes": [
+        {
+          "glyphId": 28,
+          "character": "也",
+          "sourceStrokeId": "S1"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0133",
+      "strokes": [
+        {
+          "glyphId": 34,
+          "character": "时",
+          "sourceStrokeId": "S1"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0168",
+      "strokes": [
+        {
+          "glyphId": 40,
+          "character": "还",
+          "sourceStrokeId": "S6"
+        }
+      ]
+    },
+    {
       "shapeId": "P0170",
       "strokes": [
         {
           "glyphId": 40,
           "character": "还",
           "sourceStrokeId": "S12"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0188",
+      "strokes": [
+        {
+          "glyphId": 42,
+          "character": "得",
+          "sourceStrokeId": "S11"
         }
       ]
     },
@@ -83,12 +143,62 @@
       ]
     },
     {
+      "shapeId": "P0265",
+      "strokes": [
+        {
+          "glyphId": 59,
+          "character": "道",
+          "sourceStrokeId": "S11"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0272",
+      "strokes": [
+        {
+          "glyphId": 61,
+          "character": "想",
+          "sourceStrokeId": "S4"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0277",
+      "strokes": [
+        {
+          "glyphId": 62,
+          "character": "里",
+          "sourceStrokeId": "S1"
+        }
+      ]
+    },
+    {
       "shapeId": "P0279",
       "strokes": [
         {
           "glyphId": 63,
           "character": "经",
           "sourceStrokeId": "S4"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0294",
+      "strokes": [
+        {
+          "glyphId": 66,
+          "character": "动",
+          "sourceStrokeId": "S6"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0309",
+      "strokes": [
+        {
+          "glyphId": 70,
+          "character": "实",
+          "sourceStrokeId": "S3"
         }
       ]
     },
@@ -103,12 +213,72 @@
       ]
     },
     {
+      "shapeId": "P0329",
+      "strokes": [
+        {
+          "glyphId": 75,
+          "character": "理",
+          "sourceStrokeId": "S7"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0330",
+      "strokes": [
+        {
+          "glyphId": 76,
+          "character": "面",
+          "sourceStrokeId": "S1"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0331",
+      "strokes": [
+        {
+          "glyphId": 76,
+          "character": "面",
+          "sourceStrokeId": "S2"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0335",
+      "strokes": [
+        {
+          "glyphId": 77,
+          "character": "点",
+          "sourceStrokeId": "S6"
+        }
+      ]
+    },
+    {
       "shapeId": "P0337",
       "strokes": [
         {
           "glyphId": 78,
           "character": "高",
           "sourceStrokeId": "S1"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0340",
+      "strokes": [
+        {
+          "glyphId": 78,
+          "character": "高",
+          "sourceStrokeId": "S5"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0393",
+      "strokes": [
+        {
+          "glyphId": 88,
+          "character": "种",
+          "sourceStrokeId": "S6"
         }
       ]
     },

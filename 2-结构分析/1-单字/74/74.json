@@ -38,8 +38,14 @@
     },
     {
       "sourceStrokeId": "S4",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B21",
+      "anchorX": 0.1730769231,
+      "anchorY": 0.2730769231,
+      "scaleX": 0.6346153846,
+      "scaleY": 0.5769230769,
+      "rotationDeg": 0.0,
+      "curveHandleScale": 0.75
     },
     {
       "sourceStrokeId": "S5",

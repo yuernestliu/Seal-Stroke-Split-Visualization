@@ -1,0 +1,26 @@
+{
+  "id": "B13",
+  "label": "半圆弧·开口向右",
+  "variants": [
+    {
+      "shapeId": "P0034",
+      "strokes": [
+        {
+          "glyphId": 11,
+          "character": "好",
+          "sourceStrokeId": "S4"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0243",
+      "strokes": [
+        {
+          "glyphId": 55,
+          "character": "行",
+          "sourceStrokeId": "S5"
+        }
+      ]
+    }
+  ]
+}

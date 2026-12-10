@@ -13,6 +13,66 @@
       ]
     },
     {
+      "shapeId": "P0056",
+      "strokes": [
+        {
+          "glyphId": 16,
+          "character": "要",
+          "sourceStrokeId": "S10"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0057",
+      "strokes": [
+        {
+          "glyphId": 16,
+          "character": "要",
+          "sourceStrokeId": "S12"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0071",
+      "strokes": [
+        {
+          "glyphId": 20,
+          "character": "就",
+          "sourceStrokeId": "S6"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0078",
+      "strokes": [
+        {
+          "glyphId": 22,
+          "character": "国",
+          "sourceStrokeId": "S1"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0104",
+      "strokes": [
+        {
+          "glyphId": 26,
+          "character": "么",
+          "sourceStrokeId": "S11"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0111",
+      "strokes": [
+        {
+          "glyphId": 29,
+          "character": "地",
+          "sourceStrokeId": "S5"
+        }
+      ]
+    },
+    {
       "shapeId": "P0152",
       "strokes": [
         {
@@ -33,12 +93,12 @@
       ]
     },
     {
-      "shapeId": "P0188",
+      "shapeId": "P0198",
       "strokes": [
         {
-          "glyphId": 42,
-          "character": "得",
-          "sourceStrokeId": "S11"
+          "glyphId": 45,
+          "character": "都",
+          "sourceStrokeId": "S4"
         }
       ]
     },
@@ -49,6 +109,36 @@
           "glyphId": 46,
           "character": "学",
           "sourceStrokeId": "S13"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0278",
+      "strokes": [
+        {
+          "glyphId": 63,
+          "character": "经",
+          "sourceStrokeId": "S3"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0351",
+      "strokes": [
+        {
+          "glyphId": 82,
+          "character": "事",
+          "sourceStrokeId": "S4"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0402",
+      "strokes": [
+        {
+          "glyphId": 89,
+          "character": "很",
+          "sourceStrokeId": "S6"
         }
       ]
     },

@@ -8,38 +8,139 @@
   "strokes": [
     {
       "sourceStrokeId": "S1",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B09",
+      "anchorX": 0.1392299107,
+      "anchorY": 0.9375,
+      "scaleX": 0.0856584821,
+      "scaleY": 0.1625,
+      "rotationDeg": 0.0,
+      "cornerRadius": 0.28,
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "glyphId": 83,
+          "character": "法",
+          "sourceStrokeId": "S1",
+          "shapeId": "P0353",
+          "suggestedTemplateId": null,
+          "note": "从共享标准体移回待整理。 四向折笔复核后暂留原中心线。",
+          "draftClass": "折笔边界 · 转角待核",
+          "draftBasis": "原笔段的两臂方向或折角位置与四向标准折笔存在差距。",
+          "draftConfidence": "重新待核",
+          "draftSourceClass": "B09 右下转向接短左尾"
+        }
+      }
     },
     {
       "sourceStrokeId": "S2",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B18",
+      "anchorX": 0.16833218,
+      "anchorY": 0.5122363508,
+      "scaleX": 0.2379402283,
+      "scaleY": 0.239772701,
+      "rotationDeg": 0.0,
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "glyphId": 83,
+          "character": "法",
+          "sourceStrokeId": "S2",
+          "shapeId": "P0354",
+          "suggestedTemplateId": null,
+          "note": "撤回本轮归入 B08 的操作，恢复待整理。",
+          "draftClass": "单侧弯 · 竖向下端向右",
+          "draftBasis": "原中心线复核：主要变化在下端，由近竖走势向右偏转。",
+          "draftConfidence": "已复核笔形",
+          "draftSourceClass": "单侧弯 · 竖向下端向右"
+        }
+      }
     },
     {
       "sourceStrokeId": "S3",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B02",
+      "anchorX": 0.2142857143,
+      "anchorY": 0.975,
+      "scaleX": 0.0,
+      "scaleY": 0.4543195461,
+      "rotationDeg": 7.9071627042,
+      "lineBend": [
+        0.0883411101,
+        -0.1245657163
+      ]
     },
     {
       "sourceStrokeId": "S4",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B09",
+      "anchorX": 0.3571428572,
+      "anchorY": 0.9375,
+      "scaleX": 0.0892857143,
+      "scaleY": 0.125,
+      "rotationDeg": 0.0,
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "draftClass": "移出 · B09 右下转向接短左尾",
+          "draftBasis": "已还原字内原中心线，可重新审核归类。",
+          "draftConfidence": "重新待核",
+          "draftSourceClass": "B09 右下转向接短左尾",
+          "suggestedTemplateId": null,
+          "note": "从共享标准体移回待整理。",
+          "glyphId": 83,
+          "character": "法",
+          "sourceStrokeId": "S4",
+          "shapeId": "P0356"
+        }
+      },
+      "cornerRadius": 0.28
     },
     {
       "sourceStrokeId": "S5",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B18",
+      "anchorX": 0.4018527097,
+      "anchorY": 0.5752693806,
+      "scaleX": 0.2379402283,
+      "scaleY": 0.1771478364,
+      "rotationDeg": 0.0,
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "glyphId": 83,
+          "character": "法",
+          "sourceStrokeId": "S5",
+          "shapeId": "P0357",
+          "suggestedTemplateId": null,
+          "note": "旧聚类：单弧∪；人工聚类参照：右斜偏竖（覆盖 100%；高置信度）",
+          "draftClass": "斜笔 · 右斜偏竖",
+          "draftBasis": "原中心线复核：向右下延伸，整体较接近竖向。",
+          "draftConfidence": "已复核笔形",
+          "draftSourceClass": "右斜偏竖"
+        }
+      }
     },
     {
       "sourceStrokeId": "S7",
-      "status": "pending",
-      "family": "多子路径"
+      "status": "shared",
+      "templateId": "B11",
+      "anchorX": 0.5892857143,
+      "anchorY": 0.6185922476,
+      "scaleX": 0.1428571429,
+      "scaleY": 0.2939077524,
+      "rotationDeg": 0.0
     },
     {
       "sourceStrokeId": "S8",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B17",
+      "anchorX": 0.5,
+      "anchorY": 0.9625,
+      "scaleX": 0.3214285714,
+      "scaleY": 0.2,
+      "rotationDeg": 0.0
     },
     {
       "sourceStrokeId": "S9",
@@ -58,28 +159,73 @@
     },
     {
       "sourceStrokeId": "S11",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B15",
+      "anchorX": 0.6607142857,
+      "anchorY": 0.7,
+      "scaleX": 0.18359375,
+      "scaleY": 0.1625,
+      "rotationDeg": 0.0,
+      "cornerRadius": 0.18,
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "glyphId": 83,
+          "character": "法",
+          "sourceStrokeId": "S11",
+          "shapeId": "P0361",
+          "suggestedTemplateId": null,
+          "note": "旧聚类：单弧∩；人工聚类参照：弧 · 右凸边界（覆盖 100%；高置信度）",
+          "draftClass": "方向边界 · 右凸与斜收",
+          "draftBasis": "原中心线复核：弧腹偏右，两端一侧斜展或收势不齐。",
+          "draftConfidence": "边界待复核",
+          "draftSourceClass": "弧 · 右凸边界"
+        }
+      }
     },
     {
       "sourceStrokeId": "S12",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B03",
+      "anchorX": 0.7857142857,
+      "anchorY": 0.6625,
+      "scaleX": 0.1071428571,
+      "scaleY": 0.1125,
+      "rotationDeg": 0.0,
+      "slantControls": [
+        0.0889635,
+        0.4404413167
+      ]
     },
     {
       "sourceStrokeId": "S13",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B21",
+      "anchorX": 0.4438825335,
+      "anchorY": 0.0625,
+      "scaleX": 0.1751534598,
+      "scaleY": 0.25,
+      "rotationDeg": 0.0
     },
     {
       "sourceStrokeId": "S14",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B16",
+      "anchorX": 0.1607142857,
+      "anchorY": 0.4,
+      "scaleX": 0.768064756,
+      "scaleY": 0.3965293235,
+      "rotationDeg": 1.3322198537
     },
     {
       "sourceStrokeId": "S15",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B10",
+      "anchorX": 0.25,
+      "anchorY": 0.05,
+      "scaleX": 0.5357142857,
+      "scaleY": 0.3625,
+      "rotationDeg": 0.0
     },
     {
       "sourceStrokeId": "S16",

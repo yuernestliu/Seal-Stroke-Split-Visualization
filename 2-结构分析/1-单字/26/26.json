@@ -8,8 +8,13 @@
   "strokes": [
     {
       "sourceStrokeId": "S1",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B11",
+      "anchorX": 0.2790697674,
+      "anchorY": 0.68,
+      "scaleX": 0.2558139535,
+      "scaleY": 0.12,
+      "rotationDeg": 0.0
     },
     {
       "sourceStrokeId": "S2",
@@ -33,13 +38,39 @@
     },
     {
       "sourceStrokeId": "S4",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B11",
+      "anchorX": 0.6279069767,
+      "anchorY": 0.68,
+      "scaleX": 0.2558139535,
+      "scaleY": 0.1066666667,
+      "rotationDeg": 0.0
     },
     {
       "sourceStrokeId": "S5",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B14",
+      "anchorX": 0.9069767442,
+      "anchorY": 0.875546875,
+      "scaleX": 0.8372093023,
+      "scaleY": 0.8088802083,
+      "rotationDeg": 0.0,
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "draftClass": "移出 · B14 左上折转·上端右伸接长竖",
+          "draftBasis": "已还原字内原中心线，可重新审核归类。",
+          "draftConfidence": "重新待核",
+          "draftSourceClass": "B14 左上折转·上端右伸接长竖",
+          "suggestedTemplateId": null,
+          "note": "从共享标准体移回待整理。",
+          "glyphId": 26,
+          "character": "么",
+          "sourceStrokeId": "S5",
+          "shapeId": "P0103"
+        }
+      },
+      "cornerRadius": 0.28
     },
     {
       "sourceStrokeId": "S6",
@@ -83,8 +114,13 @@
     },
     {
       "sourceStrokeId": "S11",
-      "status": "pending",
-      "family": "闭环待判"
+      "status": "shared",
+      "templateId": "B05",
+      "anchorX": 0.3255813953,
+      "anchorY": 0.3066666667,
+      "scaleX": 0.5348837209,
+      "scaleY": 0.1066666667,
+      "rotationDeg": 0.0
     },
     {
       "sourceStrokeId": "S12",
@@ -101,7 +137,7 @@
       "status": "shared",
       "templateId": "B03",
       "anchorX": 0.6976744186,
-      "anchorY": 0.6133333333,
+      "anchorY": 0.6133333334,
       "scaleX": 0.0465116279,
       "scaleY": 0.1066666667,
       "rotationDeg": 0.0

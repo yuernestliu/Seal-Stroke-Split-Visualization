@@ -29,20 +29,16 @@
   },
   "strokes": [
     {
-      "glyphId": 4,
-      "character": "我",
-      "sourceStrokeId": "S7",
-      "shapeId": "P0016",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
       "glyphId": 7,
       "character": "有",
       "sourceStrokeId": "S1",
       "shapeId": "P0019",
       "suggestedTemplateId": null,
-      "note": ""
+      "note": "旧聚类：半环弧；人工聚类参照：复合候选 · 多重回摆 / 盘曲边界（覆盖 100%；高置信度）",
+      "draftClass": "复合 · 盘曲或含环",
+      "draftBasis": "原中心线复核：同一编号的可见笔形里有多次回绕或局部环路。 需对照整字确认各子路径关系。",
+      "draftConfidence": "多子路径待核",
+      "draftSourceClass": "复合候选 · 多重回摆 / 盘曲边界"
     },
     {
       "glyphId": 12,
@@ -50,7 +46,11 @@
       "sourceStrokeId": "S2",
       "shapeId": "P0038",
       "suggestedTemplateId": null,
-      "note": ""
+      "note": "旧聚类：单弧⊂；人工聚类参照：单折 · 折角在右上边界（覆盖 100%；高置信度）",
+      "draftClass": "分段 · 有交叉或支线",
+      "draftBasis": "原中心线复核：同一编号中可见交叉、附带支线或不连贯起笔，需按整字核对拆笔。 需对照整字确认各子路径关系。",
+      "draftConfidence": "多子路径待核",
+      "draftSourceClass": "单折 · 折角在右上边界"
     },
     {
       "glyphId": 12,
@@ -58,15 +58,11 @@
       "sourceStrokeId": "S4",
       "shapeId": "P0039",
       "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 16,
-      "character": "要",
-      "sourceStrokeId": "S10",
-      "shapeId": "P0056",
-      "suggestedTemplateId": null,
-      "note": ""
+      "note": "旧聚类：单弧⊃；人工聚类参照：折角在右上（上端向左伸）（覆盖 100%；高置信度）",
+      "draftClass": "分段 · 有交叉或支线",
+      "draftBasis": "原中心线复核：同一编号中可见交叉、附带支线或不连贯起笔，需按整字核对拆笔。 需对照整字确认各子路径关系。",
+      "draftConfidence": "多子路径待核",
+      "draftSourceClass": "折角在右上"
     },
     {
       "glyphId": 19,
@@ -74,15 +70,11 @@
       "sourceStrokeId": "S12",
       "shapeId": "P0067",
       "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 20,
-      "character": "就",
-      "sourceStrokeId": "S7",
-      "shapeId": "P0072",
-      "suggestedTemplateId": null,
-      "note": ""
+      "note": "旧聚类：半环弧；人工聚类参照：复合候选 · 多重回摆 / 盘曲边界（覆盖 100%；高置信度）",
+      "draftClass": "复合 · 盘曲或含环",
+      "draftBasis": "原中心线复核：同一编号的可见笔形里有多次回绕或局部环路。 需对照整字确认各子路径关系。",
+      "draftConfidence": "多子路径待核",
+      "draftSourceClass": "复合候选 · 多重回摆 / 盘曲边界"
     },
     {
       "glyphId": 21,
@@ -90,7 +82,11 @@
       "sourceStrokeId": "S2",
       "shapeId": "P0076",
       "suggestedTemplateId": null,
-      "note": ""
+      "note": "旧聚类：单弧⊂；人工聚类参照：复合候选 · 多重回摆 / 盘曲边界（覆盖 100%；高置信度）",
+      "draftClass": "复合 · 盘曲或含环",
+      "draftBasis": "原中心线复核：同一编号的可见笔形里有多次回绕或局部环路。 需对照整字确认各子路径关系。",
+      "draftConfidence": "多子路径待核",
+      "draftSourceClass": "复合候选 · 多重回摆 / 盘曲边界"
     },
     {
       "glyphId": 25,
@@ -98,7 +94,11 @@
       "sourceStrokeId": "S5",
       "shapeId": "P0095",
       "suggestedTemplateId": null,
-      "note": ""
+      "note": "旧聚类：竖；人工聚类参照：反曲 · 竖向，上段偏右 · 6（覆盖 100%；高置信度）",
+      "draftClass": "反曲 · 竖向轻微回摆",
+      "draftBasis": "原中心线复核：笔身整体近竖，有轻微双向起伏。 需对照整字确认各子路径关系。",
+      "draftConfidence": "多子路径待核",
+      "draftSourceClass": "反曲 · 竖向，上段偏右 · 6"
     },
     {
       "glyphId": 25,
@@ -106,7 +106,11 @@
       "sourceStrokeId": "S9",
       "shapeId": "P0098",
       "suggestedTemplateId": null,
-      "note": ""
+      "note": "旧聚类：单弧⊃；人工聚类参照：复合候选 · 回头后转向边界（覆盖 100%；高置信度）",
+      "draftClass": "复合 · 盘曲或含环",
+      "draftBasis": "原中心线复核：同一编号的可见笔形里有多次回绕或局部环路。 需对照整字确认各子路径关系。",
+      "draftConfidence": "多子路径待核",
+      "draftSourceClass": "复合候选 · 回头后转向边界"
     },
     {
       "glyphId": 40,
@@ -114,7 +118,11 @@
       "sourceStrokeId": "S13",
       "shapeId": "P0171",
       "suggestedTemplateId": null,
-      "note": ""
+      "note": "旧聚类：单弧⊂；人工聚类参照：复合候选 · 回头后转向边界（覆盖 100%；高置信度）",
+      "draftClass": "分段 · 有交叉或支线",
+      "draftBasis": "原中心线复核：同一编号中可见交叉、附带支线或不连贯起笔，需按整字核对拆笔。 需对照整字确认各子路径关系。",
+      "draftConfidence": "多子路径待核",
+      "draftSourceClass": "复合候选 · 回头后转向边界"
     },
     {
       "glyphId": 40,
@@ -122,31 +130,11 @@
       "sourceStrokeId": "S14",
       "shapeId": "P0172",
       "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 41,
-      "character": "过",
-      "sourceStrokeId": "S11",
-      "shapeId": "P0179",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 56,
-      "character": "后",
-      "sourceStrokeId": "S3",
-      "shapeId": "P0247",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 61,
-      "character": "想",
-      "sourceStrokeId": "S4",
-      "shapeId": "P0272",
-      "suggestedTemplateId": null,
-      "note": ""
+      "note": "旧聚类：单弧⊂；人工聚类参照：形态边界（覆盖 100%；高置信度）",
+      "draftClass": "分段 · 有交叉或支线",
+      "draftBasis": "原中心线复核：同一编号中可见交叉、附带支线或不连贯起笔，需按整字核对拆笔。 需对照整字确认各子路径关系。",
+      "draftConfidence": "多子路径待核",
+      "draftSourceClass": "形态边界"
     },
     {
       "glyphId": 66,
@@ -154,63 +142,11 @@
       "sourceStrokeId": "S1",
       "shapeId": "P0292",
       "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 68,
-      "character": "业",
-      "sourceStrokeId": "S1",
-      "shapeId": "P0300",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 76,
-      "character": "面",
-      "sourceStrokeId": "S2",
-      "shapeId": "P0331",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 83,
-      "character": "法",
-      "sourceStrokeId": "S7",
-      "shapeId": "P0358",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 84,
-      "character": "新",
-      "sourceStrokeId": "S3",
-      "shapeId": "P0367",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 86,
-      "character": "全",
-      "sourceStrokeId": "S2",
-      "shapeId": "P0383",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 89,
-      "character": "很",
-      "sourceStrokeId": "S3",
-      "shapeId": "P0399",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 92,
-      "character": "前",
-      "sourceStrokeId": "S5",
-      "shapeId": "P0414",
-      "suggestedTemplateId": null,
-      "note": ""
+      "note": "旧聚类：单弧⊃；人工聚类参照：复合候选 · 回头后转向边界（覆盖 100%；高置信度）",
+      "draftClass": "钩 · 上端短折",
+      "draftBasis": "原中心线复核：竖向笔身占主要长度，上端只有一小段折入或回挑。 需对照整字确认各子路径关系。",
+      "draftConfidence": "多子路径待核",
+      "draftSourceClass": "复合候选 · 回头后转向边界"
     },
     {
       "glyphId": 96,
@@ -218,15 +154,11 @@
       "sourceStrokeId": "S1",
       "shapeId": "P0428",
       "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 97,
-      "character": "本",
-      "sourceStrokeId": "S1",
-      "shapeId": "P0431",
-      "suggestedTemplateId": null,
-      "note": ""
+      "note": "旧聚类：单弧∪；人工聚类参照：复合候选 · 回头后转向边界（覆盖 100%；高置信度）",
+      "draftClass": "复合 · 盘曲或含环",
+      "draftBasis": "原中心线复核：同一编号的可见笔形里有多次回绕或局部环路。 需对照整字确认各子路径关系。",
+      "draftConfidence": "多子路径待核",
+      "draftSourceClass": "复合候选 · 回头后转向边界"
     },
     {
       "glyphId": 99,
@@ -234,7 +166,11 @@
       "sourceStrokeId": "S1",
       "shapeId": "P0440",
       "suggestedTemplateId": null,
-      "note": ""
+      "note": "旧聚类：单弧⊃；人工聚类参照：复合候选 · 回头后转向边界（覆盖 100%；高置信度）",
+      "draftClass": "钩 · 上端短折",
+      "draftBasis": "原中心线复核：竖向笔身占主要长度，上端只有一小段折入或回挑。 需对照整字确认各子路径关系。",
+      "draftConfidence": "多子路径待核",
+      "draftSourceClass": "复合候选 · 回头后转向边界"
     }
   ]
 }

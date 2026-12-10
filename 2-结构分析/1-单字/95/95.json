@@ -18,18 +18,54 @@
     },
     {
       "sourceStrokeId": "S2",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B16",
+      "anchorX": 0.0930232558,
+      "anchorY": 0.75,
+      "scaleX": 0.7937696821,
+      "scaleY": 0.427077512,
+      "rotationDeg": 5.0424510693,
+      "curveHandleScale": 0.75
     },
     {
       "sourceStrokeId": "S4",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B14",
+      "anchorX": 0.8604651163,
+      "anchorY": 0.6125,
+      "scaleX": 0.7906976744,
+      "scaleY": 0.55,
+      "rotationDeg": 0.0,
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "draftClass": "移出 · B14 左上折转·上端右伸接长竖",
+          "draftBasis": "已还原字内原中心线，可重新审核归类。",
+          "draftConfidence": "重新待核",
+          "draftSourceClass": "B14 左上折转·上端右伸接长竖",
+          "suggestedTemplateId": null,
+          "note": "从共享标准体移回待整理。",
+          "glyphId": 95,
+          "character": "产",
+          "sourceStrokeId": "S4",
+          "shapeId": "P0424"
+        }
+      },
+      "cornerRadius": 0.28
     },
     {
       "sourceStrokeId": "S5",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B03",
+      "anchorX": 0.6279069767,
+      "anchorY": 0.8125,
+      "scaleX": 0.3023255814,
+      "scaleY": 0.1875,
+      "rotationDeg": 0.0,
+      "slantControls": [
+        0.3606526681,
+        0.9415049731
+      ]
     },
     {
       "sourceStrokeId": "S6",
@@ -63,13 +99,27 @@
     },
     {
       "sourceStrokeId": "S12",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B21",
+      "anchorX": 0.3488372093,
+      "anchorY": 0.2230769231,
+      "scaleX": 0.4186046512,
+      "scaleY": 0.3269230769,
+      "rotationDeg": 0.0
     },
     {
       "sourceStrokeId": "S13",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B01",
+      "anchorX": 0.3023255814,
+      "anchorY": 0.15,
+      "scaleX": 0.5818602792,
+      "scaleY": 0.0,
+      "rotationDeg": -2.2906100428,
+      "lineBend": [
+        -0.05437714,
+        -0.0511616655
+      ]
     }
   ]
 }

@@ -8,28 +8,93 @@
   "strokes": [
     {
       "sourceStrokeId": "S1",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B19",
+      "anchorX": 0.05,
+      "anchorY": 0.6625,
+      "scaleX": 0.5450232469,
+      "scaleY": 0.2531057091,
+      "rotationDeg": -20.2248594349,
+      "curveHandleScale": 0.75
     },
     {
       "sourceStrokeId": "S2",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B02",
+      "anchorX": 0.2,
+      "anchorY": 0.6375,
+      "scaleX": 0.0,
+      "scaleY": 0.5125,
+      "rotationDeg": 0.0,
+      "lineBend": [
+        -0.0845224894,
+        -0.0383536837
+      ]
     },
     {
       "sourceStrokeId": "S3",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B02",
+      "anchorX": 0.2666666667,
+      "anchorY": 0.9875,
+      "scaleX": 0.0,
+      "scaleY": 0.9442258734,
+      "rotationDeg": 6.8427734126,
+      "lineBend": [
+        0.0693195944,
+        -0.1548047359
+      ]
     },
     {
       "sourceStrokeId": "S4",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B09",
+      "anchorX": 0.4444010416,
+      "anchorY": 0.975,
+      "scaleX": 0.1110677083,
+      "scaleY": 0.25,
+      "rotationDeg": 0.0,
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "draftClass": "移出 · B09 右下转向接短左尾",
+          "draftBasis": "已还原字内原中心线，可重新审核归类。",
+          "draftConfidence": "重新待核",
+          "draftSourceClass": "B09 右下转向接短左尾",
+          "suggestedTemplateId": null,
+          "note": "从共享标准体移回待整理。",
+          "glyphId": 35,
+          "character": "没",
+          "sourceStrokeId": "S4",
+          "shapeId": "P0141"
+        }
+      },
+      "cornerRadius": 0.28
     },
     {
       "sourceStrokeId": "S5",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B18",
+      "anchorX": 0.467116318,
+      "anchorY": 0.1756654547,
+      "scaleX": 0.3583333334,
+      "scaleY": 0.427674945,
+      "rotationDeg": 0.0,
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "glyphId": 35,
+          "character": "没",
+          "sourceStrokeId": "S5",
+          "shapeId": "P0142",
+          "suggestedTemplateId": null,
+          "note": "旧聚类：单弧∩；人工聚类参照：左凸 · 1（覆盖 100%；高置信度）",
+          "draftClass": "直笔 · 近竖",
+          "draftBasis": "原中心线复核：整体沿竖向延伸，侧移和弯曲相对较小。",
+          "draftConfidence": "已复核笔形",
+          "draftSourceClass": "左凸 · 1"
+        }
+      }
     },
     {
       "sourceStrokeId": "S6",
@@ -38,13 +103,39 @@
     },
     {
       "sourceStrokeId": "S8",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B22",
+      "anchorX": 0.5666666667,
+      "anchorY": 0.3375,
+      "scaleX": 0.4358974358,
+      "scaleY": 0.2375,
+      "rotationDeg": 0.0
     },
     {
       "sourceStrokeId": "S9",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B15",
+      "anchorX": 0.55,
+      "anchorY": 0.4541503906,
+      "scaleX": 0.3666666667,
+      "scaleY": 0.3666503906,
+      "rotationDeg": 0.0,
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "draftClass": "移出 · B15 右上折转·上端左伸接长竖",
+          "draftBasis": "已还原字内原中心线，可重新审核归类。",
+          "draftConfidence": "重新待核",
+          "draftSourceClass": "B15 右上折转·上端左伸接长竖",
+          "suggestedTemplateId": null,
+          "note": "从共享标准体移回待整理。",
+          "glyphId": 35,
+          "character": "没",
+          "sourceStrokeId": "S9",
+          "shapeId": "P0145"
+        }
+      },
+      "cornerRadius": 0.18
     }
   ]
 }

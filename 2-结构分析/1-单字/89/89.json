@@ -8,18 +8,53 @@
   "strokes": [
     {
       "sourceStrokeId": "S1",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B12",
+      "anchorX": 0.0727272727,
+      "anchorY": 0.775,
+      "scaleX": 0.3804086538,
+      "scaleY": 0.2125,
+      "rotationDeg": 0.0,
+      "curveHandleScale": 0.75
     },
     {
       "sourceStrokeId": "S3",
-      "status": "pending",
-      "family": "多子路径"
+      "status": "shared",
+      "templateId": "B03",
+      "anchorX": 0.3090909091,
+      "anchorY": 0.7625,
+      "scaleX": 0.2181818182,
+      "scaleY": 0.5125,
+      "rotationDeg": 0.0,
+      "lineBend": [
+        0.0463078822,
+        -0.16
+      ]
     },
     {
       "sourceStrokeId": "S4",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B24",
+      "anchorX": 0.2694256255,
+      "anchorY": 0.6130091407,
+      "scaleX": 0.2792848552,
+      "scaleY": 0.5490649196,
+      "rotationDeg": 0.0,
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "glyphId": 89,
+          "character": "很",
+          "sourceStrokeId": "S4",
+          "shapeId": "P0400",
+          "suggestedTemplateId": "B24",
+          "note": "旧聚类：竖；人工聚类参照：折角在右上（上端向左伸）（覆盖 100%；高置信度）",
+          "draftClass": "反曲 · 竖向上段偏右",
+          "draftBasis": "原中心线复核：上段向右、下段向左，弯曲方向交替。",
+          "draftConfidence": "已复核笔形",
+          "draftSourceClass": "折角在右上"
+        }
+      }
     },
     {
       "sourceStrokeId": "S5",
@@ -28,8 +63,13 @@
     },
     {
       "sourceStrokeId": "S6",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B05",
+      "anchorX": 0.4727272727,
+      "anchorY": 0.7559204102,
+      "scaleX": 0.4036221591,
+      "scaleY": 0.3268310547,
+      "rotationDeg": 0.0
     },
     {
       "sourceStrokeId": "S7",
@@ -43,8 +83,17 @@
     },
     {
       "sourceStrokeId": "S9",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B04",
+      "anchorX": 0.7090909091,
+      "anchorY": 0.45,
+      "scaleX": 0.2,
+      "scaleY": 0.3375,
+      "rotationDeg": 0.0,
+      "slantControls": [
+        0.2255643978,
+        0.512633236
+      ]
     },
     {
       "sourceStrokeId": "S10",

@@ -8,13 +8,24 @@
   "strokes": [
     {
       "sourceStrokeId": "S1",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B06",
+      "anchorX": 0.0909090909,
+      "anchorY": 0.5083324878,
+      "scaleX": 0.8181818182,
+      "scaleY": 0.8867948458,
+      "rotationDeg": 0.0,
+      "curveHandleScale": 1.25
     },
     {
       "sourceStrokeId": "S2",
-      "status": "pending",
-      "family": "多子路径"
+      "status": "shared",
+      "templateId": "B06",
+      "anchorX": 0.2545454545,
+      "anchorY": 0.5220804586,
+      "scaleX": 0.5090909091,
+      "scaleY": 0.6441507712,
+      "rotationDeg": 0.0
     },
     {
       "sourceStrokeId": "S3",
@@ -48,8 +59,32 @@
     },
     {
       "sourceStrokeId": "S7",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B03",
+      "anchorX": 0.5090909091,
+      "anchorY": 0.8441558442,
+      "scaleX": 0.2363636364,
+      "scaleY": 0.1688311688,
+      "rotationDeg": 0.0,
+      "lineBend": [
+        0.16,
+        0.16
+      ],
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "glyphId": 76,
+          "character": "面",
+          "sourceStrokeId": "S7",
+          "shapeId": "P0332",
+          "suggestedTemplateId": null,
+          "note": "撤回本轮归入 B07 的操作，恢复待整理。",
+          "draftClass": "折转 · 右下向左收尾",
+          "draftBasis": "原中心线复核：右侧下行，经弯折后向左或左下延伸。",
+          "draftConfidence": "已复核笔形",
+          "draftSourceClass": "折转 · 右下向左收尾"
+        }
+      }
     }
   ]
 }

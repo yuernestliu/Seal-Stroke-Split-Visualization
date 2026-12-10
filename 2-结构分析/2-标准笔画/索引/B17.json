@@ -1,0 +1,96 @@
+{
+  "id": "B17",
+  "label": "下凸浅弧",
+  "variants": [
+    {
+      "shapeId": "P0169",
+      "strokes": [
+        {
+          "glyphId": 40,
+          "character": "还",
+          "sourceStrokeId": "S11"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0187",
+      "strokes": [
+        {
+          "glyphId": 42,
+          "character": "得",
+          "sourceStrokeId": "S10"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0206",
+      "strokes": [
+        {
+          "glyphId": 46,
+          "character": "学",
+          "sourceStrokeId": "S11"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0295",
+      "strokes": [
+        {
+          "glyphId": 66,
+          "character": "动",
+          "sourceStrokeId": "S7"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0352",
+      "strokes": [
+        {
+          "glyphId": 82,
+          "character": "事",
+          "sourceStrokeId": "S5"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0359",
+      "strokes": [
+        {
+          "glyphId": 83,
+          "character": "法",
+          "sourceStrokeId": "S8"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0391",
+      "strokes": [
+        {
+          "glyphId": 88,
+          "character": "种",
+          "sourceStrokeId": "S2"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0416",
+      "strokes": [
+        {
+          "glyphId": 93,
+          "character": "力",
+          "sourceStrokeId": "S2"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0441",
+      "strokes": [
+        {
+          "glyphId": 99,
+          "character": "重",
+          "sourceStrokeId": "S2"
+        }
+      ]
+    }
+  ]
+}

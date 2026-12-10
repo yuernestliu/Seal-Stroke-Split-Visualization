@@ -18,8 +18,13 @@
     },
     {
       "sourceStrokeId": "S2",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B21",
+      "anchorX": 0.2807017544,
+      "anchorY": 0.1932692308,
+      "scaleX": 0.4035087719,
+      "scaleY": 0.5192307692,
+      "rotationDeg": 0.0
     },
     {
       "sourceStrokeId": "S3",
@@ -33,8 +38,13 @@
     },
     {
       "sourceStrokeId": "S4",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B20",
+      "anchorX": 0.0526315789,
+      "anchorY": 0.05,
+      "scaleX": 0.8596491228,
+      "scaleY": 1.4423076923,
+      "rotationDeg": 0.0
     }
   ]
 }

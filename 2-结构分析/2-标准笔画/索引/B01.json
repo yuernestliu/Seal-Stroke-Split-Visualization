@@ -716,6 +716,76 @@
           "sourceStrokeId": "S9"
         }
       ]
+    },
+    {
+      "shapeId": "P0079",
+      "strokes": [
+        {
+          "glyphId": 22,
+          "character": "国",
+          "sourceStrokeId": "S2"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0087",
+      "strokes": [
+        {
+          "glyphId": 23,
+          "character": "会",
+          "sourceStrokeId": "S4"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0284",
+      "strokes": [
+        {
+          "glyphId": 63,
+          "character": "经",
+          "sourceStrokeId": "S10"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0285",
+      "strokes": [
+        {
+          "glyphId": 63,
+          "character": "经",
+          "sourceStrokeId": "S11"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0405",
+      "strokes": [
+        {
+          "glyphId": 90,
+          "character": "长",
+          "sourceStrokeId": "S3"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0407",
+      "strokes": [
+        {
+          "glyphId": 90,
+          "character": "长",
+          "sourceStrokeId": "S5"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0427",
+      "strokes": [
+        {
+          "glyphId": 95,
+          "character": "产",
+          "sourceStrokeId": "S13"
+        }
+      ]
     }
   ]
 }

@@ -18,13 +18,23 @@
     },
     {
       "sourceStrokeId": "S2",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B11",
+      "anchorX": 0.1964285714,
+      "anchorY": 0.775,
+      "scaleX": 0.2142857143,
+      "scaleY": 0.125,
+      "rotationDeg": 0.0
     },
     {
       "sourceStrokeId": "S3",
-      "status": "pending",
-      "family": "多子路径"
+      "status": "shared",
+      "templateId": "B02",
+      "anchorX": 0.3214285714,
+      "anchorY": 0.775,
+      "scaleX": 0.0,
+      "scaleY": 0.7125,
+      "rotationDeg": 0.0
     },
     {
       "sourceStrokeId": "S4",
@@ -43,18 +53,33 @@
     },
     {
       "sourceStrokeId": "S6",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B21",
+      "anchorX": 0.1428571429,
+      "anchorY": 0.3846153846,
+      "scaleX": 0.3214285714,
+      "scaleY": 0.1153846154,
+      "rotationDeg": 0.0
     },
     {
       "sourceStrokeId": "S7",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B10",
+      "anchorX": 0.0714285714,
+      "anchorY": 0.0875,
+      "scaleX": 0.4642857143,
+      "scaleY": 0.2375,
+      "rotationDeg": 0.0
     },
     {
       "sourceStrokeId": "S8",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B21",
+      "anchorX": 0.125,
+      "anchorY": 0.6153846154,
+      "scaleX": 0.375,
+      "scaleY": 0.1346153846,
+      "rotationDeg": 0.0
     },
     {
       "sourceStrokeId": "S9",
@@ -68,8 +93,29 @@
     },
     {
       "sourceStrokeId": "S10",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B14",
+      "anchorX": 0.9464285714,
+      "anchorY": 0.6875,
+      "scaleX": 0.1830357143,
+      "scaleY": 0.6,
+      "rotationDeg": 0.0,
+      "cornerRadius": 0.28,
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "glyphId": 84,
+          "character": "新",
+          "sourceStrokeId": "S10",
+          "shapeId": "P0372",
+          "suggestedTemplateId": null,
+          "note": "旧聚类：单弧⊂；人工聚类参照：左凸 · 1（覆盖 100%；高置信度）",
+          "draftClass": "单侧弯 · 竖向上肩弯",
+          "draftBasis": "原中心线复核：从右上斜入，在上肩集中向左弯，再转入下行。",
+          "draftConfidence": "已复核笔形",
+          "draftSourceClass": "左凸 · 1"
+        }
+      }
     }
   ]
 }

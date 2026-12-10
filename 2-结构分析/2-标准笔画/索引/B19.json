@@ -1,0 +1,66 @@
+{
+  "id": "B19",
+  "label": "右凸浅弧",
+  "variants": [
+    {
+      "shapeId": "P0085",
+      "strokes": [
+        {
+          "glyphId": 23,
+          "character": "会",
+          "sourceStrokeId": "S2"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0100",
+      "strokes": [
+        {
+          "glyphId": 25,
+          "character": "说",
+          "sourceStrokeId": "S12"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0122",
+      "strokes": [
+        {
+          "glyphId": 32,
+          "character": "发",
+          "sourceStrokeId": "S2"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0138",
+      "strokes": [
+        {
+          "glyphId": 35,
+          "character": "没",
+          "sourceStrokeId": "S1"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0221",
+      "strokes": [
+        {
+          "glyphId": 50,
+          "character": "家",
+          "sourceStrokeId": "S5"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0317",
+      "strokes": [
+        {
+          "glyphId": 72,
+          "character": "进",
+          "sourceStrokeId": "S2"
+        }
+      ]
+    }
+  ]
+}

@@ -28,13 +28,23 @@
     },
     {
       "sourceStrokeId": "S3",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B10",
+      "anchorX": 0.1923076923,
+      "anchorY": 0.1625,
+      "scaleX": 0.5961538462,
+      "scaleY": 0.5,
+      "rotationDeg": 0.0
     },
     {
       "sourceStrokeId": "S4",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B21",
+      "anchorX": 0.25,
+      "anchorY": 0.6878455529,
+      "scaleX": 0.4423076923,
+      "scaleY": 0.2996544471,
+      "rotationDeg": 0.0
     }
   ]
 }

@@ -11,30 +11,90 @@
       "status": "shared",
       "templateId": "B03",
       "anchorX": 0.4285714286,
-      "anchorY": 0.3896103896,
+      "anchorY": 0.3896103897,
       "scaleX": 0.0476190476,
       "scaleY": 0.1428571429,
       "rotationDeg": 0.0
     },
     {
       "sourceStrokeId": "S2",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B08",
+      "anchorX": 0.1047712053,
+      "anchorY": 0.4155844156,
+      "scaleX": 0.3952287947,
+      "scaleY": 0.2337662338,
+      "rotationDeg": 0.0,
+      "cornerRadius": 0.18,
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "glyphId": 90,
+          "character": "长",
+          "sourceStrokeId": "S2",
+          "shapeId": "P0404",
+          "suggestedTemplateId": null,
+          "note": "旧聚类：单弧∪；人工聚类参照：弧 · 左凸边界（覆盖 100%；高置信度）",
+          "draftClass": "回弯边界 · 开口向右",
+          "draftBasis": "原中心线复核：两端大致在右，两臂长度或收势不同。",
+          "draftConfidence": "边界待复核",
+          "draftSourceClass": "弧 · 左凸边界"
+        }
+      }
     },
     {
       "sourceStrokeId": "S3",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B01",
+      "anchorX": 0.1904761905,
+      "anchorY": 0.8181818182,
+      "scaleX": 0.6208764195,
+      "scaleY": 0.0,
+      "rotationDeg": 4.3987053599,
+      "lineBend": [
+        0.0375774842,
+        0.0713893819
+      ]
     },
     {
       "sourceStrokeId": "S4",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B14",
+      "anchorX": 0.8095238096,
+      "anchorY": 0.9466061282,
+      "scaleX": 0.6318359376,
+      "scaleY": 0.6479048295,
+      "rotationDeg": 0.0,
+      "cornerRadius": 0.21,
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "glyphId": 90,
+          "character": "长",
+          "sourceStrokeId": "S4",
+          "shapeId": "P0406",
+          "suggestedTemplateId": null,
+          "note": "旧聚类：单弧⊂；人工聚类参照：复合候选 · 回头后转向边界（覆盖 100%；高置信度）",
+          "draftClass": "复合 · 上端回头及下段再弯",
+          "draftBasis": "原中心线复核：上部回头后，笔身还有额外的反向弯折。",
+          "draftConfidence": "已复核笔形",
+          "draftSourceClass": "复合候选 · 回头后转向边界"
+        }
+      }
     },
     {
       "sourceStrokeId": "S5",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B01",
+      "anchorX": 0.2380952381,
+      "anchorY": 0.7272727273,
+      "scaleX": 0.5957140954,
+      "scaleY": 0.0,
+      "rotationDeg": 2.2906100455,
+      "lineBend": [
+        -0.0207400736,
+        0.0823133288
+      ]
     },
     {
       "sourceStrokeId": "S6",

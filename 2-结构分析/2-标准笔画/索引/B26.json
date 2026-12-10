@@ -1,0 +1,76 @@
+{
+  "id": "B26",
+  "label": "错位竖·上右下左",
+  "variants": [
+    {
+      "shapeId": "P0033",
+      "strokes": [
+        {
+          "glyphId": 11,
+          "character": "好",
+          "sourceStrokeId": "S3"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0065",
+      "strokes": [
+        {
+          "glyphId": 19,
+          "character": "为",
+          "sourceStrokeId": "S7"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0114",
+      "strokes": [
+        {
+          "glyphId": 30,
+          "character": "可",
+          "sourceStrokeId": "S4"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0127",
+      "strokes": [
+        {
+          "glyphId": 32,
+          "character": "发",
+          "sourceStrokeId": "S10"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0199",
+      "strokes": [
+        {
+          "glyphId": 45,
+          "character": "都",
+          "sourceStrokeId": "S5"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0236",
+      "strokes": [
+        {
+          "glyphId": 53,
+          "character": "着",
+          "sourceStrokeId": "S12"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0241",
+      "strokes": [
+        {
+          "glyphId": 55,
+          "character": "行",
+          "sourceStrokeId": "S2"
+        }
+      ]
+    }
+  ]
+}

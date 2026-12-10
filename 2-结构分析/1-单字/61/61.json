@@ -18,18 +18,33 @@
     },
     {
       "sourceStrokeId": "S2",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B21",
+      "anchorX": 0.08,
+      "anchorY": 0.7711538462,
+      "scaleX": 0.34,
+      "scaleY": 0.1538461538,
+      "rotationDeg": 0.0
     },
     {
       "sourceStrokeId": "S3",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B10",
+      "anchorX": 0.06,
+      "anchorY": 0.575,
+      "scaleX": 0.38,
+      "scaleY": 0.175,
+      "rotationDeg": 0.0
     },
     {
       "sourceStrokeId": "S4",
-      "status": "pending",
-      "family": "多子路径"
+      "status": "shared",
+      "templateId": "B06",
+      "anchorX": 0.58,
+      "anchorY": 0.75625,
+      "scaleX": 0.3319921875,
+      "scaleY": 0.3125,
+      "rotationDeg": 0.0
     },
     {
       "sourceStrokeId": "S5",
@@ -63,13 +78,61 @@
     },
     {
       "sourceStrokeId": "S10",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B04",
+      "anchorX": 0.36,
+      "anchorY": 0.3625,
+      "scaleX": 0.4,
+      "scaleY": 0.3125,
+      "rotationDeg": 0.0,
+      "slantControls": [
+        0.0451927426,
+        0.378526076
+      ],
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "glyphId": 61,
+          "character": "想",
+          "sourceStrokeId": "S10",
+          "shapeId": "P0275",
+          "suggestedTemplateId": null,
+          "note": "旧聚类：单弧∩；人工聚类参照：左斜偏竖（覆盖 100%；高置信度）",
+          "draftClass": "折转 · 左下向右收尾",
+          "draftBasis": "原中心线复核：上段接近竖直，下段明显向右延伸，原先的左斜偏竖标签方向相反。",
+          "draftConfidence": "已复核笔形",
+          "draftSourceClass": "左斜偏竖"
+        }
+      }
     },
     {
       "sourceStrokeId": "S11",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B03",
+      "anchorX": 0.62,
+      "anchorY": 0.3875,
+      "scaleX": 0.08,
+      "scaleY": 0.2,
+      "rotationDeg": 0.0,
+      "slantControls": [
+        0.1390962476,
+        0.1390962476
+      ],
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "glyphId": 61,
+          "character": "想",
+          "sourceStrokeId": "S11",
+          "shapeId": "P0276",
+          "suggestedTemplateId": null,
+          "note": "撤回本轮归入 B07 的操作，恢复待整理。",
+          "draftClass": "斜笔 · 左斜偏竖",
+          "draftBasis": "原中心线复核：向左下延伸，整体较接近竖向。 按此前审核意见保留待判。",
+          "draftConfidence": "已复核笔形",
+          "draftSourceClass": "斜笔 · 左斜偏竖"
+        }
+      }
     }
   ]
 }

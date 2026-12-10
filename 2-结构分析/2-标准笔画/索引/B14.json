@@ -1,0 +1,126 @@
+{
+  "id": "B14",
+  "label": "左上折笔",
+  "variants": [
+    {
+      "shapeId": "P0048",
+      "strokes": [
+        {
+          "glyphId": 14,
+          "character": "他",
+          "sourceStrokeId": "S5"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0060",
+      "strokes": [
+        {
+          "glyphId": 19,
+          "character": "为",
+          "sourceStrokeId": "S1"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0103",
+      "strokes": [
+        {
+          "glyphId": 26,
+          "character": "么",
+          "sourceStrokeId": "S5"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0108",
+      "strokes": [
+        {
+          "glyphId": 28,
+          "character": "也",
+          "sourceStrokeId": "S2"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0110",
+      "strokes": [
+        {
+          "glyphId": 29,
+          "character": "地",
+          "sourceStrokeId": "S4"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0181",
+      "strokes": [
+        {
+          "glyphId": 41,
+          "character": "过",
+          "sourceStrokeId": "S13"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0233",
+      "strokes": [
+        {
+          "glyphId": 53,
+          "character": "着",
+          "sourceStrokeId": "S6"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0246",
+      "strokes": [
+        {
+          "glyphId": 56,
+          "character": "后",
+          "sourceStrokeId": "S1"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0195",
+      "strokes": [
+        {
+          "glyphId": 72,
+          "character": "进",
+          "sourceStrokeId": "S11"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0372",
+      "strokes": [
+        {
+          "glyphId": 84,
+          "character": "新",
+          "sourceStrokeId": "S10"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0406",
+      "strokes": [
+        {
+          "glyphId": 90,
+          "character": "长",
+          "sourceStrokeId": "S4"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0424",
+      "strokes": [
+        {
+          "glyphId": 95,
+          "character": "产",
+          "sourceStrokeId": "S4"
+        }
+      ]
+    }
+  ]
+}

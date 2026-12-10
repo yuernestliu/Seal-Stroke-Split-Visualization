@@ -8,13 +8,23 @@
   "strokes": [
     {
       "sourceStrokeId": "S1",
-      "status": "pending",
-      "family": "多子路径"
+      "status": "shared",
+      "templateId": "B02",
+      "anchorX": 0.488372093,
+      "anchorY": 0.9875,
+      "scaleX": 0.0,
+      "scaleY": 0.925,
+      "rotationDeg": 0.0
     },
     {
       "sourceStrokeId": "S2",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B11",
+      "anchorX": 0.1627906977,
+      "anchorY": 0.7375,
+      "scaleX": 0.6279069767,
+      "scaleY": 0.1875,
+      "rotationDeg": 0.0
     },
     {
       "sourceStrokeId": "S3",
@@ -28,8 +38,13 @@
     },
     {
       "sourceStrokeId": "S4",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B10",
+      "anchorX": 0.0697674419,
+      "anchorY": 0.125,
+      "scaleX": 0.8139534884,
+      "scaleY": 0.5,
+      "rotationDeg": 0.0
     }
   ]
 }

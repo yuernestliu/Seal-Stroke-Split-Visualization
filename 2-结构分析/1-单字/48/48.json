@@ -8,18 +8,56 @@
   "strokes": [
     {
       "sourceStrokeId": "S1",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B04",
+      "anchorX": 0.5178571429,
+      "anchorY": 0.525,
+      "scaleX": 0.3392857143,
+      "scaleY": 0.4625,
+      "rotationDeg": 0.0,
+      "slantControls": [
+        0.201261554,
+        0.5097421905
+      ]
     },
     {
       "sourceStrokeId": "S2",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B10",
+      "anchorX": 0.125,
+      "anchorY": 0.4375,
+      "scaleX": 0.6964285714,
+      "scaleY": 0.4,
+      "rotationDeg": 0.0
     },
     {
       "sourceStrokeId": "S3",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B03",
+      "anchorX": 0.5,
+      "anchorY": 0.9875,
+      "scaleX": 0.3928571429,
+      "scaleY": 0.925,
+      "rotationDeg": 0.0,
+      "slantControls": [
+        0.0159874425,
+        0.0350218246
+      ],
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "glyphId": 48,
+          "character": "天",
+          "sourceStrokeId": "S3",
+          "shapeId": "P0215",
+          "suggestedTemplateId": "B03",
+          "note": "撤回本轮归入 B07 的操作，恢复待整理。",
+          "draftClass": "斜笔 · 左斜偏竖",
+          "draftBasis": "原中心线复核：向左下延伸，整体较接近竖向。",
+          "draftConfidence": "已复核笔形 · 保留已指定编号",
+          "draftSourceClass": "斜笔 · 左斜偏竖"
+        }
+      }
     },
     {
       "sourceStrokeId": "S4",

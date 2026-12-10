@@ -8,8 +8,17 @@
   "strokes": [
     {
       "sourceStrokeId": "S1",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B02",
+      "anchorX": 0.875,
+      "anchorY": 0.9625,
+      "scaleX": 0.0,
+      "scaleY": 0.8628622428,
+      "rotationDeg": 1.6602823691,
+      "lineBend": [
+        -0.0138328843,
+        -0.0410716232
+      ]
     },
     {
       "sourceStrokeId": "S2",

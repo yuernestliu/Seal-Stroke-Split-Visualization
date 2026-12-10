@@ -78,23 +78,60 @@
     },
     {
       "sourceStrokeId": "S9",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B10",
+      "anchorX": 0.06,
+      "anchorY": 0.1818181818,
+      "scaleX": 0.3,
+      "scaleY": 0.4025974026,
+      "rotationDeg": 0.0
     },
     {
       "sourceStrokeId": "S11",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B15",
+      "anchorX": 0.4,
+      "anchorY": 0.2753145292,
+      "scaleX": 0.14796875,
+      "scaleY": 0.1973924513,
+      "rotationDeg": 0.0,
+      "cornerRadius": 0.14,
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "glyphId": 87,
+          "character": "样",
+          "sourceStrokeId": "S11",
+          "shapeId": "P0385",
+          "suggestedTemplateId": null,
+          "note": "从共享标准体移回待整理。 四向折笔复核后暂留原中心线。",
+          "draftClass": "折笔边界 · 转角待核",
+          "draftBasis": "原笔段的两臂方向或折角位置与四向标准折笔存在差距。",
+          "draftConfidence": "重新待核",
+          "draftSourceClass": "B15 右上折转·上端左伸接长竖"
+        }
+      }
     },
     {
       "sourceStrokeId": "S13",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B11",
+      "anchorX": 0.0743359375,
+      "anchorY": 0.5643419081,
+      "scaleX": 0.2856640625,
+      "scaleY": 0.370723027,
+      "rotationDeg": 0.0,
+      "curveHandleScale": 1.25
     },
     {
       "sourceStrokeId": "S14",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B12",
+      "anchorX": 0.46,
+      "anchorY": 0.4285714286,
+      "scaleX": 0.1581730769,
+      "scaleY": 0.1428571429,
+      "rotationDeg": 0.0
     },
     {
       "sourceStrokeId": "S15",
@@ -108,8 +145,13 @@
     },
     {
       "sourceStrokeId": "S16",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B12",
+      "anchorX": 0.48,
+      "anchorY": 0.3376623377,
+      "scaleX": 0.3692307692,
+      "scaleY": 0.2467532468,
+      "rotationDeg": 0.0
     },
     {
       "sourceStrokeId": "S17",

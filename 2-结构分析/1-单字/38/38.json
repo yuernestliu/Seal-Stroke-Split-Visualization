@@ -38,8 +38,29 @@
     },
     {
       "sourceStrokeId": "S6",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B24",
+      "anchorX": 0.7321489169,
+      "anchorY": 0.6855553906,
+      "scaleX": 0.6321002793,
+      "scaleY": 0.463574633,
+      "rotationDeg": 0.0,
+      "curveHandleScale": 0.65,
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "glyphId": 38,
+          "character": "能",
+          "sourceStrokeId": "S6",
+          "shapeId": "P0155",
+          "suggestedTemplateId": "B24",
+          "note": "旧聚类：单弧⊂；人工聚类参照：右斜 ＼（覆盖 100%；高置信度）",
+          "draftClass": "反曲 · 竖向上段偏右",
+          "draftBasis": "原中心线复核：上段向右、下段向左，弯曲方向交替。",
+          "draftConfidence": "已复核笔形",
+          "draftSourceClass": "右斜 ＼"
+        }
+      }
     },
     {
       "sourceStrokeId": "S7",

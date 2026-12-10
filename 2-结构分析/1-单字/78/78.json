@@ -18,8 +18,14 @@
     },
     {
       "sourceStrokeId": "S2",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B20",
+      "anchorX": 0.1607142857,
+      "anchorY": 0.0625,
+      "scaleX": 0.625,
+      "scaleY": 0.7067307692,
+      "rotationDeg": 0.0,
+      "curveHandleScale": 0.75
     },
     {
       "sourceStrokeId": "S3",
@@ -33,13 +39,24 @@
     },
     {
       "sourceStrokeId": "S4",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B16",
+      "anchorX": 0.0535714286,
+      "anchorY": 0.7875,
+      "scaleX": 0.8928571429,
+      "scaleY": 0.377734375,
+      "rotationDeg": 0.0,
+      "curveHandleScale": 0.75
     },
     {
       "sourceStrokeId": "S5",
-      "status": "pending",
-      "family": "闭环待判"
+      "status": "shared",
+      "templateId": "B06",
+      "anchorX": 0.3392857143,
+      "anchorY": 0.2375,
+      "scaleX": 0.2857142857,
+      "scaleY": 0.175,
+      "rotationDeg": 0.0
     }
   ]
 }

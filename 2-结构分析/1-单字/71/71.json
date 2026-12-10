@@ -8,23 +8,82 @@
   "strokes": [
     {
       "sourceStrokeId": "S1",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B02",
+      "anchorX": 0.2,
+      "anchorY": 0.9625,
+      "scaleX": 0.0,
+      "scaleY": 0.6294839156,
+      "rotationDeg": -6.8427734123,
+      "lineBend": [
+        0.0506554427,
+        0.0980037571
+      ]
     },
     {
       "sourceStrokeId": "S2",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B18",
+      "anchorX": 0.8738829901,
+      "anchorY": 0.337219225,
+      "scaleX": 0.8217404513,
+      "scaleY": 0.6213504359,
+      "rotationDeg": 0.0,
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "glyphId": 71,
+          "character": "分",
+          "sourceStrokeId": "S2",
+          "shapeId": "P0313",
+          "suggestedTemplateId": null,
+          "note": "撤回本轮归入 B08 的操作，恢复待整理。",
+          "draftClass": "单侧弯 · 竖向下端向右",
+          "draftBasis": "原中心线复核：主要变化在下端，由近竖走势向右偏转。",
+          "draftConfidence": "已复核笔形",
+          "draftSourceClass": "单侧弯 · 竖向下端向右"
+        }
+      }
     },
     {
       "sourceStrokeId": "S3",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B25",
+      "anchorX": 0.5022453361,
+      "anchorY": 0.9871308258,
+      "scaleX": 0.8783599191,
+      "scaleY": 0.9200982404,
+      "rotationDeg": 0.0,
+      "curveHandleScale": 0.65,
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "glyphId": 71,
+          "character": "分",
+          "sourceStrokeId": "S3",
+          "shapeId": "P0314",
+          "suggestedTemplateId": null,
+          "note": "旧聚类：单弧⊃；人工聚类参照：反曲 · 竖向反曲，上段偏左 1（原 1、4）（覆盖 100%；高置信度）",
+          "draftClass": "反曲 · 竖向折摆",
+          "draftBasis": "原中心线复核：竖向笔身有明显折摆，两侧弯势或长短不对称。",
+          "draftConfidence": "已复核笔形",
+          "draftSourceClass": "反曲 · 竖向反曲，上段偏左 1"
+        }
+      }
     },
     {
       "sourceStrokeId": "S4",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B03",
+      "anchorX": 0.52,
+      "anchorY": 0.55,
+      "scaleX": 0.4,
+      "scaleY": 0.3875,
+      "rotationDeg": 0.0,
+      "slantControls": [
+        0.3314305648,
+        0.5287112579
+      ]
     }
   ]
 }

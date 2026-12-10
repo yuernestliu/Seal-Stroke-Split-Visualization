@@ -42,119 +42,11 @@
       "sourceStrokeId": "S4",
       "shapeId": "P0004",
       "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 2,
-      "character": "了",
-      "sourceStrokeId": "S2",
-      "shapeId": "P0006",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 3,
-      "character": "是",
-      "sourceStrokeId": "S4",
-      "shapeId": "P0008",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 3,
-      "character": "是",
-      "sourceStrokeId": "S5",
-      "shapeId": "P0009",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 4,
-      "character": "我",
-      "sourceStrokeId": "S1",
-      "shapeId": "P0011",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 4,
-      "character": "我",
-      "sourceStrokeId": "S2",
-      "shapeId": "P0012",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 4,
-      "character": "我",
-      "sourceStrokeId": "S4",
-      "shapeId": "P0013",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 4,
-      "character": "我",
-      "sourceStrokeId": "S5",
-      "shapeId": "P0014",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 4,
-      "character": "我",
-      "sourceStrokeId": "S6",
-      "shapeId": "P0015",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 6,
-      "character": "不",
-      "sourceStrokeId": "S3",
-      "shapeId": "P0017",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 6,
-      "character": "不",
-      "sourceStrokeId": "S4",
-      "shapeId": "P0018",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 7,
-      "character": "有",
-      "sourceStrokeId": "S2",
-      "shapeId": "P0020",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 7,
-      "character": "有",
-      "sourceStrokeId": "S3",
-      "shapeId": "P0021",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 7,
-      "character": "有",
-      "sourceStrokeId": "S5",
-      "shapeId": "P0022",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 7,
-      "character": "有",
-      "sourceStrokeId": "S6",
-      "shapeId": "P0023",
-      "suggestedTemplateId": null,
-      "note": ""
+      "note": "旧聚类：S复弧；人工聚类参照：复合候选 · 多重回摆 / 盘曲边界（覆盖 100%；高置信度）",
+      "draftClass": "复合 · 台阶形折转",
+      "draftBasis": "原中心线复核：轮廓可见多次折向，含一段可辨认的横向转接。",
+      "draftConfidence": "已复核笔形",
+      "draftSourceClass": "复合候选 · 多重回摆 / 盘曲边界"
     },
     {
       "glyphId": 9,
@@ -162,47 +54,11 @@
       "sourceStrokeId": "S1",
       "shapeId": "P0025",
       "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 9,
-      "character": "人",
-      "sourceStrokeId": "S2",
-      "shapeId": "P0026",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 10,
-      "character": "个",
-      "sourceStrokeId": "S2",
-      "shapeId": "P0027",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 10,
-      "character": "个",
-      "sourceStrokeId": "S3",
-      "shapeId": "P0028",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 10,
-      "character": "个",
-      "sourceStrokeId": "S4",
-      "shapeId": "P0029",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 10,
-      "character": "个",
-      "sourceStrokeId": "S5",
-      "shapeId": "P0030",
-      "suggestedTemplateId": null,
-      "note": ""
+      "note": "旧聚类：单弧⊃；人工聚类参照：反曲 · 竖向，上段偏右边界（覆盖 100%；高置信度）",
+      "draftClass": "复合 · 上端回头及下段再弯",
+      "draftBasis": "原中心线复核：上部回头后，笔身还有额外的反向弯折。",
+      "draftConfidence": "已复核笔形",
+      "draftSourceClass": "反曲 · 竖向，上段偏右边界"
     },
     {
       "glyphId": 11,
@@ -210,87 +66,11 @@
       "sourceStrokeId": "S1",
       "shapeId": "P0032",
       "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 11,
-      "character": "好",
-      "sourceStrokeId": "S3",
-      "shapeId": "P0033",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 11,
-      "character": "好",
-      "sourceStrokeId": "S4",
-      "shapeId": "P0034",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 11,
-      "character": "好",
-      "sourceStrokeId": "S5",
-      "shapeId": "P0035",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 11,
-      "character": "好",
-      "sourceStrokeId": "S6",
-      "shapeId": "P0036",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 12,
-      "character": "来",
-      "sourceStrokeId": "S5",
-      "shapeId": "P0040",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 13,
-      "character": "大",
-      "sourceStrokeId": "S1",
-      "shapeId": "P0041",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 13,
-      "character": "大",
-      "sourceStrokeId": "S2",
-      "shapeId": "P0042",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 13,
-      "character": "大",
-      "sourceStrokeId": "S3",
-      "shapeId": "P0043",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 14,
-      "character": "他",
-      "sourceStrokeId": "S1",
-      "shapeId": "P0044",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 14,
-      "character": "他",
-      "sourceStrokeId": "S2",
-      "shapeId": "P0045",
-      "suggestedTemplateId": null,
-      "note": ""
+      "note": "旧聚类：单弧⊃；人工聚类参照：复合候选 · 竖向多次回摆（原 3、4）（覆盖 100%；高置信度）",
+      "draftClass": "反曲 · 竖向轻微回摆",
+      "draftBasis": "原中心线复核：笔身整体近竖，有轻微双向起伏。",
+      "draftConfidence": "已复核笔形",
+      "draftSourceClass": "复合候选 · 竖向多次回摆"
     },
     {
       "glyphId": 14,
@@ -298,79 +78,11 @@
       "sourceStrokeId": "S3",
       "shapeId": "P0046",
       "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 14,
-      "character": "他",
-      "sourceStrokeId": "S4",
-      "shapeId": "P0047",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 14,
-      "character": "他",
-      "sourceStrokeId": "S5",
-      "shapeId": "P0048",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 15,
-      "character": "和",
-      "sourceStrokeId": "S1",
-      "shapeId": "P0049",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 15,
-      "character": "和",
-      "sourceStrokeId": "S3",
-      "shapeId": "P0050",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 15,
-      "character": "和",
-      "sourceStrokeId": "S4",
-      "shapeId": "P0051",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 15,
-      "character": "和",
-      "sourceStrokeId": "S5",
-      "shapeId": "P0052",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 16,
-      "character": "要",
-      "sourceStrokeId": "S2",
-      "shapeId": "P0053",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 16,
-      "character": "要",
-      "sourceStrokeId": "S4",
-      "shapeId": "P0054",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 16,
-      "character": "要",
-      "sourceStrokeId": "S9",
-      "shapeId": "P0055",
-      "suggestedTemplateId": null,
-      "note": ""
+      "note": "旧聚类：竖；人工聚类参照：形态边界（覆盖 100%；高置信度）",
+      "draftClass": "单侧弯 · 竖向下端向右",
+      "draftBasis": "原中心线复核：主要变化在下端，由近竖走势向右偏转。",
+      "draftConfidence": "已复核笔形",
+      "draftSourceClass": "形态边界"
     },
     {
       "glyphId": 17,
@@ -378,95 +90,11 @@
       "sourceStrokeId": "S3",
       "shapeId": "P0058",
       "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 18,
-      "character": "中",
-      "sourceStrokeId": "S1",
-      "shapeId": "P0059",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 19,
-      "character": "为",
-      "sourceStrokeId": "S1",
-      "shapeId": "P0060",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 19,
-      "character": "为",
-      "sourceStrokeId": "S2",
-      "shapeId": "P0061",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 19,
-      "character": "为",
-      "sourceStrokeId": "S3",
-      "shapeId": "P0062",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 19,
-      "character": "为",
-      "sourceStrokeId": "S4",
-      "shapeId": "P0063",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 19,
-      "character": "为",
-      "sourceStrokeId": "S6",
-      "shapeId": "P0064",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 19,
-      "character": "为",
-      "sourceStrokeId": "S7",
-      "shapeId": "P0065",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 19,
-      "character": "为",
-      "sourceStrokeId": "S10",
-      "shapeId": "P0066",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 19,
-      "character": "为",
-      "sourceStrokeId": "S13",
-      "shapeId": "P0068",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 20,
-      "character": "就",
-      "sourceStrokeId": "S3",
-      "shapeId": "P0069",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 20,
-      "character": "就",
-      "sourceStrokeId": "S4",
-      "shapeId": "P0070",
-      "suggestedTemplateId": null,
-      "note": ""
+      "note": "旧聚类：单弧∩；人工聚类参照：复合候选 · 多重回摆 / 盘曲边界（覆盖 100%；高置信度）",
+      "draftClass": "复合 · 台阶形折转",
+      "draftBasis": "原中心线复核：轮廓可见多次折向，含一段可辨认的横向转接。",
+      "draftConfidence": "已复核笔形",
+      "draftSourceClass": "复合候选 · 多重回摆 / 盘曲边界"
     },
     {
       "glyphId": 20,
@@ -474,319 +102,47 @@
       "sourceStrokeId": "S8",
       "shapeId": "P0073",
       "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 20,
-      "character": "就",
-      "sourceStrokeId": "S9",
-      "shapeId": "P0074",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 21,
-      "character": "到",
-      "sourceStrokeId": "S1",
-      "shapeId": "P0075",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 21,
-      "character": "到",
-      "sourceStrokeId": "S7",
-      "shapeId": "P0077",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 22,
-      "character": "国",
-      "sourceStrokeId": "S2",
-      "shapeId": "P0079",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 22,
-      "character": "国",
-      "sourceStrokeId": "S3",
-      "shapeId": "P0080",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 22,
-      "character": "国",
-      "sourceStrokeId": "S6",
-      "shapeId": "P0081",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 22,
-      "character": "国",
-      "sourceStrokeId": "S7",
-      "shapeId": "P0082",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 23,
-      "character": "会",
-      "sourceStrokeId": "S1",
-      "shapeId": "P0084",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 23,
-      "character": "会",
-      "sourceStrokeId": "S2",
-      "shapeId": "P0085",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 23,
-      "character": "会",
-      "sourceStrokeId": "S3",
-      "shapeId": "P0086",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 23,
-      "character": "会",
-      "sourceStrokeId": "S4",
-      "shapeId": "P0087",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 23,
-      "character": "会",
-      "sourceStrokeId": "S7",
-      "shapeId": "P0089",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 23,
-      "character": "会",
-      "sourceStrokeId": "S9",
-      "shapeId": "P0090",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 23,
-      "character": "会",
-      "sourceStrokeId": "S10",
-      "shapeId": "P0091",
-      "suggestedTemplateId": null,
-      "note": ""
+      "note": "旧聚类：单弧⊃；人工聚类参照：钩 · 向左钩 · 笔身竖向边界（覆盖 100%；高置信度）",
+      "draftClass": "复合 · 上端回头及下段再弯",
+      "draftBasis": "原中心线复核：上部回头后，笔身还有额外的反向弯折。",
+      "draftConfidence": "已复核笔形",
+      "draftSourceClass": "钩 · 向左钩 · 笔身竖向边界"
     },
     {
       "glyphId": 24,
       "character": "以",
       "sourceStrokeId": "S1",
       "shapeId": "P0092",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 25,
-      "character": "说",
-      "sourceStrokeId": "S2",
-      "shapeId": "P0093",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 25,
-      "character": "说",
-      "sourceStrokeId": "S4",
-      "shapeId": "P0094",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 25,
-      "character": "说",
-      "sourceStrokeId": "S6",
-      "shapeId": "P0096",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 25,
-      "character": "说",
-      "sourceStrokeId": "S7",
-      "shapeId": "P0097",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 25,
-      "character": "说",
-      "sourceStrokeId": "S11",
-      "shapeId": "P0099",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 25,
-      "character": "说",
-      "sourceStrokeId": "S12",
-      "shapeId": "P0100",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 26,
-      "character": "么",
-      "sourceStrokeId": "S1",
-      "shapeId": "P0101",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 26,
-      "character": "么",
-      "sourceStrokeId": "S4",
-      "shapeId": "P0102",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 26,
-      "character": "么",
-      "sourceStrokeId": "S5",
-      "shapeId": "P0103",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 27,
-      "character": "生",
-      "sourceStrokeId": "S1",
-      "shapeId": "P0106",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 28,
-      "character": "也",
-      "sourceStrokeId": "S1",
-      "shapeId": "P0107",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 28,
-      "character": "也",
-      "sourceStrokeId": "S2",
-      "shapeId": "P0108",
-      "suggestedTemplateId": null,
-      "note": ""
+      "suggestedTemplateId": "B32",
+      "note": "旧聚类：闭环环；人工聚类参照：复合候选 · 回头后转向边界（覆盖 100%；高置信度）",
+      "draftClass": "复合 · 盘曲或含环",
+      "draftBasis": "原中心线复核：同一编号的可见笔形里有多次回绕或局部环路。",
+      "draftConfidence": "已复核笔形",
+      "draftSourceClass": "复合候选 · 回头后转向边界"
     },
     {
       "glyphId": 28,
       "character": "也",
       "sourceStrokeId": "S3",
       "shapeId": "P0109",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 29,
-      "character": "地",
-      "sourceStrokeId": "S4",
-      "shapeId": "P0110",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 29,
-      "character": "地",
-      "sourceStrokeId": "S5",
-      "shapeId": "P0111",
-      "suggestedTemplateId": null,
-      "note": ""
+      "suggestedTemplateId": "B29",
+      "note": "旧聚类：S复弧；人工聚类参照：反曲 · 竖向，上段偏右边界（覆盖 100%；高置信度）",
+      "draftClass": "复合 · 上折接下端右尾",
+      "draftBasis": "原中心线复核：上端先折入，下段另有一段右向斜尾。",
+      "draftConfidence": "已复核笔形",
+      "draftSourceClass": "反曲 · 竖向，上段偏右边界"
     },
     {
       "glyphId": 29,
       "character": "地",
       "sourceStrokeId": "S6",
       "shapeId": "P0112",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 30,
-      "character": "可",
-      "sourceStrokeId": "S1",
-      "shapeId": "P0113",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 30,
-      "character": "可",
-      "sourceStrokeId": "S4",
-      "shapeId": "P0114",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 31,
-      "character": "对",
-      "sourceStrokeId": "S1",
-      "shapeId": "P0115",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 31,
-      "character": "对",
-      "sourceStrokeId": "S4",
-      "shapeId": "P0116",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 31,
-      "character": "对",
-      "sourceStrokeId": "S6",
-      "shapeId": "P0117",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 31,
-      "character": "对",
-      "sourceStrokeId": "S8",
-      "shapeId": "P0118",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 31,
-      "character": "对",
-      "sourceStrokeId": "S12",
-      "shapeId": "P0119",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 31,
-      "character": "对",
-      "sourceStrokeId": "S15",
-      "shapeId": "P0120",
-      "suggestedTemplateId": null,
-      "note": ""
+      "suggestedTemplateId": "B29",
+      "note": "旧聚类：单弧⊂；人工聚类参照：反曲 · 竖向，上段偏右边界（覆盖 100%；高置信度）",
+      "draftClass": "复合 · 上折接下端右尾",
+      "draftBasis": "原中心线复核：上端先折入，下段另有一段右向斜尾。",
+      "draftConfidence": "已复核笔形",
+      "draftSourceClass": "反曲 · 竖向，上段偏右边界"
     },
     {
       "glyphId": 32,
@@ -794,31 +150,11 @@
       "sourceStrokeId": "S1",
       "shapeId": "P0121",
       "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 32,
-      "character": "发",
-      "sourceStrokeId": "S2",
-      "shapeId": "P0122",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 32,
-      "character": "发",
-      "sourceStrokeId": "S5",
-      "shapeId": "P0123",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 32,
-      "character": "发",
-      "sourceStrokeId": "S7",
-      "shapeId": "P0124",
-      "suggestedTemplateId": null,
-      "note": ""
+      "note": "旧聚类：S复弧；人工聚类参照：复合候选 · 多重回摆 / 盘曲边界（覆盖 100%；高置信度）",
+      "draftClass": "复合 · 上端回头及下段再弯",
+      "draftBasis": "原中心线复核：上部回头后，笔身还有额外的反向弯折。",
+      "draftConfidence": "已复核笔形",
+      "draftSourceClass": "复合候选 · 多重回摆 / 盘曲边界"
     },
     {
       "glyphId": 32,
@@ -826,39 +162,11 @@
       "sourceStrokeId": "S8",
       "shapeId": "P0125",
       "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 32,
-      "character": "发",
-      "sourceStrokeId": "S9",
-      "shapeId": "P0126",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 32,
-      "character": "发",
-      "sourceStrokeId": "S10",
-      "shapeId": "P0127",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 32,
-      "character": "发",
-      "sourceStrokeId": "S12",
-      "shapeId": "P0128",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 32,
-      "character": "发",
-      "sourceStrokeId": "S13",
-      "shapeId": "P0129",
-      "suggestedTemplateId": null,
-      "note": ""
+      "note": "旧聚类：S复弧；人工聚类参照：复合候选 · 回头后转向边界（覆盖 100%；高置信度）",
+      "draftClass": "反曲 · 横向回摆",
+      "draftBasis": "原中心线复核：整体沿横向展开，沿笔身出现方向相反的弯折。",
+      "draftConfidence": "已复核笔形",
+      "draftSourceClass": "复合候选 · 回头后转向边界"
     },
     {
       "glyphId": 33,
@@ -866,95 +174,11 @@
       "sourceStrokeId": "S1",
       "shapeId": "P0130",
       "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 33,
-      "character": "出",
-      "sourceStrokeId": "S2",
-      "shapeId": "P0131",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 33,
-      "character": "出",
-      "sourceStrokeId": "S3",
-      "shapeId": "P0132",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 34,
-      "character": "时",
-      "sourceStrokeId": "S4",
-      "shapeId": "P0134",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 34,
-      "character": "时",
-      "sourceStrokeId": "S6",
-      "shapeId": "P0135",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 34,
-      "character": "时",
-      "sourceStrokeId": "S9",
-      "shapeId": "P0136",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 34,
-      "character": "时",
-      "sourceStrokeId": "S10",
-      "shapeId": "P0137",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 35,
-      "character": "没",
-      "sourceStrokeId": "S1",
-      "shapeId": "P0138",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 35,
-      "character": "没",
-      "sourceStrokeId": "S2",
-      "shapeId": "P0139",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 35,
-      "character": "没",
-      "sourceStrokeId": "S3",
-      "shapeId": "P0140",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 35,
-      "character": "没",
-      "sourceStrokeId": "S4",
-      "shapeId": "P0141",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 35,
-      "character": "没",
-      "sourceStrokeId": "S5",
-      "shapeId": "P0142",
-      "suggestedTemplateId": null,
-      "note": ""
+      "note": "旧聚类：单弧⊂；人工聚类参照：复合候选 · 回头后转向边界（覆盖 100%；高置信度）",
+      "draftClass": "回弯边界 · 开口向上",
+      "draftBasis": "原中心线复核：两端大致朝上，两臂长短或走势差异明显。",
+      "draftConfidence": "边界待复核",
+      "draftSourceClass": "复合候选 · 回头后转向边界"
     },
     {
       "glyphId": 35,
@@ -962,23 +186,11 @@
       "sourceStrokeId": "S6",
       "shapeId": "P0143",
       "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 35,
-      "character": "没",
-      "sourceStrokeId": "S8",
-      "shapeId": "P0144",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 35,
-      "character": "没",
-      "sourceStrokeId": "S9",
-      "shapeId": "P0145",
-      "suggestedTemplateId": null,
-      "note": ""
+      "note": "旧聚类：闭环环；人工聚类参照：复合候选 · 多重回摆 / 盘曲边界（覆盖 100%；高置信度）",
+      "draftClass": "复合 · 盘曲或含环",
+      "draftBasis": "原中心线复核：同一编号的可见笔形里有多次回绕或局部环路。",
+      "draftConfidence": "已复核笔形",
+      "draftSourceClass": "复合候选 · 多重回摆 / 盘曲边界"
     },
     {
       "glyphId": 36,
@@ -986,71 +198,35 @@
       "sourceStrokeId": "S1",
       "shapeId": "P0146",
       "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 36,
-      "character": "年",
-      "sourceStrokeId": "S3",
-      "shapeId": "P0147",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 36,
-      "character": "年",
-      "sourceStrokeId": "S4",
-      "shapeId": "P0148",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 36,
-      "character": "年",
-      "sourceStrokeId": "S5",
-      "shapeId": "P0149",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 37,
-      "character": "子",
-      "sourceStrokeId": "S1",
-      "shapeId": "P0150",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 37,
-      "character": "子",
-      "sourceStrokeId": "S2",
-      "shapeId": "P0151",
-      "suggestedTemplateId": null,
-      "note": ""
+      "note": "旧聚类：半环弧；人工聚类参照：复合候选 · 回头后转向边界（覆盖 100%；高置信度）",
+      "draftClass": "钩 · 上端圆回头",
+      "draftBasis": "原中心线复核：顶部有短回头，随后接下行长段。",
+      "draftConfidence": "已复核笔形",
+      "draftSourceClass": "复合候选 · 回头后转向边界"
     },
     {
       "glyphId": 38,
       "character": "能",
       "sourceStrokeId": "S1",
       "shapeId": "P0153",
-      "suggestedTemplateId": null,
-      "note": ""
+      "suggestedTemplateId": "B32",
+      "note": "旧聚类：半环弧；人工聚类参照：复合候选 · 回头后转向边界（覆盖 100%；高置信度）",
+      "draftClass": "复合 · 盘曲或含环",
+      "draftBasis": "原中心线复核：同一编号的可见笔形里有多次回绕或局部环路。",
+      "draftConfidence": "已复核笔形",
+      "draftSourceClass": "复合候选 · 回头后转向边界"
     },
     {
       "glyphId": 38,
       "character": "能",
       "sourceStrokeId": "S3",
       "shapeId": "P0154",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 38,
-      "character": "能",
-      "sourceStrokeId": "S6",
-      "shapeId": "P0155",
-      "suggestedTemplateId": null,
-      "note": ""
+      "suggestedTemplateId": "B28",
+      "note": "旧聚类：半环弧；人工聚类参照：复合候选 · 回头后转向 · 5（覆盖 100%；高置信度）",
+      "draftClass": "钩 · 上端圆回头",
+      "draftBasis": "原中心线复核：顶部有短回头，随后接下行长段。",
+      "draftConfidence": "已复核笔形",
+      "draftSourceClass": "复合候选 · 回头后转向 · 5"
     },
     {
       "glyphId": 38,
@@ -1058,167 +234,35 @@
       "sourceStrokeId": "S8",
       "shapeId": "P0156",
       "suggestedTemplateId": null,
-      "note": ""
+      "note": "旧聚类：单弧∪；人工聚类参照：右斜 ＼（覆盖 100%；高置信度）",
+      "draftClass": "反曲 · 竖向上段偏右",
+      "draftBasis": "原中心线复核：上段向右、下段向左，弯曲方向交替。",
+      "draftConfidence": "已复核笔形",
+      "draftSourceClass": "右斜 ＼"
     },
     {
       "glyphId": 39,
       "character": "那",
       "sourceStrokeId": "S1",
       "shapeId": "P0157",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 39,
-      "character": "那",
-      "sourceStrokeId": "S2",
-      "shapeId": "P0158",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 39,
-      "character": "那",
-      "sourceStrokeId": "S4",
-      "shapeId": "P0159",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 39,
-      "character": "那",
-      "sourceStrokeId": "S6",
-      "shapeId": "P0160",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 39,
-      "character": "那",
-      "sourceStrokeId": "S7",
-      "shapeId": "P0161",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 39,
-      "character": "那",
-      "sourceStrokeId": "S8",
-      "shapeId": "P0162",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 40,
-      "character": "还",
-      "sourceStrokeId": "S1",
-      "shapeId": "P0164",
-      "suggestedTemplateId": null,
-      "note": ""
+      "suggestedTemplateId": "B28",
+      "note": "旧聚类：单弧⊃；人工聚类参照：复合候选 · 多重回摆 / 盘曲 · 1（覆盖 100%；高置信度）",
+      "draftClass": "复合 · 台阶形折转",
+      "draftBasis": "原中心线复核：轮廓可见多次折向，含一段可辨认的横向转接。",
+      "draftConfidence": "已复核笔形",
+      "draftSourceClass": "复合候选 · 多重回摆 / 盘曲 · 1"
     },
     {
       "glyphId": 40,
       "character": "还",
       "sourceStrokeId": "S2",
       "shapeId": "P0165",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 40,
-      "character": "还",
-      "sourceStrokeId": "S3",
-      "shapeId": "P0166",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 40,
-      "character": "还",
-      "sourceStrokeId": "S5",
-      "shapeId": "P0167",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 40,
-      "character": "还",
-      "sourceStrokeId": "S6",
-      "shapeId": "P0168",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 40,
-      "character": "还",
-      "sourceStrokeId": "S11",
-      "shapeId": "P0169",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 41,
-      "character": "过",
-      "sourceStrokeId": "S1",
-      "shapeId": "P0173",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 41,
-      "character": "过",
-      "sourceStrokeId": "S4",
-      "shapeId": "P0174",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 41,
-      "character": "过",
-      "sourceStrokeId": "S5",
-      "shapeId": "P0175",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 41,
-      "character": "过",
-      "sourceStrokeId": "S6",
-      "shapeId": "P0176",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 41,
-      "character": "过",
-      "sourceStrokeId": "S8",
-      "shapeId": "P0177",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 41,
-      "character": "过",
-      "sourceStrokeId": "S9",
-      "shapeId": "P0178",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 41,
-      "character": "过",
-      "sourceStrokeId": "S12",
-      "shapeId": "P0180",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 41,
-      "character": "过",
-      "sourceStrokeId": "S13",
-      "shapeId": "P0181",
-      "suggestedTemplateId": null,
-      "note": ""
+      "suggestedTemplateId": "B31",
+      "note": "旧聚类：半环弧；人工聚类参照：复合候选 · 近闭环 / 带尾 · 6（覆盖 100%；高置信度）",
+      "draftClass": "回弯边界 · 斜向回头",
+      "draftBasis": "原中心线复核：两臂沿斜向张开或回头，主开口偏斜。",
+      "draftConfidence": "边界待复核",
+      "draftSourceClass": "复合候选 · 近闭环 / 带尾 · 6"
     },
     {
       "glyphId": 42,
@@ -1226,23 +270,11 @@
       "sourceStrokeId": "S1",
       "shapeId": "P0182",
       "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 42,
-      "character": "得",
-      "sourceStrokeId": "S2",
-      "shapeId": "P0183",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 42,
-      "character": "得",
-      "sourceStrokeId": "S3",
-      "shapeId": "P0184",
-      "suggestedTemplateId": null,
-      "note": ""
+      "note": "旧聚类：单弧∩；人工聚类参照：形态边界（覆盖 100%；高置信度）",
+      "draftClass": "反曲 · 竖向上段偏左",
+      "draftBasis": "原中心线复核：上段向左、下段向右，弯曲方向交替。",
+      "draftConfidence": "已复核笔形",
+      "draftSourceClass": "形态边界"
     },
     {
       "glyphId": 42,
@@ -1250,39 +282,11 @@
       "sourceStrokeId": "S7",
       "shapeId": "P0185",
       "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 42,
-      "character": "得",
-      "sourceStrokeId": "S9",
-      "shapeId": "P0186",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 42,
-      "character": "得",
-      "sourceStrokeId": "S10",
-      "shapeId": "P0187",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 42,
-      "character": "得",
-      "sourceStrokeId": "S12",
-      "shapeId": "P0189",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 43,
-      "character": "看",
-      "sourceStrokeId": "S1",
-      "shapeId": "P0190",
-      "suggestedTemplateId": null,
-      "note": ""
+      "note": "旧聚类：单弧∪；人工聚类参照：复合候选 · 回头后转向边界（覆盖 100%；高置信度）",
+      "draftClass": "回弯边界 · 开口向左",
+      "draftBasis": "原中心线复核：两端大致在左，折角、尾部或两臂差较明显。",
+      "draftConfidence": "边界待复核",
+      "draftSourceClass": "复合候选 · 回头后转向边界"
     },
     {
       "glyphId": 43,
@@ -1290,423 +294,71 @@
       "sourceStrokeId": "S2",
       "shapeId": "P0191",
       "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 43,
-      "character": "看",
-      "sourceStrokeId": "S3",
-      "shapeId": "P0192",
-      "suggestedTemplateId": null,
-      "note": ""
+      "note": "旧聚类：单弧⊃；人工聚类参照：复合候选 · 多重回摆 / 盘曲边界（覆盖 100%；高置信度）",
+      "draftClass": "单侧弯 · 斜入接竖收",
+      "draftBasis": "原中心线复核：上部从侧方斜入，下部接近竖直，弯势集中于上段。",
+      "draftConfidence": "已复核笔形",
+      "draftSourceClass": "复合候选 · 多重回摆 / 盘曲边界"
     },
     {
       "glyphId": 44,
       "character": "下",
       "sourceStrokeId": "S3",
       "shapeId": "P0194",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 45,
-      "character": "都",
-      "sourceStrokeId": "S1",
-      "shapeId": "P0195",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 45,
-      "character": "都",
-      "sourceStrokeId": "S2",
-      "shapeId": "P0196",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 45,
-      "character": "都",
-      "sourceStrokeId": "S3",
-      "shapeId": "P0197",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 45,
-      "character": "都",
-      "sourceStrokeId": "S5",
-      "shapeId": "P0199",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 45,
-      "character": "都",
-      "sourceStrokeId": "S7",
-      "shapeId": "P0200",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 45,
-      "character": "都",
-      "sourceStrokeId": "S8",
-      "shapeId": "P0201",
-      "suggestedTemplateId": null,
-      "note": ""
+      "suggestedTemplateId": "B28",
+      "note": "旧聚类：单弧∩；人工聚类参照：复合候选 · 多重回摆 / 盘曲边界（覆盖 100%；高置信度）",
+      "draftClass": "钩 · 上端短折",
+      "draftBasis": "原中心线复核：竖向笔身占主要长度，上端只有一小段折入或回挑。",
+      "draftConfidence": "已复核笔形",
+      "draftSourceClass": "复合候选 · 多重回摆 / 盘曲边界"
     },
     {
       "glyphId": 45,
       "character": "都",
       "sourceStrokeId": "S10",
       "shapeId": "P0202",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 45,
-      "character": "都",
-      "sourceStrokeId": "S12",
-      "shapeId": "P0203",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 46,
-      "character": "学",
-      "sourceStrokeId": "S1",
-      "shapeId": "P0204",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 46,
-      "character": "学",
-      "sourceStrokeId": "S6",
-      "shapeId": "P0205",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 46,
-      "character": "学",
-      "sourceStrokeId": "S11",
-      "shapeId": "P0206",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 46,
-      "character": "学",
-      "sourceStrokeId": "S12",
-      "shapeId": "P0207",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 46,
-      "character": "学",
-      "sourceStrokeId": "S14",
-      "shapeId": "P0209",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 47,
-      "character": "去",
-      "sourceStrokeId": "S1",
-      "shapeId": "P0210",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 47,
-      "character": "去",
-      "sourceStrokeId": "S2",
-      "shapeId": "P0211",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 47,
-      "character": "去",
-      "sourceStrokeId": "S4",
-      "shapeId": "P0212",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 48,
-      "character": "天",
-      "sourceStrokeId": "S1",
-      "shapeId": "P0213",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 48,
-      "character": "天",
-      "sourceStrokeId": "S2",
-      "shapeId": "P0214",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 48,
-      "character": "天",
-      "sourceStrokeId": "S3",
-      "shapeId": "P0215",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 49,
-      "character": "多",
-      "sourceStrokeId": "S1",
-      "shapeId": "P0216",
-      "suggestedTemplateId": null,
-      "note": ""
+      "suggestedTemplateId": "B28",
+      "note": "旧聚类：S复弧；人工聚类参照：复合候选 · 多重回摆 / 盘曲 · 1（覆盖 100%；高置信度）",
+      "draftClass": "复合 · 上端回头及下段再弯",
+      "draftBasis": "原中心线复核：上部回头后，笔身还有额外的反向弯折。",
+      "draftConfidence": "已复核笔形",
+      "draftSourceClass": "复合候选 · 多重回摆 / 盘曲 · 1"
     },
     {
       "glyphId": 49,
       "character": "多",
       "sourceStrokeId": "S2",
       "shapeId": "P0217",
-      "suggestedTemplateId": null,
-      "note": ""
+      "suggestedTemplateId": "B31",
+      "note": "旧聚类：半环弧；人工聚类参照：回弯 · 开口向左待核（覆盖 100%；高置信度）",
+      "draftClass": "回弯边界 · 斜向回头",
+      "draftBasis": "原中心线复核：两臂沿斜向张开或回头，主开口偏斜。",
+      "draftConfidence": "边界待复核",
+      "draftSourceClass": "回弯 · 开口向左待核"
     },
     {
       "glyphId": 49,
       "character": "多",
       "sourceStrokeId": "S5",
       "shapeId": "P0218",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 50,
-      "character": "家",
-      "sourceStrokeId": "S1",
-      "shapeId": "P0219",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 50,
-      "character": "家",
-      "sourceStrokeId": "S4",
-      "shapeId": "P0220",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 50,
-      "character": "家",
-      "sourceStrokeId": "S5",
-      "shapeId": "P0221",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 50,
-      "character": "家",
-      "sourceStrokeId": "S6",
-      "shapeId": "P0222",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 50,
-      "character": "家",
-      "sourceStrokeId": "S8",
-      "shapeId": "P0223",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 51,
-      "character": "作",
-      "sourceStrokeId": "S1",
-      "shapeId": "P0224",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 51,
-      "character": "作",
-      "sourceStrokeId": "S2",
-      "shapeId": "P0225",
-      "suggestedTemplateId": null,
-      "note": ""
+      "suggestedTemplateId": "B31",
+      "note": "旧聚类：半环弧；人工聚类参照：右斜偏竖（覆盖 100%；高置信度）",
+      "draftClass": "回弯边界 · 斜向回头",
+      "draftBasis": "原中心线复核：两臂沿斜向张开或回头，主开口偏斜。",
+      "draftConfidence": "边界待复核",
+      "draftSourceClass": "右斜偏竖"
     },
     {
       "glyphId": 51,
       "character": "作",
       "sourceStrokeId": "S3",
       "shapeId": "P0226",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 51,
-      "character": "作",
-      "sourceStrokeId": "S5",
-      "shapeId": "P0227",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 51,
-      "character": "作",
-      "sourceStrokeId": "S6",
-      "shapeId": "P0228",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 52,
-      "character": "用",
-      "sourceStrokeId": "S1",
-      "shapeId": "P0229",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 53,
-      "character": "着",
-      "sourceStrokeId": "S1",
-      "shapeId": "P0230",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 53,
-      "character": "着",
-      "sourceStrokeId": "S3",
-      "shapeId": "P0231",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 53,
-      "character": "着",
-      "sourceStrokeId": "S5",
-      "shapeId": "P0232",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 53,
-      "character": "着",
-      "sourceStrokeId": "S6",
-      "shapeId": "P0233",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 53,
-      "character": "着",
-      "sourceStrokeId": "S7",
-      "shapeId": "P0234",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 53,
-      "character": "着",
-      "sourceStrokeId": "S9",
-      "shapeId": "P0235",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 53,
-      "character": "着",
-      "sourceStrokeId": "S12",
-      "shapeId": "P0236",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 54,
-      "character": "自",
-      "sourceStrokeId": "S1",
-      "shapeId": "P0237",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 54,
-      "character": "自",
-      "sourceStrokeId": "S3",
-      "shapeId": "P0238",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 54,
-      "character": "自",
-      "sourceStrokeId": "S4",
-      "shapeId": "P0239",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 55,
-      "character": "行",
-      "sourceStrokeId": "S1",
-      "shapeId": "P0240",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 55,
-      "character": "行",
-      "sourceStrokeId": "S2",
-      "shapeId": "P0241",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 55,
-      "character": "行",
-      "sourceStrokeId": "S3",
-      "shapeId": "P0242",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 55,
-      "character": "行",
-      "sourceStrokeId": "S5",
-      "shapeId": "P0243",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 55,
-      "character": "行",
-      "sourceStrokeId": "S7",
-      "shapeId": "P0244",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 55,
-      "character": "行",
-      "sourceStrokeId": "S8",
-      "shapeId": "P0245",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 56,
-      "character": "后",
-      "sourceStrokeId": "S1",
-      "shapeId": "P0246",
-      "suggestedTemplateId": null,
-      "note": ""
+      "suggestedTemplateId": "B27",
+      "note": "旧聚类：单弧∪；人工聚类参照：反曲 · 竖向，上段偏左边界（覆盖 100%；高置信度）",
+      "draftClass": "复合 · 台阶形折转",
+      "draftBasis": "原中心线复核：轮廓可见多次折向，含一段可辨认的横向转接。",
+      "draftConfidence": "已复核笔形",
+      "draftSourceClass": "反曲 · 竖向，上段偏左边界"
     },
     {
       "glyphId": 57,
@@ -1714,23 +366,11 @@
       "sourceStrokeId": "S1",
       "shapeId": "P0248",
       "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 57,
-      "character": "心",
-      "sourceStrokeId": "S2",
-      "shapeId": "P0249",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 57,
-      "character": "心",
-      "sourceStrokeId": "S3",
-      "shapeId": "P0250",
-      "suggestedTemplateId": null,
-      "note": ""
+      "note": "旧聚类：单弧⊂；人工聚类参照：复合候选 · 回头后转向边界（覆盖 100%；高置信度）",
+      "draftClass": "反曲 · 竖向上段偏右",
+      "draftBasis": "原中心线复核：上段向右、下段向左，弯曲方向交替。",
+      "draftConfidence": "已复核笔形",
+      "draftSourceClass": "复合候选 · 回头后转向边界"
     },
     {
       "glyphId": 57,
@@ -1738,95 +378,11 @@
       "sourceStrokeId": "S4",
       "shapeId": "P0251",
       "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 58,
-      "character": "成",
-      "sourceStrokeId": "S2",
-      "shapeId": "P0252",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 58,
-      "character": "成",
-      "sourceStrokeId": "S3",
-      "shapeId": "P0253",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 58,
-      "character": "成",
-      "sourceStrokeId": "S4",
-      "shapeId": "P0254",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 58,
-      "character": "成",
-      "sourceStrokeId": "S7",
-      "shapeId": "P0255",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 58,
-      "character": "成",
-      "sourceStrokeId": "S10",
-      "shapeId": "P0256",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 59,
-      "character": "道",
-      "sourceStrokeId": "S1",
-      "shapeId": "P0257",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 59,
-      "character": "道",
-      "sourceStrokeId": "S2",
-      "shapeId": "P0258",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 59,
-      "character": "道",
-      "sourceStrokeId": "S3",
-      "shapeId": "P0259",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 59,
-      "character": "道",
-      "sourceStrokeId": "S4",
-      "shapeId": "P0260",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 59,
-      "character": "道",
-      "sourceStrokeId": "S5",
-      "shapeId": "P0261",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 59,
-      "character": "道",
-      "sourceStrokeId": "S7",
-      "shapeId": "P0262",
-      "suggestedTemplateId": null,
-      "note": ""
+      "note": "旧聚类：单弧⊃；人工聚类参照：复合候选 · 回头后转向边界（覆盖 100%；高置信度）",
+      "draftClass": "反曲 · 竖向上段偏左",
+      "draftBasis": "原中心线复核：上段向左、下段向右，弯曲方向交替。",
+      "draftConfidence": "已复核笔形",
+      "draftSourceClass": "复合候选 · 回头后转向边界"
     },
     {
       "glyphId": 59,
@@ -1834,71 +390,11 @@
       "sourceStrokeId": "S8",
       "shapeId": "P0263",
       "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 59,
-      "character": "道",
-      "sourceStrokeId": "S10",
-      "shapeId": "P0264",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 59,
-      "character": "道",
-      "sourceStrokeId": "S11",
-      "shapeId": "P0265",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 59,
-      "character": "道",
-      "sourceStrokeId": "S13",
-      "shapeId": "P0266",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 59,
-      "character": "道",
-      "sourceStrokeId": "S14",
-      "shapeId": "P0267",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 60,
-      "character": "小",
-      "sourceStrokeId": "S2",
-      "shapeId": "P0268",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 60,
-      "character": "小",
-      "sourceStrokeId": "S3",
-      "shapeId": "P0269",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 61,
-      "character": "想",
-      "sourceStrokeId": "S2",
-      "shapeId": "P0270",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 61,
-      "character": "想",
-      "sourceStrokeId": "S3",
-      "shapeId": "P0271",
-      "suggestedTemplateId": null,
-      "note": ""
+      "note": "撤回本轮归入 B08 的操作，恢复待整理。",
+      "draftClass": "折转 · 左下向右收尾",
+      "draftBasis": "原中心线复核：左侧下行，经左下转折后向右延伸。",
+      "draftConfidence": "已复核笔形",
+      "draftSourceClass": "折转 · 左下向右收尾"
     },
     {
       "glyphId": 61,
@@ -1906,7 +402,11 @@
       "sourceStrokeId": "S7",
       "shapeId": "P0273",
       "suggestedTemplateId": null,
-      "note": ""
+      "note": "旧聚类：单弧∪；人工聚类参照：复合候选 · 回头后转向边界（覆盖 100%；高置信度）",
+      "draftClass": "复合 · 反曲接尾",
+      "draftBasis": "原中心线复核：中段反曲，末端转为侧向收尾。",
+      "draftConfidence": "已复核笔形",
+      "draftSourceClass": "复合候选 · 回头后转向边界"
     },
     {
       "glyphId": 61,
@@ -1914,175 +414,23 @@
       "sourceStrokeId": "S9",
       "shapeId": "P0274",
       "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 61,
-      "character": "想",
-      "sourceStrokeId": "S10",
-      "shapeId": "P0275",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 61,
-      "character": "想",
-      "sourceStrokeId": "S11",
-      "shapeId": "P0276",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 62,
-      "character": "里",
-      "sourceStrokeId": "S1",
-      "shapeId": "P0277",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 63,
-      "character": "经",
-      "sourceStrokeId": "S5",
-      "shapeId": "P0280",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 63,
-      "character": "经",
-      "sourceStrokeId": "S7",
-      "shapeId": "P0281",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 63,
-      "character": "经",
-      "sourceStrokeId": "S8",
-      "shapeId": "P0282",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 63,
-      "character": "经",
-      "sourceStrokeId": "S9",
-      "shapeId": "P0283",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 63,
-      "character": "经",
-      "sourceStrokeId": "S10",
-      "shapeId": "P0284",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 63,
-      "character": "经",
-      "sourceStrokeId": "S11",
-      "shapeId": "P0285",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 63,
-      "character": "经",
-      "sourceStrokeId": "S13",
-      "shapeId": "P0286",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 65,
-      "character": "开",
-      "sourceStrokeId": "S1",
-      "shapeId": "P0287",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 65,
-      "character": "开",
-      "sourceStrokeId": "S2",
-      "shapeId": "P0288",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 65,
-      "character": "开",
-      "sourceStrokeId": "S5",
-      "shapeId": "P0289",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 65,
-      "character": "开",
-      "sourceStrokeId": "S7",
-      "shapeId": "P0290",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 65,
-      "character": "开",
-      "sourceStrokeId": "S10",
-      "shapeId": "P0291",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 66,
-      "character": "动",
-      "sourceStrokeId": "S4",
-      "shapeId": "P0293",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 66,
-      "character": "动",
-      "sourceStrokeId": "S6",
-      "shapeId": "P0294",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 66,
-      "character": "动",
-      "sourceStrokeId": "S7",
-      "shapeId": "P0295",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 66,
-      "character": "动",
-      "sourceStrokeId": "S8",
-      "shapeId": "P0296",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 66,
-      "character": "动",
-      "sourceStrokeId": "S10",
-      "shapeId": "P0297",
-      "suggestedTemplateId": null,
-      "note": ""
+      "note": "旧聚类：单弧∪；人工聚类参照：下段向右斜收（原左凸 2、9、11）（覆盖 100%；高置信度）",
+      "draftClass": "复合 · 反曲接尾",
+      "draftBasis": "原中心线复核：中段反曲，末端转为侧向收尾。",
+      "draftConfidence": "已复核笔形",
+      "draftSourceClass": "下段向右斜收"
     },
     {
       "glyphId": 66,
       "character": "动",
       "sourceStrokeId": "S12",
       "shapeId": "P0298",
-      "suggestedTemplateId": null,
-      "note": ""
+      "suggestedTemplateId": "B29",
+      "note": "旧聚类：单弧⊂；人工聚类参照：反曲 · 竖向反曲，上段偏左 1（原 1、4）（覆盖 100%；高置信度）",
+      "draftClass": "钩 · 上端短折",
+      "draftBasis": "原中心线复核：竖向笔身占主要长度，上端只有一小段折入或回挑。",
+      "draftConfidence": "已复核笔形",
+      "draftSourceClass": "反曲 · 竖向反曲，上段偏左 1"
     },
     {
       "glyphId": 67,
@@ -2090,215 +438,23 @@
       "sourceStrokeId": "S3",
       "shapeId": "P0299",
       "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 68,
-      "character": "业",
-      "sourceStrokeId": "S2",
-      "shapeId": "P0301",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 68,
-      "character": "业",
-      "sourceStrokeId": "S5",
-      "shapeId": "P0302",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 68,
-      "character": "业",
-      "sourceStrokeId": "S6",
-      "shapeId": "P0303",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 68,
-      "character": "业",
-      "sourceStrokeId": "S9",
-      "shapeId": "P0304",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 68,
-      "character": "业",
-      "sourceStrokeId": "S10",
-      "shapeId": "P0305",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 69,
-      "character": "方",
-      "sourceStrokeId": "S1",
-      "shapeId": "P0306",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 69,
-      "character": "方",
-      "sourceStrokeId": "S2",
-      "shapeId": "P0307",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 70,
-      "character": "实",
-      "sourceStrokeId": "S1",
-      "shapeId": "P0308",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 70,
-      "character": "实",
-      "sourceStrokeId": "S3",
-      "shapeId": "P0309",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 70,
-      "character": "实",
-      "sourceStrokeId": "S8",
-      "shapeId": "P0311",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 71,
-      "character": "分",
-      "sourceStrokeId": "S1",
-      "shapeId": "P0312",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 71,
-      "character": "分",
-      "sourceStrokeId": "S2",
-      "shapeId": "P0313",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 71,
-      "character": "分",
-      "sourceStrokeId": "S3",
-      "shapeId": "P0314",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 71,
-      "character": "分",
-      "sourceStrokeId": "S4",
-      "shapeId": "P0315",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 72,
-      "character": "进",
-      "sourceStrokeId": "S1",
-      "shapeId": "P0316",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 72,
-      "character": "进",
-      "sourceStrokeId": "S2",
-      "shapeId": "P0317",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 72,
-      "character": "进",
-      "sourceStrokeId": "S3",
-      "shapeId": "P0318",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 72,
-      "character": "进",
-      "sourceStrokeId": "S4",
-      "shapeId": "P0319",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 72,
-      "character": "进",
-      "sourceStrokeId": "S6",
-      "shapeId": "P0320",
-      "suggestedTemplateId": null,
-      "note": ""
+      "note": "旧聚类：单弧∪；人工聚类参照：反曲 · 竖向反曲，上段偏左 1（原 1、4）（覆盖 100%；高置信度）",
+      "draftClass": "反曲 · 竖向折摆",
+      "draftBasis": "原中心线复核：竖向笔身有明显折摆，两侧弯势或长短不对称。",
+      "draftConfidence": "已复核笔形",
+      "draftSourceClass": "反曲 · 竖向反曲，上段偏左 1"
     },
     {
       "glyphId": 72,
       "character": "进",
       "sourceStrokeId": "S7",
       "shapeId": "P0321",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 72,
-      "character": "进",
-      "sourceStrokeId": "S9",
-      "shapeId": "P0322",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 72,
-      "character": "进",
-      "sourceStrokeId": "S11",
-      "shapeId": "P0195",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 72,
-      "character": "进",
-      "sourceStrokeId": "S12",
-      "shapeId": "P0323",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 73,
-      "character": "起",
-      "sourceStrokeId": "S1",
-      "shapeId": "P0324",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 73,
-      "character": "起",
-      "sourceStrokeId": "S4",
-      "shapeId": "P0325",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 73,
-      "character": "起",
-      "sourceStrokeId": "S6",
-      "shapeId": "P0320",
-      "suggestedTemplateId": null,
-      "note": ""
+      "suggestedTemplateId": "B28",
+      "note": "旧聚类：单弧⊃；人工聚类参照：反曲 · 顶部回头接长竖（原上段偏右 5）（覆盖 100%；高置信度）",
+      "draftClass": "钩 · 上端圆回头",
+      "draftBasis": "原中心线复核：顶部有短回头，随后接下行长段。",
+      "draftConfidence": "已复核笔形",
+      "draftSourceClass": "反曲 · 顶部回头接长竖"
     },
     {
       "glyphId": 73,
@@ -2306,7 +462,11 @@
       "sourceStrokeId": "S7",
       "shapeId": "P0326",
       "suggestedTemplateId": null,
-      "note": ""
+      "note": "旧聚类：单弧∪；人工聚类参照：反曲 · 竖向，上段偏左 · 2（覆盖 100%；高置信度）",
+      "draftClass": "折转 · 左下向右收尾",
+      "draftBasis": "原中心线复核：左侧下行，经左下转折后向右延伸。",
+      "draftConfidence": "已复核笔形",
+      "draftSourceClass": "反曲 · 竖向，上段偏左 · 2"
     },
     {
       "glyphId": 73,
@@ -2314,223 +474,11 @@
       "sourceStrokeId": "S8",
       "shapeId": "P0327",
       "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 74,
-      "character": "主",
-      "sourceStrokeId": "S4",
-      "shapeId": "P0328",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 75,
-      "character": "理",
-      "sourceStrokeId": "S7",
-      "shapeId": "P0329",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 76,
-      "character": "面",
-      "sourceStrokeId": "S1",
-      "shapeId": "P0330",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 76,
-      "character": "面",
-      "sourceStrokeId": "S7",
-      "shapeId": "P0332",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 77,
-      "character": "点",
-      "sourceStrokeId": "S3",
-      "shapeId": "P0333",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 77,
-      "character": "点",
-      "sourceStrokeId": "S5",
-      "shapeId": "P0334",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 77,
-      "character": "点",
-      "sourceStrokeId": "S6",
-      "shapeId": "P0335",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 77,
-      "character": "点",
-      "sourceStrokeId": "S11",
-      "shapeId": "P0336",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 78,
-      "character": "高",
-      "sourceStrokeId": "S2",
-      "shapeId": "P0338",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 78,
-      "character": "高",
-      "sourceStrokeId": "S4",
-      "shapeId": "P0339",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 79,
-      "character": "同",
-      "sourceStrokeId": "S2",
-      "shapeId": "P0341",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 79,
-      "character": "同",
-      "sourceStrokeId": "S4",
-      "shapeId": "P0342",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 80,
-      "character": "而",
-      "sourceStrokeId": "S1",
-      "shapeId": "P0343",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 80,
-      "character": "而",
-      "sourceStrokeId": "S4",
-      "shapeId": "P0344",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 81,
-      "character": "定",
-      "sourceStrokeId": "S3",
-      "shapeId": "P0345",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 81,
-      "character": "定",
-      "sourceStrokeId": "S4",
-      "shapeId": "P0346",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 81,
-      "character": "定",
-      "sourceStrokeId": "S5",
-      "shapeId": "P0347",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 82,
-      "character": "事",
-      "sourceStrokeId": "S1",
-      "shapeId": "P0348",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 82,
-      "character": "事",
-      "sourceStrokeId": "S2",
-      "shapeId": "P0349",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 82,
-      "character": "事",
-      "sourceStrokeId": "S3",
-      "shapeId": "P0350",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 82,
-      "character": "事",
-      "sourceStrokeId": "S5",
-      "shapeId": "P0352",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 83,
-      "character": "法",
-      "sourceStrokeId": "S1",
-      "shapeId": "P0353",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 83,
-      "character": "法",
-      "sourceStrokeId": "S2",
-      "shapeId": "P0354",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 83,
-      "character": "法",
-      "sourceStrokeId": "S3",
-      "shapeId": "P0355",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 83,
-      "character": "法",
-      "sourceStrokeId": "S4",
-      "shapeId": "P0356",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 83,
-      "character": "法",
-      "sourceStrokeId": "S5",
-      "shapeId": "P0357",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 83,
-      "character": "法",
-      "sourceStrokeId": "S8",
-      "shapeId": "P0359",
-      "suggestedTemplateId": null,
-      "note": ""
+      "note": "旧聚类：闭环环；人工聚类参照：复合候选 · 多重回摆 / 盘曲边界（覆盖 100%；高置信度）",
+      "draftClass": "复合 · 盘曲或含环",
+      "draftBasis": "原中心线复核：同一编号的可见笔形里有多次回绕或局部环路。",
+      "draftConfidence": "已复核笔形",
+      "draftSourceClass": "复合候选 · 多重回摆 / 盘曲边界"
     },
     {
       "glyphId": 83,
@@ -2538,223 +486,35 @@
       "sourceStrokeId": "S10",
       "shapeId": "P0360",
       "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 83,
-      "character": "法",
-      "sourceStrokeId": "S11",
-      "shapeId": "P0361",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 83,
-      "character": "法",
-      "sourceStrokeId": "S12",
-      "shapeId": "P0362",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 83,
-      "character": "法",
-      "sourceStrokeId": "S13",
-      "shapeId": "P0363",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 83,
-      "character": "法",
-      "sourceStrokeId": "S14",
-      "shapeId": "P0364",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 83,
-      "character": "法",
-      "sourceStrokeId": "S15",
-      "shapeId": "P0365",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 84,
-      "character": "新",
-      "sourceStrokeId": "S2",
-      "shapeId": "P0366",
-      "suggestedTemplateId": null,
-      "note": ""
+      "note": "旧聚类：单弧∩；人工聚类参照：复合候选 · 回头后转向边界（覆盖 100%；高置信度）",
+      "draftClass": "复合 · 上端回头及下段再弯",
+      "draftBasis": "原中心线复核：上部回头后，笔身还有额外的反向弯折。",
+      "draftConfidence": "已复核笔形",
+      "draftSourceClass": "复合候选 · 回头后转向边界"
     },
     {
       "glyphId": 84,
       "character": "新",
       "sourceStrokeId": "S4",
       "shapeId": "P0368",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 84,
-      "character": "新",
-      "sourceStrokeId": "S6",
-      "shapeId": "P0369",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 84,
-      "character": "新",
-      "sourceStrokeId": "S7",
-      "shapeId": "P0370",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 84,
-      "character": "新",
-      "sourceStrokeId": "S8",
-      "shapeId": "P0371",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 84,
-      "character": "新",
-      "sourceStrokeId": "S10",
-      "shapeId": "P0372",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 85,
-      "character": "然",
-      "sourceStrokeId": "S1",
-      "shapeId": "P0373",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 85,
-      "character": "然",
-      "sourceStrokeId": "S2",
-      "shapeId": "P0374",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 85,
-      "character": "然",
-      "sourceStrokeId": "S4",
-      "shapeId": "P0375",
-      "suggestedTemplateId": null,
-      "note": ""
+      "suggestedTemplateId": "B28",
+      "note": "旧聚类：单弧⊃；人工聚类参照：反曲 · 顶部回头接长竖（原上段偏右 5）（覆盖 100%；高置信度）",
+      "draftClass": "钩 · 上端圆回头",
+      "draftBasis": "原中心线复核：顶部有短回头，随后接下行长段。",
+      "draftConfidence": "已复核笔形",
+      "draftSourceClass": "反曲 · 顶部回头接长竖"
     },
     {
       "glyphId": 85,
       "character": "然",
       "sourceStrokeId": "S5",
       "shapeId": "P0376",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 85,
-      "character": "然",
-      "sourceStrokeId": "S7",
-      "shapeId": "P0377",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 85,
-      "character": "然",
-      "sourceStrokeId": "S8",
-      "shapeId": "P0378",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 85,
-      "character": "然",
-      "sourceStrokeId": "S9",
-      "shapeId": "P0036",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 85,
-      "character": "然",
-      "sourceStrokeId": "S10",
-      "shapeId": "P0379",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 85,
-      "character": "然",
-      "sourceStrokeId": "S11",
-      "shapeId": "P0380",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 85,
-      "character": "然",
-      "sourceStrokeId": "S12",
-      "shapeId": "P0381",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 86,
-      "character": "全",
-      "sourceStrokeId": "S1",
-      "shapeId": "P0382",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 87,
-      "character": "样",
-      "sourceStrokeId": "S9",
-      "shapeId": "P0384",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 87,
-      "character": "样",
-      "sourceStrokeId": "S11",
-      "shapeId": "P0385",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 87,
-      "character": "样",
-      "sourceStrokeId": "S13",
-      "shapeId": "P0386",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 87,
-      "character": "样",
-      "sourceStrokeId": "S14",
-      "shapeId": "P0387",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 87,
-      "character": "样",
-      "sourceStrokeId": "S16",
-      "shapeId": "P0388",
-      "suggestedTemplateId": null,
-      "note": ""
+      "suggestedTemplateId": "B28",
+      "note": "旧聚类：半环弧；人工聚类参照：复合候选 · 回头后转向 · 5（覆盖 100%；高置信度）",
+      "draftClass": "钩 · 上端圆回头",
+      "draftBasis": "原中心线复核：顶部有短回头，随后接下行长段。",
+      "draftConfidence": "已复核笔形",
+      "draftSourceClass": "复合候选 · 回头后转向 · 5"
     },
     {
       "glyphId": 87,
@@ -2762,87 +522,23 @@
       "sourceStrokeId": "S17",
       "shapeId": "P0389",
       "suggestedTemplateId": null,
-      "note": ""
+      "note": "旧聚类：竖；人工聚类参照：左斜 ／（覆盖 100%；高置信度）",
+      "draftClass": "反曲 · 竖向轻微回摆",
+      "draftBasis": "原中心线复核：笔身整体近竖，有轻微双向起伏。",
+      "draftConfidence": "已复核笔形",
+      "draftSourceClass": "左斜 ／"
     },
     {
       "glyphId": 88,
       "character": "种",
       "sourceStrokeId": "S1",
       "shapeId": "P0390",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 88,
-      "character": "种",
-      "sourceStrokeId": "S2",
-      "shapeId": "P0391",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 88,
-      "character": "种",
-      "sourceStrokeId": "S3",
-      "shapeId": "P0392",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 88,
-      "character": "种",
-      "sourceStrokeId": "S6",
-      "shapeId": "P0393",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 88,
-      "character": "种",
-      "sourceStrokeId": "S8",
-      "shapeId": "P0394",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 88,
-      "character": "种",
-      "sourceStrokeId": "S10",
-      "shapeId": "P0395",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 88,
-      "character": "种",
-      "sourceStrokeId": "S11",
-      "shapeId": "P0396",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 88,
-      "character": "种",
-      "sourceStrokeId": "S12",
-      "shapeId": "P0397",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 89,
-      "character": "很",
-      "sourceStrokeId": "S1",
-      "shapeId": "P0398",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 89,
-      "character": "很",
-      "sourceStrokeId": "S4",
-      "shapeId": "P0400",
-      "suggestedTemplateId": null,
-      "note": ""
+      "suggestedTemplateId": "B28",
+      "note": "旧聚类：单弧⊃；人工聚类参照：反曲 · 竖向，上段偏右边界（覆盖 100%；高置信度）",
+      "draftClass": "钩 · 上端短折",
+      "draftBasis": "原中心线复核：竖向笔身占主要长度，上端只有一小段折入或回挑。",
+      "draftConfidence": "已复核笔形",
+      "draftSourceClass": "反曲 · 竖向，上段偏右边界"
     },
     {
       "glyphId": 89,
@@ -2850,55 +546,11 @@
       "sourceStrokeId": "S5",
       "shapeId": "P0401",
       "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 89,
-      "character": "很",
-      "sourceStrokeId": "S6",
-      "shapeId": "P0402",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 89,
-      "character": "很",
-      "sourceStrokeId": "S9",
-      "shapeId": "P0403",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 90,
-      "character": "长",
-      "sourceStrokeId": "S2",
-      "shapeId": "P0404",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 90,
-      "character": "长",
-      "sourceStrokeId": "S3",
-      "shapeId": "P0405",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 90,
-      "character": "长",
-      "sourceStrokeId": "S4",
-      "shapeId": "P0406",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 90,
-      "character": "长",
-      "sourceStrokeId": "S5",
-      "shapeId": "P0407",
-      "suggestedTemplateId": null,
-      "note": ""
+      "note": "旧聚类：单弧∩；人工聚类参照：反曲 · 竖向，上段偏右 · 3（覆盖 100%；高置信度）",
+      "draftClass": "单侧弯 · 竖向上肩弯",
+      "draftBasis": "原中心线复核：上肩局部弯曲，主体向下延伸。",
+      "draftConfidence": "已复核笔形",
+      "draftSourceClass": "反曲 · 竖向，上段偏右 · 3"
     },
     {
       "glyphId": 90,
@@ -2906,39 +558,11 @@
       "sourceStrokeId": "S8",
       "shapeId": "P0408",
       "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 91,
-      "character": "之",
-      "sourceStrokeId": "S1",
-      "shapeId": "P0409",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 91,
-      "character": "之",
-      "sourceStrokeId": "S4",
-      "shapeId": "P0410",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 92,
-      "character": "前",
-      "sourceStrokeId": "S1",
-      "shapeId": "P0411",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 92,
-      "character": "前",
-      "sourceStrokeId": "S2",
-      "shapeId": "P0412",
-      "suggestedTemplateId": null,
-      "note": ""
+      "note": "旧聚类：S复弧；人工聚类参照：反曲 · 竖向，上段偏右 · 1（覆盖 100%；高置信度）",
+      "draftClass": "复合 · 上端回头及下段再弯",
+      "draftBasis": "原中心线复核：上部回头后，笔身还有额外的反向弯折。",
+      "draftConfidence": "已复核笔形",
+      "draftSourceClass": "反曲 · 竖向，上段偏右 · 1"
     },
     {
       "glyphId": 92,
@@ -2946,247 +570,47 @@
       "sourceStrokeId": "S4",
       "shapeId": "P0413",
       "suggestedTemplateId": null,
-      "note": ""
+      "note": "旧聚类：单弧∩；人工聚类参照：反曲 · 竖向，上段偏右边界（覆盖 100%；高置信度）",
+      "draftClass": "复合 · 上端回头及下段再弯",
+      "draftBasis": "原中心线复核：上部回头后，笔身还有额外的反向弯折。",
+      "draftConfidence": "已复核笔形",
+      "draftSourceClass": "反曲 · 竖向，上段偏右边界"
     },
     {
       "glyphId": 93,
       "character": "力",
       "sourceStrokeId": "S1",
       "shapeId": "P0415",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 93,
-      "character": "力",
-      "sourceStrokeId": "S2",
-      "shapeId": "P0416",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 93,
-      "character": "力",
-      "sourceStrokeId": "S3",
-      "shapeId": "P0417",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 93,
-      "character": "力",
-      "sourceStrokeId": "S4",
-      "shapeId": "P0418",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 94,
-      "character": "加",
-      "sourceStrokeId": "S1",
-      "shapeId": "P0419",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 94,
-      "character": "加",
-      "sourceStrokeId": "S2",
-      "shapeId": "P0420",
-      "suggestedTemplateId": null,
-      "note": ""
+      "suggestedTemplateId": "B29",
+      "note": "旧聚类：单弧⊂；人工聚类参照：复合候选 · 回头后转向边界（覆盖 100%；高置信度）",
+      "draftClass": "钩 · 上端圆回头",
+      "draftBasis": "原中心线复核：顶部有短回头，随后接下行长段。",
+      "draftConfidence": "已复核笔形",
+      "draftSourceClass": "复合候选 · 回头后转向边界"
     },
     {
       "glyphId": 94,
       "character": "加",
       "sourceStrokeId": "S4",
       "shapeId": "P0421",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 94,
-      "character": "加",
-      "sourceStrokeId": "S5",
-      "shapeId": "P0422",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 95,
-      "character": "产",
-      "sourceStrokeId": "S2",
-      "shapeId": "P0423",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 95,
-      "character": "产",
-      "sourceStrokeId": "S4",
-      "shapeId": "P0424",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 95,
-      "character": "产",
-      "sourceStrokeId": "S5",
-      "shapeId": "P0425",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 95,
-      "character": "产",
-      "sourceStrokeId": "S12",
-      "shapeId": "P0426",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 95,
-      "character": "产",
-      "sourceStrokeId": "S13",
-      "shapeId": "P0427",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 96,
-      "character": "民",
-      "sourceStrokeId": "S3",
-      "shapeId": "P0429",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 96,
-      "character": "民",
-      "sourceStrokeId": "S4",
-      "shapeId": "P0430",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 97,
-      "character": "本",
-      "sourceStrokeId": "S2",
-      "shapeId": "P0432",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 97,
-      "character": "本",
-      "sourceStrokeId": "S4",
-      "shapeId": "P0433",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 98,
-      "character": "等",
-      "sourceStrokeId": "S2",
-      "shapeId": "P0434",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 98,
-      "character": "等",
-      "sourceStrokeId": "S3",
-      "shapeId": "P0435",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 98,
-      "character": "等",
-      "sourceStrokeId": "S7",
-      "shapeId": "P0436",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 98,
-      "character": "等",
-      "sourceStrokeId": "S8",
-      "shapeId": "P0437",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 98,
-      "character": "等",
-      "sourceStrokeId": "S10",
-      "shapeId": "P0438",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 98,
-      "character": "等",
-      "sourceStrokeId": "S11",
-      "shapeId": "P0439",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 99,
-      "character": "重",
-      "sourceStrokeId": "S2",
-      "shapeId": "P0441",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 99,
-      "character": "重",
-      "sourceStrokeId": "S4",
-      "shapeId": "P0442",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 99,
-      "character": "重",
-      "sourceStrokeId": "S8",
-      "shapeId": "P0444",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 100,
-      "character": "部",
-      "sourceStrokeId": "S3",
-      "shapeId": "P0445",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 100,
-      "character": "部",
-      "sourceStrokeId": "S5",
-      "shapeId": "P0446",
-      "suggestedTemplateId": null,
-      "note": ""
-    },
-    {
-      "glyphId": 100,
-      "character": "部",
-      "sourceStrokeId": "S6",
-      "shapeId": "P0447",
-      "suggestedTemplateId": null,
-      "note": ""
+      "suggestedTemplateId": "B29",
+      "note": "旧聚类：单弧⊂；人工聚类参照：反曲 · 竖向反曲，上段偏左 1（原 1、4）（覆盖 100%；高置信度）",
+      "draftClass": "钩 · 上端圆回头",
+      "draftBasis": "原中心线复核：顶部有短回头，随后接下行长段。",
+      "draftConfidence": "已复核笔形",
+      "draftSourceClass": "反曲 · 竖向反曲，上段偏左 1"
     },
     {
       "glyphId": 100,
       "character": "部",
       "sourceStrokeId": "S11",
       "shapeId": "P0449",
-      "suggestedTemplateId": null,
-      "note": ""
+      "suggestedTemplateId": "B28",
+      "note": "旧聚类：单弧⊃；人工聚类参照：复合候选 · 多重回摆 / 盘曲 · 1（覆盖 100%；高置信度）",
+      "draftClass": "复合 · 上端回头及下段再弯",
+      "draftBasis": "原中心线复核：上部回头后，笔身还有额外的反向弯折。",
+      "draftConfidence": "已复核笔形",
+      "draftSourceClass": "复合候选 · 多重回摆 / 盘曲 · 1"
     }
   ]
 }

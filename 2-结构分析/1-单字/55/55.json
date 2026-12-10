@@ -8,33 +8,144 @@
   "strokes": [
     {
       "sourceStrokeId": "S1",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B12",
+      "anchorX": 0.0576923077,
+      "anchorY": 0.775,
+      "scaleX": 0.4733727811,
+      "scaleY": 0.1875,
+      "rotationDeg": 0.0,
+      "curveHandleScale": 1.25,
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "glyphId": 55,
+          "character": "行",
+          "sourceStrokeId": "S1",
+          "shapeId": "P0240",
+          "suggestedTemplateId": null,
+          "note": "从共享标准体移回待整理。",
+          "draftClass": "移出 · B07 右下折转折",
+          "draftBasis": "已还原字内原中心线，可重新审核归类。",
+          "draftConfidence": "重新待核",
+          "draftSourceClass": "B07 右下折转折"
+        }
+      }
     },
     {
       "sourceStrokeId": "S2",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B26",
+      "anchorX": 0.3396551914,
+      "anchorY": 0.7660598932,
+      "scaleX": 0.6381188062,
+      "scaleY": 0.5270125045,
+      "rotationDeg": 0.0,
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "glyphId": 55,
+          "character": "行",
+          "sourceStrokeId": "S2",
+          "shapeId": "P0241",
+          "suggestedTemplateId": "B26",
+          "note": "旧聚类：竖；人工聚类参照：反曲 · 竖向，上段偏右 · 7（覆盖 100%；高置信度）",
+          "draftClass": "反曲 · 竖向上段偏右",
+          "draftBasis": "原中心线复核：上段向右、下段向左，弯曲方向交替。",
+          "draftConfidence": "已复核笔形",
+          "draftSourceClass": "反曲 · 竖向，上段偏右 · 7"
+        }
+      }
     },
     {
       "sourceStrokeId": "S3",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B03",
+      "anchorX": 0.2884615385,
+      "anchorY": 0.6,
+      "scaleX": 0.1730769231,
+      "scaleY": 0.5375,
+      "rotationDeg": 0.0,
+      "slantControls": [
+        0.0314594919,
+        0.0314594919
+      ],
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "glyphId": 55,
+          "character": "行",
+          "sourceStrokeId": "S3",
+          "shapeId": "P0242",
+          "suggestedTemplateId": "B03",
+          "note": "撤回本轮归入 B07 的操作，恢复待整理。",
+          "draftClass": "斜笔 · 左斜偏竖",
+          "draftBasis": "原中心线复核：向左下延伸，整体较接近竖向。",
+          "draftConfidence": "已复核笔形 · 保留已指定编号",
+          "draftSourceClass": "斜笔 · 左斜偏竖"
+        }
+      }
     },
     {
       "sourceStrokeId": "S5",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B13",
+      "anchorX": 0.5124468379,
+      "anchorY": 0.7375,
+      "scaleX": 0.4298608544,
+      "scaleY": 0.25,
+      "rotationDeg": 0.0
     },
     {
       "sourceStrokeId": "S7",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B08",
+      "anchorX": 0.5846228966,
+      "anchorY": 0.5625,
+      "scaleX": 0.2615309495,
+      "scaleY": 0.5,
+      "rotationDeg": 0.0,
+      "cornerRadius": 0.18,
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "glyphId": 55,
+          "character": "行",
+          "sourceStrokeId": "S7",
+          "shapeId": "P0244",
+          "suggestedTemplateId": null,
+          "note": "撤回本轮归入 B08 的操作，恢复待整理。",
+          "draftClass": "单侧弯 · 竖向下端向右",
+          "draftBasis": "原中心线复核：主要变化在下端，由近竖走势向右偏转。",
+          "draftConfidence": "已复核笔形",
+          "draftSourceClass": "单侧弯 · 竖向下端向右"
+        }
+      }
     },
     {
       "sourceStrokeId": "S8",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B25",
+      "anchorX": 0.734375,
+      "anchorY": 0.775,
+      "scaleX": 0.5156249999,
+      "scaleY": 0.5125,
+      "rotationDeg": 0.0,
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "glyphId": 55,
+          "character": "行",
+          "sourceStrokeId": "S8",
+          "shapeId": "P0245",
+          "suggestedTemplateId": "B25",
+          "note": "旧聚类：单弧⊂；人工聚类参照：反曲 · 竖向，上段偏左 · 3（覆盖 100%；高置信度）",
+          "draftClass": "反曲 · 竖向上段偏左",
+          "draftBasis": "原中心线复核：上段向左、下段向右，弯曲方向交替。",
+          "draftConfidence": "已复核笔形",
+          "draftSourceClass": "反曲 · 竖向，上段偏左 · 3"
+        }
+      }
     }
   ]
 }

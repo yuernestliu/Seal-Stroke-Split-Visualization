@@ -8,8 +8,14 @@
   "strokes": [
     {
       "sourceStrokeId": "S1",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B21",
+      "anchorX": 0.0689655172,
+      "anchorY": 0.0182692308,
+      "scaleX": 0.5,
+      "scaleY": 0.7692307692,
+      "rotationDeg": 0.0,
+      "curveHandleScale": 0.75
     },
     {
       "sourceStrokeId": "S2",
@@ -38,8 +44,29 @@
     },
     {
       "sourceStrokeId": "S7",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B25",
+      "anchorX": 0.8428086813,
+      "anchorY": 0.9781491955,
+      "scaleX": 0.5892770901,
+      "scaleY": 0.9366459006,
+      "rotationDeg": 0.0,
+      "curveHandleScale": 0.65,
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "glyphId": 21,
+          "character": "到",
+          "sourceStrokeId": "S7",
+          "shapeId": "P0077",
+          "suggestedTemplateId": "B25",
+          "note": "旧聚类：竖；人工聚类参照：反曲 · 竖向反曲，上段偏左 1（原 1、4）（覆盖 100%；高置信度）",
+          "draftClass": "反曲 · 竖向上段偏左",
+          "draftBasis": "原中心线复核：上段向左、下段向右，弯曲方向交替。",
+          "draftConfidence": "已复核笔形",
+          "draftSourceClass": "反曲 · 竖向反曲，上段偏左 1"
+        }
+      }
     },
     {
       "sourceStrokeId": "S9",

@@ -23,8 +23,29 @@
     },
     {
       "sourceStrokeId": "S4",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B09",
+      "anchorX": 0.2549019608,
+      "anchorY": 0.8481012658,
+      "scaleX": 0.2156862745,
+      "scaleY": 0.0574812104,
+      "rotationDeg": 0.0,
+      "cornerRadius": 0.18,
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "glyphId": 66,
+          "character": "动",
+          "sourceStrokeId": "S4",
+          "shapeId": "P0293",
+          "suggestedTemplateId": null,
+          "note": "旧聚类：单弧⊃；人工聚类参照：弧 · 下凸边界（覆盖 100%；高置信度）",
+          "draftClass": "浅弧 · 下凸两臂不齐",
+          "draftBasis": "原中心线复核：整体有下凹的弧底，两侧回升幅度相差较大。",
+          "draftConfidence": "边界待复核",
+          "draftSourceClass": "弧 · 下凸边界"
+        }
+      }
     },
     {
       "sourceStrokeId": "S5",
@@ -38,23 +59,43 @@
     },
     {
       "sourceStrokeId": "S6",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B06",
+      "anchorX": 0.1294424019,
+      "anchorY": 0.5443037975,
+      "scaleX": 0.3803615196,
+      "scaleY": 0.1518987342,
+      "rotationDeg": 0.0
     },
     {
       "sourceStrokeId": "S7",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B17",
+      "anchorX": 0.1176470588,
+      "anchorY": 0.7341772151,
+      "scaleX": 0.4136279041,
+      "scaleY": 0.2102826669,
+      "rotationDeg": 5.4403320273
     },
     {
       "sourceStrokeId": "S8",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B10",
+      "anchorX": 0.1176470588,
+      "anchorY": 0.0506329114,
+      "scaleX": 0.4117647059,
+      "scaleY": 0.3544303797,
+      "rotationDeg": 0.0
     },
     {
       "sourceStrokeId": "S10",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B20",
+      "anchorX": 0.5882352941,
+      "anchorY": 0.1518987342,
+      "scaleX": 0.3165211397,
+      "scaleY": 0.7789678675,
+      "rotationDeg": 0.0
     },
     {
       "sourceStrokeId": "S12",

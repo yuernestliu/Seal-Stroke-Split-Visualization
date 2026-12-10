@@ -13,23 +13,62 @@
     },
     {
       "sourceStrokeId": "S3",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B26",
+      "anchorX": 0.3707336741,
+      "anchorY": 0.8393424581,
+      "scaleX": 0.8303200342,
+      "scaleY": 0.6383360739,
+      "rotationDeg": 0.0,
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "glyphId": 11,
+          "character": "好",
+          "sourceStrokeId": "S3",
+          "shapeId": "P0033",
+          "suggestedTemplateId": "B26",
+          "note": "旧聚类：单弧∪；人工聚类参照：弧 · 左凸边界（覆盖 100%；高置信度）",
+          "draftClass": "反曲 · 竖向上段偏右",
+          "draftBasis": "原中心线复核：上段向右、下段向左，弯曲方向交替。",
+          "draftConfidence": "已复核笔形",
+          "draftSourceClass": "弧 · 左凸边界"
+        }
+      }
     },
     {
       "sourceStrokeId": "S4",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B13",
+      "anchorX": -0.1400562328,
+      "anchorY": 0.55,
+      "scaleX": 0.6043419471,
+      "scaleY": 0.35,
+      "rotationDeg": 0.0
     },
     {
       "sourceStrokeId": "S5",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B21",
+      "anchorX": 0.5357142857,
+      "anchorY": 0.3686147837,
+      "scaleX": 0.3928571429,
+      "scaleY": 0.3188852163,
+      "rotationDeg": 0.0
     },
     {
       "sourceStrokeId": "S6",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B02",
+      "anchorX": 0.7321428571,
+      "anchorY": 0.675,
+      "scaleX": 0.0,
+      "scaleY": 0.6020797289,
+      "rotationDeg": -4.7636416888,
+      "lineBend": [
+        0.0200522856,
+        0.0714532516
+      ]
     },
     {
       "sourceStrokeId": "S7",

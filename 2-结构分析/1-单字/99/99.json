@@ -13,8 +13,14 @@
     },
     {
       "sourceStrokeId": "S2",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B17",
+      "anchorX": 0.2075471698,
+      "anchorY": 0.775,
+      "scaleX": 0.7172293513,
+      "scaleY": 0.2742471608,
+      "rotationDeg": 1.507435759,
+      "curveHandleScale": 0.75
     },
     {
       "sourceStrokeId": "S3",
@@ -28,8 +34,13 @@
     },
     {
       "sourceStrokeId": "S4",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B10",
+      "anchorX": 0.2075471698,
+      "anchorY": 0.0375,
+      "scaleX": 0.679245283,
+      "scaleY": 0.3375,
+      "rotationDeg": 0.0
     },
     {
       "sourceStrokeId": "S5",
@@ -63,8 +74,29 @@
     },
     {
       "sourceStrokeId": "S8",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B09",
+      "anchorX": 0.4339622642,
+      "anchorY": 0.9625,
+      "scaleX": 0.3962264151,
+      "scaleY": 0.1625,
+      "rotationDeg": 0.0,
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "draftClass": "移出 · B07 右下折转折",
+          "draftBasis": "已还原字内原中心线，可重新审核归类。",
+          "draftConfidence": "重新待核",
+          "draftSourceClass": "B07 右下折转折",
+          "suggestedTemplateId": null,
+          "note": "从共享标准体移回待整理。",
+          "glyphId": 99,
+          "character": "重",
+          "sourceStrokeId": "S8",
+          "shapeId": "P0444"
+        }
+      },
+      "cornerRadius": 0.18
     }
   ]
 }

@@ -13,23 +13,67 @@
     },
     {
       "sourceStrokeId": "S2",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B04",
+      "anchorX": 0.2,
+      "anchorY": 0.4125,
+      "scaleX": 0.38,
+      "scaleY": 0.1125,
+      "rotationDeg": 0.0,
+      "slantControls": [
+        0.5325061379,
+        0.6746384261
+      ]
     },
     {
       "sourceStrokeId": "S3",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B04",
+      "anchorX": 0.34,
+      "anchorY": 0.5125,
+      "scaleX": 0.22,
+      "scaleY": 0.05,
+      "rotationDeg": 0.0,
+      "slantControls": [
+        0.5248647864,
+        0.8096494895
+      ]
     },
     {
       "sourceStrokeId": "S5",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B15",
+      "anchorX": 0.06,
+      "anchorY": 0.86875,
+      "scaleX": 0.84,
+      "scaleY": 0.74375,
+      "rotationDeg": 0.0,
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "draftClass": "移出 · B15 右上折转·上端左伸接长竖",
+          "draftBasis": "已还原字内原中心线，可重新审核归类。",
+          "draftConfidence": "重新待核",
+          "draftSourceClass": "B15 右上折转·上端左伸接长竖",
+          "suggestedTemplateId": null,
+          "note": "从共享标准体移回待整理。",
+          "glyphId": 7,
+          "character": "有",
+          "sourceStrokeId": "S5",
+          "shapeId": "P0022"
+        }
+      },
+      "cornerRadius": 0.28
     },
     {
       "sourceStrokeId": "S6",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B22",
+      "anchorX": 0.14,
+      "anchorY": 0.725,
+      "scaleX": 1.2,
+      "scaleY": 0.2625,
+      "rotationDeg": 0.0
     }
   ]
 }

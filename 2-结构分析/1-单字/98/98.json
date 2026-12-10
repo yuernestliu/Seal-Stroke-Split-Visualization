@@ -18,13 +18,24 @@
     },
     {
       "sourceStrokeId": "S2",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B16",
+      "anchorX": 0.0740740741,
+      "anchorY": 0.8375,
+      "scaleX": 0.3518518519,
+      "scaleY": 0.25,
+      "rotationDeg": 0.0
     },
     {
       "sourceStrokeId": "S3",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B16",
+      "anchorX": 0.5555555556,
+      "anchorY": 0.8375,
+      "scaleX": 0.3708330444,
+      "scaleY": 0.2736181517,
+      "rotationDeg": -2.8624052265,
+      "curveHandleScale": 0.75
     },
     {
       "sourceStrokeId": "S4",
@@ -58,13 +69,55 @@
     },
     {
       "sourceStrokeId": "S7",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B09",
+      "anchorX": 0.8333333333,
+      "anchorY": 0.75,
+      "scaleX": 0.3148148148,
+      "scaleY": 0.0888671875,
+      "rotationDeg": 0.0,
+      "cornerRadius": 0.18,
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "glyphId": 98,
+          "character": "等",
+          "sourceStrokeId": "S7",
+          "shapeId": "P0436",
+          "suggestedTemplateId": null,
+          "note": "旧聚类：单弧⊃；人工聚类参照：弧 · 下凸边界（覆盖 100%；高置信度）",
+          "draftClass": "浅弧 · 下凸两臂不齐",
+          "draftBasis": "原中心线复核：整体有下凹的弧底，两侧回升幅度相差较大。",
+          "draftConfidence": "边界待复核",
+          "draftSourceClass": "弧 · 下凸边界"
+        }
+      }
     },
     {
       "sourceStrokeId": "S8",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B08",
+      "anchorX": 0.1666666667,
+      "anchorY": 0.775,
+      "scaleX": 0.3333333333,
+      "scaleY": 0.1458251953,
+      "rotationDeg": 0.0,
+      "cornerRadius": 0.28,
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "glyphId": 98,
+          "character": "等",
+          "sourceStrokeId": "S8",
+          "shapeId": "P0437",
+          "suggestedTemplateId": null,
+          "note": "旧聚类：单弧∪；人工聚类参照：弧 · 下凸边界（覆盖 100%；高置信度）",
+          "draftClass": "回弯边界 · 开口向上",
+          "draftBasis": "原中心线复核：左侧长臂下行，右端回升较短，底段较平。",
+          "draftConfidence": "边界待复核",
+          "draftSourceClass": "弧 · 下凸边界"
+        }
+      }
     },
     {
       "sourceStrokeId": "S9",
@@ -78,13 +131,39 @@
     },
     {
       "sourceStrokeId": "S10",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B22",
+      "anchorX": 0.2407407407,
+      "anchorY": 0.2125,
+      "scaleX": 0.8440170941,
+      "scaleY": 0.2375,
+      "rotationDeg": 0.0
     },
     {
       "sourceStrokeId": "S11",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B15",
+      "anchorX": 0.2222222222,
+      "anchorY": 0.35,
+      "scaleX": 0.6666666667,
+      "scaleY": 0.3,
+      "rotationDeg": 0.0,
+      "cornerRadius": 0.18,
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "glyphId": 98,
+          "character": "等",
+          "sourceStrokeId": "S11",
+          "shapeId": "P0439",
+          "suggestedTemplateId": null,
+          "note": "旧聚类：单弧⊃；人工聚类参照：折角在右上（上端向左伸）（覆盖 100%；高置信度）",
+          "draftClass": "折转 · 右上接右斜",
+          "draftBasis": "原中心线复核：上端朝左伸，右上转后下段明显向右斜。",
+          "draftConfidence": "已复核笔形",
+          "draftSourceClass": "折角在右上"
+        }
+      }
     }
   ]
 }

@@ -8,8 +8,29 @@
   "strokes": [
     {
       "sourceStrokeId": "S1",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B09",
+      "anchorX": 0.7931034483,
+      "anchorY": 0.8734177216,
+      "scaleX": 0.275862069,
+      "scaleY": 0.5949367089,
+      "rotationDeg": 0.0,
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "draftClass": "移出 · B09 右下转向接短左尾",
+          "draftBasis": "已还原字内原中心线，可重新审核归类。",
+          "draftConfidence": "重新待核",
+          "draftSourceClass": "B09 右下转向接短左尾",
+          "suggestedTemplateId": null,
+          "note": "从共享标准体移回待整理。",
+          "glyphId": 91,
+          "character": "之",
+          "sourceStrokeId": "S1",
+          "shapeId": "P0409"
+        }
+      },
+      "cornerRadius": 0.28
     },
     {
       "sourceStrokeId": "S2",
@@ -33,8 +54,29 @@
     },
     {
       "sourceStrokeId": "S4",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B08",
+      "anchorX": 0.224137931,
+      "anchorY": 0.8734177216,
+      "scaleX": 0.2931034483,
+      "scaleY": 0.6455696203,
+      "rotationDeg": 0.0,
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "draftClass": "移出 · B08 左下转向接右尾",
+          "draftBasis": "已还原字内原中心线，可重新审核归类。",
+          "draftConfidence": "重新待核",
+          "draftSourceClass": "B08 左下转向接右尾",
+          "suggestedTemplateId": null,
+          "note": "从共享标准体移回待整理。",
+          "glyphId": 91,
+          "character": "之",
+          "sourceStrokeId": "S4",
+          "shapeId": "P0410"
+        }
+      },
+      "cornerRadius": 0.28
     }
   ]
 }

@@ -13,18 +13,56 @@
     },
     {
       "sourceStrokeId": "S2",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B17",
+      "anchorX": 0.3125,
+      "anchorY": 0.6375,
+      "scaleX": 0.5837052386,
+      "scaleY": 0.1830376009,
+      "rotationDeg": 2.0454084894
     },
     {
       "sourceStrokeId": "S3",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B03",
+      "anchorX": 0.3333333333,
+      "anchorY": 0.7625,
+      "scaleX": 0.2708333333,
+      "scaleY": 0.5125,
+      "rotationDeg": 0.0,
+      "slantControls": [
+        0.0771893587,
+        0.3985111507
+      ]
     },
     {
       "sourceStrokeId": "S4",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B03",
+      "anchorX": 0.8958333333,
+      "anchorY": 0.7875,
+      "scaleX": 0.1875,
+      "scaleY": 0.6375,
+      "rotationDeg": 0.0,
+      "slantControls": [
+        0.0,
+        0.1040089316
+      ],
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "glyphId": 93,
+          "character": "力",
+          "sourceStrokeId": "S4",
+          "shapeId": "P0418",
+          "suggestedTemplateId": "B03",
+          "note": "撤回本轮归入 B07 的操作，恢复待整理。",
+          "draftClass": "斜笔 · 左斜偏竖",
+          "draftBasis": "原中心线复核：向左下延伸，整体较接近竖向。",
+          "draftConfidence": "已复核笔形 · 保留已指定编号",
+          "draftSourceClass": "斜笔 · 左斜偏竖"
+        }
+      }
     }
   ]
 }

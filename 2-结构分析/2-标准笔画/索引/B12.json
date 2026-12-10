@@ -1,0 +1,126 @@
+{
+  "id": "B12",
+  "label": "半圆弧·开口向左",
+  "variants": [
+    {
+      "shapeId": "P0072",
+      "strokes": [
+        {
+          "glyphId": 20,
+          "character": "就",
+          "sourceStrokeId": "S7"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0120",
+      "strokes": [
+        {
+          "glyphId": 31,
+          "character": "对",
+          "sourceStrokeId": "S15"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0129",
+      "strokes": [
+        {
+          "glyphId": 32,
+          "character": "发",
+          "sourceStrokeId": "S13"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0164",
+      "strokes": [
+        {
+          "glyphId": 40,
+          "character": "还",
+          "sourceStrokeId": "S1"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0173",
+      "strokes": [
+        {
+          "glyphId": 41,
+          "character": "过",
+          "sourceStrokeId": "S1"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0179",
+      "strokes": [
+        {
+          "glyphId": 41,
+          "character": "过",
+          "sourceStrokeId": "S11"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0184",
+      "strokes": [
+        {
+          "glyphId": 42,
+          "character": "得",
+          "sourceStrokeId": "S3"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0240",
+      "strokes": [
+        {
+          "glyphId": 55,
+          "character": "行",
+          "sourceStrokeId": "S1"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0257",
+      "strokes": [
+        {
+          "glyphId": 59,
+          "character": "道",
+          "sourceStrokeId": "S1"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0387",
+      "strokes": [
+        {
+          "glyphId": 87,
+          "character": "样",
+          "sourceStrokeId": "S14"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0388",
+      "strokes": [
+        {
+          "glyphId": 87,
+          "character": "样",
+          "sourceStrokeId": "S16"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0398",
+      "strokes": [
+        {
+          "glyphId": 89,
+          "character": "很",
+          "sourceStrokeId": "S1"
+        }
+      ]
+    }
+  ]
+}

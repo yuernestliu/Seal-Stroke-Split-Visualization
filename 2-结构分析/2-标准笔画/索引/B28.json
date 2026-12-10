@@ -1,0 +1,16 @@
+{
+  "id": "B28",
+  "label": "上端两次转向接竖",
+  "variants": [
+    {
+      "shapeId": "P0324",
+      "strokes": [
+        {
+          "glyphId": 73,
+          "character": "起",
+          "sourceStrokeId": "S1"
+        }
+      ]
+    }
+  ]
+}

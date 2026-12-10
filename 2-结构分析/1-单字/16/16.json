@@ -18,8 +18,29 @@
     },
     {
       "sourceStrokeId": "S2",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B08",
+      "anchorX": 0.0588235294,
+      "anchorY": 0.95,
+      "scaleX": 0.2156862745,
+      "scaleY": 0.4,
+      "rotationDeg": 0.0,
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "draftClass": "移出 · B08 左下转向接右尾",
+          "draftBasis": "已还原字内原中心线，可重新审核归类。",
+          "draftConfidence": "重新待核",
+          "draftSourceClass": "B08 左下转向接右尾",
+          "suggestedTemplateId": null,
+          "note": "从共享标准体移回待整理。",
+          "glyphId": 16,
+          "character": "要",
+          "sourceStrokeId": "S2",
+          "shapeId": "P0053"
+        }
+      },
+      "cornerRadius": 0.18
     },
     {
       "sourceStrokeId": "S3",
@@ -33,8 +54,29 @@
     },
     {
       "sourceStrokeId": "S4",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B09",
+      "anchorX": 0.9019607843,
+      "anchorY": 0.95,
+      "scaleX": 0.1960784314,
+      "scaleY": 0.3875,
+      "rotationDeg": 0.0,
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "draftClass": "移出 · B09 右下转向接短左尾",
+          "draftBasis": "已还原字内原中心线，可重新审核归类。",
+          "draftConfidence": "重新待核",
+          "draftSourceClass": "B09 右下转向接短左尾",
+          "suggestedTemplateId": null,
+          "note": "从共享标准体移回待整理。",
+          "glyphId": 16,
+          "character": "要",
+          "sourceStrokeId": "S4",
+          "shapeId": "P0054"
+        }
+      },
+      "cornerRadius": 0.28
     },
     {
       "sourceStrokeId": "S5",
@@ -58,18 +100,49 @@
     },
     {
       "sourceStrokeId": "S9",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B10",
+      "anchorX": 0.2941176471,
+      "anchorY": 0.0625,
+      "scaleX": 0.3921568627,
+      "scaleY": 0.7223557693,
+      "rotationDeg": 0.0,
+      "curveHandleScale": 1.2
     },
     {
       "sourceStrokeId": "S10",
-      "status": "pending",
-      "family": "多子路径"
+      "status": "shared",
+      "templateId": "B05",
+      "anchorX": 0.3799019608,
+      "anchorY": 0.6287597656,
+      "scaleX": 0.2083333333,
+      "scaleY": 0.1424804688,
+      "rotationDeg": 0.0,
+      "pendingReview": {
+        "family": "多子路径",
+        "entry": {
+          "glyphId": 16,
+          "character": "要",
+          "sourceStrokeId": "S10",
+          "shapeId": "P0056",
+          "suggestedTemplateId": null,
+          "note": "从共享标准体移回待整理。",
+          "draftClass": "移出 · B06 方块",
+          "draftBasis": "已还原字内原中心线，可重新审核归类。",
+          "draftConfidence": "重新待核",
+          "draftSourceClass": "B06 方块"
+        }
+      }
     },
     {
       "sourceStrokeId": "S12",
-      "status": "pending",
-      "family": "闭环待判"
+      "status": "shared",
+      "templateId": "B05",
+      "anchorX": 0.3921568627,
+      "anchorY": 0.7125,
+      "scaleX": 0.1960784314,
+      "scaleY": 0.1375,
+      "rotationDeg": 0.0
     },
     {
       "sourceStrokeId": "S13",

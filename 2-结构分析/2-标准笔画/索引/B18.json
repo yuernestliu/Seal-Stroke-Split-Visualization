@@ -1,0 +1,86 @@
+{
+  "id": "B18",
+  "label": "左凸浅弧",
+  "variants": [
+    {
+      "shapeId": "P0011",
+      "strokes": [
+        {
+          "glyphId": 4,
+          "character": "我",
+          "sourceStrokeId": "S1"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0093",
+      "strokes": [
+        {
+          "glyphId": 25,
+          "character": "说",
+          "sourceStrokeId": "S2"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0142",
+      "strokes": [
+        {
+          "glyphId": 35,
+          "character": "没",
+          "sourceStrokeId": "S5"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0178",
+      "strokes": [
+        {
+          "glyphId": 41,
+          "character": "过",
+          "sourceStrokeId": "S9"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0255",
+      "strokes": [
+        {
+          "glyphId": 58,
+          "character": "成",
+          "sourceStrokeId": "S7"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0313",
+      "strokes": [
+        {
+          "glyphId": 71,
+          "character": "分",
+          "sourceStrokeId": "S2"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0354",
+      "strokes": [
+        {
+          "glyphId": 83,
+          "character": "法",
+          "sourceStrokeId": "S2"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0357",
+      "strokes": [
+        {
+          "glyphId": 83,
+          "character": "法",
+          "sourceStrokeId": "S5"
+        }
+      ]
+    }
+  ]
+}

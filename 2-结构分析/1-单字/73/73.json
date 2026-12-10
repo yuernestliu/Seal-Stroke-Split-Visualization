@@ -8,8 +8,29 @@
   "strokes": [
     {
       "sourceStrokeId": "S1",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B28",
+      "anchorX": 0.3939393939,
+      "anchorY": 0.9875,
+      "scaleX": 0.4666666666,
+      "scaleY": 0.425,
+      "rotationDeg": 0.0,
+      "curveHandleScale": 0.65,
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "glyphId": 73,
+          "character": "起",
+          "sourceStrokeId": "S1",
+          "shapeId": "P0324",
+          "suggestedTemplateId": null,
+          "note": "旧聚类：单弧⊃；人工聚类参照：形态边界（覆盖 100%；高置信度）",
+          "draftClass": "反曲 · 竖向上段偏左",
+          "draftBasis": "原中心线复核：上段向左、下段向右，弯曲方向交替。",
+          "draftConfidence": "已复核笔形",
+          "draftSourceClass": "形态边界"
+        }
+      }
     },
     {
       "sourceStrokeId": "S3",
@@ -23,8 +44,29 @@
     },
     {
       "sourceStrokeId": "S4",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B09",
+      "anchorX": 0.393939394,
+      "anchorY": 0.8875,
+      "scaleX": 0.3484848485,
+      "scaleY": 0.1375,
+      "rotationDeg": 0.0,
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "draftClass": "移出 · B07 右下折转折",
+          "draftBasis": "已还原字内原中心线，可重新审核归类。",
+          "draftConfidence": "重新待核",
+          "draftSourceClass": "B07 右下折转折",
+          "suggestedTemplateId": null,
+          "note": "从共享标准体移回待整理。",
+          "glyphId": 73,
+          "character": "起",
+          "sourceStrokeId": "S4",
+          "shapeId": "P0325"
+        }
+      },
+      "cornerRadius": 0.18
     },
     {
       "sourceStrokeId": "S5",
@@ -38,8 +80,29 @@
     },
     {
       "sourceStrokeId": "S6",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B09",
+      "anchorX": 0.3787878788,
+      "anchorY": 0.5,
+      "scaleX": 0.1212121212,
+      "scaleY": 0.1875,
+      "rotationDeg": 0.0,
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "draftClass": "移出 · B09 右下转向接短左尾",
+          "draftBasis": "已还原字内原中心线，可重新审核归类。",
+          "draftConfidence": "重新待核",
+          "draftSourceClass": "B09 右下转向接短左尾",
+          "suggestedTemplateId": null,
+          "note": "从共享标准体移回待整理。",
+          "glyphId": 73,
+          "character": "起",
+          "sourceStrokeId": "S6",
+          "shapeId": "P0320"
+        }
+      },
+      "cornerRadius": 0.28
     },
     {
       "sourceStrokeId": "S7",

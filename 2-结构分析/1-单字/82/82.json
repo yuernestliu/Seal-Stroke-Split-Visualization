@@ -8,28 +8,74 @@
   "strokes": [
     {
       "sourceStrokeId": "S1",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B22",
+      "anchorX": 0.0784313725,
+      "anchorY": 0.3125,
+      "scaleX": 1.0558069382,
+      "scaleY": 0.2267822266,
+      "rotationDeg": 0.0
     },
     {
       "sourceStrokeId": "S2",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B15",
+      "anchorX": 0.0392156863,
+      "anchorY": 0.4416503906,
+      "scaleX": 0.8823529412,
+      "scaleY": 0.2416503906,
+      "rotationDeg": 0.0,
+      "cornerRadius": 0.28,
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "glyphId": 82,
+          "character": "事",
+          "sourceStrokeId": "S2",
+          "shapeId": "P0349",
+          "suggestedTemplateId": null,
+          "note": "旧聚类：单弧∩；人工聚类参照：弧 · 上凸 3（右侧下伸）（覆盖 100%；高置信度）",
+          "draftClass": "折转 · 右上接右斜",
+          "draftBasis": "原中心线复核：上端朝左伸，右上转后下段明显向右斜。",
+          "draftConfidence": "已复核笔形",
+          "draftSourceClass": "弧 · 上凸 3"
+        }
+      }
     },
     {
       "sourceStrokeId": "S3",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B02",
+      "anchorX": 0.4509803922,
+      "anchorY": 0.9875,
+      "scaleX": 0.0,
+      "scaleY": 0.9253377762,
+      "rotationDeg": -1.548157698,
+      "lineBend": [
+        0.0140740821,
+        0.0611594464
+      ]
     },
     {
       "sourceStrokeId": "S4",
-      "status": "pending",
-      "family": "闭环待判"
+      "status": "shared",
+      "templateId": "B05",
+      "anchorX": 0.2549019608,
+      "anchorY": 0.65,
+      "scaleX": 0.4509803922,
+      "scaleY": 0.1125,
+      "rotationDeg": 0.0
     },
     {
       "sourceStrokeId": "S5",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B17",
+      "anchorX": 0.1568627451,
+      "anchorY": 0.925,
+      "scaleX": 0.6286752762,
+      "scaleY": 0.4335534553,
+      "rotationDeg": 3.576334375,
+      "curveHandleScale": 1.25
     }
   ]
 }

@@ -8,13 +8,27 @@
   "strokes": [
     {
       "sourceStrokeId": "S1",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B03",
+      "anchorX": 0.4791666667,
+      "anchorY": 0.7,
+      "scaleX": 0.1666666667,
+      "scaleY": 0.6375,
+      "rotationDeg": 0.0,
+      "slantControls": [
+        0.0061893625,
+        0.0061893625
+      ]
     },
     {
       "sourceStrokeId": "S2",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B11",
+      "anchorX": 0.0625,
+      "anchorY": 0.4875,
+      "scaleX": 0.8541666667,
+      "scaleY": 0.2875,
+      "rotationDeg": 0.0
     },
     {
       "sourceStrokeId": "S3",

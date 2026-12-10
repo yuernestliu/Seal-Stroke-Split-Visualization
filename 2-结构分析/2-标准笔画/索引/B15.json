@@ -1,0 +1,176 @@
+{
+  "id": "B15",
+  "label": "右上折笔",
+  "variants": [
+    {
+      "shapeId": "P0022",
+      "strokes": [
+        {
+          "glyphId": 7,
+          "character": "有",
+          "sourceStrokeId": "S5"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0044",
+      "strokes": [
+        {
+          "glyphId": 14,
+          "character": "他",
+          "sourceStrokeId": "S1"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0051",
+      "strokes": [
+        {
+          "glyphId": 15,
+          "character": "和",
+          "sourceStrokeId": "S4"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0063",
+      "strokes": [
+        {
+          "glyphId": 19,
+          "character": "为",
+          "sourceStrokeId": "S4"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0119",
+      "strokes": [
+        {
+          "glyphId": 31,
+          "character": "对",
+          "sourceStrokeId": "S12"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0128",
+      "strokes": [
+        {
+          "glyphId": 32,
+          "character": "发",
+          "sourceStrokeId": "S12"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0137",
+      "strokes": [
+        {
+          "glyphId": 34,
+          "character": "时",
+          "sourceStrokeId": "S10"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0145",
+      "strokes": [
+        {
+          "glyphId": 35,
+          "character": "没",
+          "sourceStrokeId": "S9"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0149",
+      "strokes": [
+        {
+          "glyphId": 36,
+          "character": "年",
+          "sourceStrokeId": "S5"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0186",
+      "strokes": [
+        {
+          "glyphId": 42,
+          "character": "得",
+          "sourceStrokeId": "S9"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0203",
+      "strokes": [
+        {
+          "glyphId": 45,
+          "character": "都",
+          "sourceStrokeId": "S12"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0220",
+      "strokes": [
+        {
+          "glyphId": 50,
+          "character": "家",
+          "sourceStrokeId": "S4"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0224",
+      "strokes": [
+        {
+          "glyphId": 51,
+          "character": "作",
+          "sourceStrokeId": "S1"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0349",
+      "strokes": [
+        {
+          "glyphId": 82,
+          "character": "事",
+          "sourceStrokeId": "S2"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0361",
+      "strokes": [
+        {
+          "glyphId": 83,
+          "character": "法",
+          "sourceStrokeId": "S11"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0385",
+      "strokes": [
+        {
+          "glyphId": 87,
+          "character": "样",
+          "sourceStrokeId": "S11"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0439",
+      "strokes": [
+        {
+          "glyphId": 98,
+          "character": "等",
+          "sourceStrokeId": "S11"
+        }
+      ]
+    }
+  ]
+}

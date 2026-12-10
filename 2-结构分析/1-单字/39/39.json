@@ -13,8 +13,13 @@
     },
     {
       "sourceStrokeId": "S2",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B20",
+      "anchorX": 0.1774193548,
+      "anchorY": 0.0625,
+      "scaleX": 0.3225806452,
+      "scaleY": 1.4230769231,
+      "rotationDeg": 0.0
     },
     {
       "sourceStrokeId": "S3",
@@ -28,23 +33,60 @@
     },
     {
       "sourceStrokeId": "S4",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B16",
+      "anchorX": 0.3387096774,
+      "anchorY": 0.775,
+      "scaleX": 0.3081447286,
+      "scaleY": 0.2964041309,
+      "rotationDeg": -6.0090059573,
+      "curveHandleScale": 0.75
     },
     {
       "sourceStrokeId": "S6",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B16",
+      "anchorX": 0.064516129,
+      "anchorY": 0.5625,
+      "scaleX": 0.2467267507,
+      "scaleY": 0.1502088719,
+      "rotationDeg": 11.3099324727
     },
     {
       "sourceStrokeId": "S7",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B10",
+      "anchorX": 0.3225806452,
+      "anchorY": 0.575,
+      "scaleX": 0.2903225806,
+      "scaleY": 0.1016000601,
+      "rotationDeg": 0.0,
+      "curveHandleScale": 0.75,
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "glyphId": 39,
+          "character": "那",
+          "sourceStrokeId": "S7",
+          "shapeId": "P0161",
+          "suggestedTemplateId": null,
+          "note": "旧聚类：单弧⊂；人工聚类参照：复合候选 · 多重回摆 / 盘曲 · 2（覆盖 100%；高置信度）",
+          "draftClass": "浅弧 · 上凸弧顶起伏",
+          "draftBasis": "原中心线复核：整体上凸，弧顶局部有两次起伏。",
+          "draftConfidence": "边界待复核",
+          "draftSourceClass": "复合候选 · 多重回摆 / 盘曲 · 2"
+        }
+      }
     },
     {
       "sourceStrokeId": "S8",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B16",
+      "anchorX": 0.064516129,
+      "anchorY": 0.775,
+      "scaleX": 0.2580645161,
+      "scaleY": 0.2270507812,
+      "rotationDeg": 0.0
     },
     {
       "sourceStrokeId": "S9",

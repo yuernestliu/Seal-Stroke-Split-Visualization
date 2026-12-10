@@ -1,0 +1,321 @@
+{
+  "id": "B09",
+  "label": "右下折笔",
+  "variants": [
+    {
+      "shapeId": "P0008",
+      "strokes": [
+        {
+          "glyphId": 3,
+          "character": "是",
+          "sourceStrokeId": "S4"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0012",
+      "strokes": [
+        {
+          "glyphId": 4,
+          "character": "我",
+          "sourceStrokeId": "S2"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0054",
+      "strokes": [
+        {
+          "glyphId": 16,
+          "character": "要",
+          "sourceStrokeId": "S4"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0081",
+      "strokes": [
+        {
+          "glyphId": 22,
+          "character": "国",
+          "sourceStrokeId": "S6"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0116",
+      "strokes": [
+        {
+          "glyphId": 31,
+          "character": "对",
+          "sourceStrokeId": "S4"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0123",
+      "strokes": [
+        {
+          "glyphId": 32,
+          "character": "发",
+          "sourceStrokeId": "S5"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0132",
+      "strokes": [
+        {
+          "glyphId": 33,
+          "character": "出",
+          "sourceStrokeId": "S3"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0135",
+      "strokes": [
+        {
+          "glyphId": 34,
+          "character": "时",
+          "sourceStrokeId": "S6"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0141",
+      "strokes": [
+        {
+          "glyphId": 35,
+          "character": "没",
+          "sourceStrokeId": "S4"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0167",
+      "strokes": [
+        {
+          "glyphId": 40,
+          "character": "还",
+          "sourceStrokeId": "S5"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0175",
+      "strokes": [
+        {
+          "glyphId": 41,
+          "character": "过",
+          "sourceStrokeId": "S5"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0201",
+      "strokes": [
+        {
+          "glyphId": 45,
+          "character": "都",
+          "sourceStrokeId": "S8"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0227",
+      "strokes": [
+        {
+          "glyphId": 51,
+          "character": "作",
+          "sourceStrokeId": "S5"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0237",
+      "strokes": [
+        {
+          "glyphId": 54,
+          "character": "自",
+          "sourceStrokeId": "S1"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0254",
+      "strokes": [
+        {
+          "glyphId": 58,
+          "character": "成",
+          "sourceStrokeId": "S4"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0261",
+      "strokes": [
+        {
+          "glyphId": 59,
+          "character": "道",
+          "sourceStrokeId": "S5"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0262",
+      "strokes": [
+        {
+          "glyphId": 59,
+          "character": "道",
+          "sourceStrokeId": "S7"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0288",
+      "strokes": [
+        {
+          "glyphId": 65,
+          "character": "开",
+          "sourceStrokeId": "S2"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0293",
+      "strokes": [
+        {
+          "glyphId": 66,
+          "character": "动",
+          "sourceStrokeId": "S4"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0305",
+      "strokes": [
+        {
+          "glyphId": 68,
+          "character": "业",
+          "sourceStrokeId": "S10"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0316",
+      "strokes": [
+        {
+          "glyphId": 72,
+          "character": "进",
+          "sourceStrokeId": "S1"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0320",
+      "strokes": [
+        {
+          "glyphId": 72,
+          "character": "进",
+          "sourceStrokeId": "S6"
+        },
+        {
+          "glyphId": 73,
+          "character": "起",
+          "sourceStrokeId": "S6"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0325",
+      "strokes": [
+        {
+          "glyphId": 73,
+          "character": "起",
+          "sourceStrokeId": "S4"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0346",
+      "strokes": [
+        {
+          "glyphId": 81,
+          "character": "定",
+          "sourceStrokeId": "S4"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0353",
+      "strokes": [
+        {
+          "glyphId": 83,
+          "character": "法",
+          "sourceStrokeId": "S1"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0356",
+      "strokes": [
+        {
+          "glyphId": 83,
+          "character": "法",
+          "sourceStrokeId": "S4"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0394",
+      "strokes": [
+        {
+          "glyphId": 88,
+          "character": "种",
+          "sourceStrokeId": "S8"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0409",
+      "strokes": [
+        {
+          "glyphId": 91,
+          "character": "之",
+          "sourceStrokeId": "S1"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0411",
+      "strokes": [
+        {
+          "glyphId": 92,
+          "character": "前",
+          "sourceStrokeId": "S1"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0436",
+      "strokes": [
+        {
+          "glyphId": 98,
+          "character": "等",
+          "sourceStrokeId": "S7"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0444",
+      "strokes": [
+        {
+          "glyphId": 99,
+          "character": "重",
+          "sourceStrokeId": "S8"
+        }
+      ]
+    }
+  ]
+}

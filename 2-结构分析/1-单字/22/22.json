@@ -8,28 +8,102 @@
   "strokes": [
     {
       "sourceStrokeId": "S1",
-      "status": "pending",
-      "family": "闭环待判"
+      "status": "shared",
+      "templateId": "B05",
+      "anchorX": 0.2173913043,
+      "anchorY": 0.4057971014,
+      "scaleX": 0.2608695652,
+      "scaleY": 0.1449275362,
+      "rotationDeg": 0.0
     },
     {
       "sourceStrokeId": "S2",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B01",
+      "anchorX": 0.1956521739,
+      "anchorY": 0.3188405797,
+      "scaleX": 0.2834435829,
+      "scaleY": 0.0,
+      "rotationDeg": -4.3987053472,
+      "lineBend": [
+        -0.16,
+        -0.0065271681
+      ]
     },
     {
       "sourceStrokeId": "S3",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B04",
+      "anchorX": 0.6086956522,
+      "anchorY": 0.9130434783,
+      "scaleX": 0.1739130434,
+      "scaleY": 0.7391304348,
+      "rotationDeg": 0.0,
+      "slantControls": [
+        0.0,
+        0.0
+      ],
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "glyphId": 22,
+          "character": "国",
+          "sourceStrokeId": "S3",
+          "shapeId": "P0080",
+          "suggestedTemplateId": null,
+          "note": "撤回本轮归入 B08 的操作，恢复待整理。",
+          "draftClass": "单侧弯 · 竖向下端向右",
+          "draftBasis": "原中心线复核：主要变化在下端，由近竖走势向右偏转。",
+          "draftConfidence": "已复核笔形",
+          "draftSourceClass": "单侧弯 · 竖向下端向右"
+        }
+      }
     },
     {
       "sourceStrokeId": "S6",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B09",
+      "anchorX": 0.7826086956,
+      "anchorY": 0.8695652174,
+      "scaleX": 0.2173913043,
+      "scaleY": 0.0724637681,
+      "rotationDeg": 0,
+      "cornerRadius": 0.257,
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "glyphId": 22,
+          "character": "国",
+          "sourceStrokeId": "S6",
+          "shapeId": "P0081",
+          "suggestedTemplateId": null,
+          "note": "从共享标准体移回待整理。 四向折笔复核后暂留原中心线。",
+          "draftClass": "折笔边界 · 转角待核",
+          "draftBasis": "原笔段的两臂方向或折角位置与四向标准折笔存在差距。",
+          "draftConfidence": "重新待核",
+          "draftSourceClass": "B07 右下折转折"
+        }
+      },
+      "foldJoint": [
+        0.7723814562,
+        0.8107377686,
+        0.5652173913,
+        0.7971014493
+      ]
     },
     {
       "sourceStrokeId": "S7",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B03",
+      "anchorX": 0.7826086957,
+      "anchorY": 0.5942028986,
+      "scaleX": 0.2391304348,
+      "scaleY": 0.4782608696,
+      "rotationDeg": 0.0,
+      "slantControls": [
+        0.5126873745,
+        0.7412529798
+      ]
     },
     {
       "sourceStrokeId": "S8",

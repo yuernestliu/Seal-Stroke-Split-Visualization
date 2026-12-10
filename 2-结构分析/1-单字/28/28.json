@@ -8,13 +8,39 @@
   "strokes": [
     {
       "sourceStrokeId": "S1",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B06",
+      "anchorX": 0.0849056604,
+      "anchorY": 0.6041625977,
+      "scaleX": 0.7754643278,
+      "scaleY": 0.3583251953,
+      "rotationDeg": 0.0
     },
     {
       "sourceStrokeId": "S2",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B14",
+      "anchorX": 0.9245283019,
+      "anchorY": 0.9875,
+      "scaleX": 0.3962264151,
+      "scaleY": 0.7,
+      "rotationDeg": 0.0,
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "draftClass": "移出 · B14 左上折转·上端右伸接长竖",
+          "draftBasis": "已还原字内原中心线，可重新审核归类。",
+          "draftConfidence": "重新待核",
+          "draftSourceClass": "B14 左上折转·上端右伸接长竖",
+          "suggestedTemplateId": null,
+          "note": "从共享标准体移回待整理。",
+          "glyphId": 28,
+          "character": "也",
+          "sourceStrokeId": "S2",
+          "shapeId": "P0108"
+        }
+      },
+      "cornerRadius": 0.28
     },
     {
       "sourceStrokeId": "S3",

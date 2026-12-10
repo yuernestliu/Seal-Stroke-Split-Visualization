@@ -8,8 +8,29 @@
   "strokes": [
     {
       "sourceStrokeId": "S1",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B08",
+      "anchorX": 0.14,
+      "anchorY": 0.9342105263,
+      "scaleX": 0.14,
+      "scaleY": 0.1578947368,
+      "rotationDeg": 0.0,
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "draftClass": "移出 · B08 左下转向接右尾",
+          "draftBasis": "已还原字内原中心线，可重新审核归类。",
+          "draftConfidence": "重新待核",
+          "draftSourceClass": "B08 左下转向接右尾",
+          "suggestedTemplateId": null,
+          "note": "从共享标准体移回待整理。",
+          "glyphId": 31,
+          "character": "对",
+          "sourceStrokeId": "S1",
+          "shapeId": "P0115"
+        }
+      },
+      "cornerRadius": 0.18
     },
     {
       "sourceStrokeId": "S2",
@@ -33,8 +54,29 @@
     },
     {
       "sourceStrokeId": "S4",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B09",
+      "anchorX": 0.56,
+      "anchorY": 0.9342105263,
+      "scaleX": 0.14,
+      "scaleY": 0.1578947368,
+      "rotationDeg": 0.0,
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "draftClass": "移出 · B07 右下折转折",
+          "draftBasis": "已还原字内原中心线，可重新审核归类。",
+          "draftConfidence": "重新待核",
+          "draftSourceClass": "B07 右下折转折",
+          "suggestedTemplateId": null,
+          "note": "从共享标准体移回待整理。",
+          "glyphId": 31,
+          "character": "对",
+          "sourceStrokeId": "S4",
+          "shapeId": "P0116"
+        }
+      },
+      "cornerRadius": 0.28
     },
     {
       "sourceStrokeId": "S5",
@@ -48,8 +90,13 @@
     },
     {
       "sourceStrokeId": "S6",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B21",
+      "anchorX": 0.14,
+      "anchorY": 0.3901821863,
+      "scaleX": 0.42,
+      "scaleY": 0.2150809716,
+      "rotationDeg": 0.0
     },
     {
       "sourceStrokeId": "S7",
@@ -63,8 +110,13 @@
     },
     {
       "sourceStrokeId": "S8",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B11",
+      "anchorX": 0.24,
+      "anchorY": 0.5657894737,
+      "scaleX": 0.24,
+      "scaleY": 0.1184210526,
+      "rotationDeg": 0.0
     },
     {
       "sourceStrokeId": "S9",
@@ -98,13 +150,40 @@
     },
     {
       "sourceStrokeId": "S12",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B15",
+      "anchorX": 0.68,
+      "anchorY": 0.75,
+      "scaleX": 0.22,
+      "scaleY": 0.7105263158,
+      "rotationDeg": 0.0,
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "draftClass": "移出 · B15 右上折转·上端左伸接长竖",
+          "draftBasis": "已还原字内原中心线，可重新审核归类。",
+          "draftConfidence": "重新待核",
+          "draftSourceClass": "B15 右上折转·上端左伸接长竖",
+          "suggestedTemplateId": null,
+          "note": "从共享标准体移回待整理。",
+          "glyphId": 31,
+          "character": "对",
+          "sourceStrokeId": "S12",
+          "shapeId": "P0119"
+        }
+      },
+      "cornerRadius": 0.28
     },
     {
       "sourceStrokeId": "S15",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B12",
+      "anchorX": 0.66,
+      "anchorY": 0.5977590461,
+      "scaleX": 0.3871394231,
+      "scaleY": 0.2838199013,
+      "rotationDeg": 0.0,
+      "curveHandleScale": 1.25
     },
     {
       "sourceStrokeId": "S16",

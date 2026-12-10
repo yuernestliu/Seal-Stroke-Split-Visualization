@@ -8,8 +8,14 @@
   "strokes": [
     {
       "sourceStrokeId": "S1",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B10",
+      "anchorX": 0.0666666667,
+      "anchorY": 0.7974683544,
+      "scaleX": 0.3555555556,
+      "scaleY": 0.1674704844,
+      "rotationDeg": 0.0,
+      "curveHandleScale": 0.85
     },
     {
       "sourceStrokeId": "S2",
@@ -23,8 +29,13 @@
     },
     {
       "sourceStrokeId": "S3",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B16",
+      "anchorX": 0.5333333333,
+      "anchorY": 0.8227848101,
+      "scaleX": 0.3784308082,
+      "scaleY": 0.3291441338,
+      "rotationDeg": -3.3664606628
     },
     {
       "sourceStrokeId": "S4",
@@ -38,18 +49,68 @@
     },
     {
       "sourceStrokeId": "S5",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B04",
+      "anchorX": 0.1111111111,
+      "anchorY": 0.7341772152,
+      "scaleX": 0.2444444444,
+      "scaleY": 0.1518987342,
+      "rotationDeg": 0.0,
+      "slantControls": [
+        0.599714034,
+        0.9330473674
+      ],
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "glyphId": 53,
+          "character": "着",
+          "sourceStrokeId": "S5",
+          "shapeId": "P0232",
+          "suggestedTemplateId": null,
+          "note": "旧聚类：单弧∩；人工聚类参照：弧 · 右凸边界（覆盖 100%；高置信度）",
+          "draftClass": "斜笔 · 右斜",
+          "draftBasis": "原中心线复核：从左上往右下延伸，主轴为斜向。",
+          "draftConfidence": "已复核笔形",
+          "draftSourceClass": "弧 · 右凸边界"
+        }
+      }
     },
     {
       "sourceStrokeId": "S6",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B14",
+      "anchorX": 0.8666666667,
+      "anchorY": 0.7215189874,
+      "scaleX": 0.2666666667,
+      "scaleY": 0.1265822785,
+      "rotationDeg": 0.0,
+      "cornerRadius": 0.18,
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "glyphId": 53,
+          "character": "着",
+          "sourceStrokeId": "S6",
+          "shapeId": "P0233",
+          "suggestedTemplateId": null,
+          "note": "旧聚类：单弧∩；人工聚类参照：弧 · 上凸边界（覆盖 100%；高置信度）",
+          "draftClass": "单侧弯 · 斜入接竖收",
+          "draftBasis": "原中心线复核：上部斜入，下部逐渐转入较竖的走势。",
+          "draftConfidence": "已复核笔形",
+          "draftSourceClass": "弧 · 上凸边界"
+        }
+      }
     },
     {
       "sourceStrokeId": "S7",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B11",
+      "anchorX": 0.2888888889,
+      "anchorY": 0.1139240506,
+      "scaleX": 0.4,
+      "scaleY": 0.253164557,
+      "rotationDeg": 0.0
     },
     {
       "sourceStrokeId": "S8",
@@ -63,8 +124,29 @@
     },
     {
       "sourceStrokeId": "S9",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B08",
+      "anchorX": 0.1555555556,
+      "anchorY": 0.6455696203,
+      "scaleX": 0.5777777778,
+      "scaleY": 0.1265822785,
+      "rotationDeg": 0.0,
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "glyphId": 53,
+          "character": "着",
+          "sourceStrokeId": "S9",
+          "shapeId": "P0235",
+          "suggestedTemplateId": "B08",
+          "note": "撤回本轮归入 B08 的操作，恢复待整理。",
+          "draftClass": "折转 · 左下向右收尾",
+          "draftBasis": "原中心线复核：左侧下行，经左下转折后向右延伸。",
+          "draftConfidence": "已复核笔形 · 标准体待核",
+          "draftSourceClass": "折转 · 左下向右收尾"
+        }
+      },
+      "cornerRadius": 0.28
     },
     {
       "sourceStrokeId": "S10",
@@ -88,8 +170,28 @@
     },
     {
       "sourceStrokeId": "S12",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B26",
+      "anchorX": 0.7777777778,
+      "anchorY": 0.6455696203,
+      "scaleX": 1.7333333335,
+      "scaleY": 0.5696202532,
+      "rotationDeg": 0.0,
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "glyphId": 53,
+          "character": "着",
+          "sourceStrokeId": "S12",
+          "shapeId": "P0236",
+          "suggestedTemplateId": null,
+          "note": "旧聚类：单弧∩；人工聚类参照：反曲 · 竖向，上段偏右 · 2（覆盖 100%；高置信度）",
+          "draftClass": "反曲 · 竖向上段偏右",
+          "draftBasis": "原中心线复核：上段向右、下段向左，弯曲方向交替。",
+          "draftConfidence": "已复核笔形",
+          "draftSourceClass": "反曲 · 竖向，上段偏右 · 2"
+        }
+      }
     },
     {
       "sourceStrokeId": "S13",

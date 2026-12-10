@@ -28,8 +28,13 @@
     },
     {
       "sourceStrokeId": "S5",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B10",
+      "anchorX": 0.1875,
+      "anchorY": 0.1481481481,
+      "scaleX": 0.6041666667,
+      "scaleY": 0.4074074074,
+      "rotationDeg": 0.0
     },
     {
       "sourceStrokeId": "S6",

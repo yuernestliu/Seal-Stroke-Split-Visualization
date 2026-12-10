@@ -13,13 +13,23 @@
     },
     {
       "sourceStrokeId": "S2",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B17",
+      "anchorX": 0.5192307692,
+      "anchorY": 0.7692307692,
+      "scaleX": 0.3865336777,
+      "scaleY": 0.2581276364,
+      "rotationDeg": -5.7105931355
     },
     {
       "sourceStrokeId": "S3",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B10",
+      "anchorX": 0.5384615385,
+      "anchorY": 0.0641025641,
+      "scaleX": 0.3846153846,
+      "scaleY": 0.3076923077,
+      "rotationDeg": 0.0
     },
     {
       "sourceStrokeId": "S4",
@@ -43,8 +53,13 @@
     },
     {
       "sourceStrokeId": "S6",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B06",
+      "anchorX": 0.5096153846,
+      "anchorY": 0.5235001002,
+      "scaleX": 0.3557692308,
+      "scaleY": 0.1752053285,
+      "rotationDeg": 0.0
     },
     {
       "sourceStrokeId": "S7",
@@ -58,8 +73,29 @@
     },
     {
       "sourceStrokeId": "S8",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B09",
+      "anchorX": 0.6422776442,
+      "anchorY": 0.8974358975,
+      "scaleX": 0.1999699519,
+      "scaleY": 0.1025641026,
+      "rotationDeg": 0.0,
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "draftClass": "移出 · B07 右下折转折",
+          "draftBasis": "已还原字内原中心线，可重新审核归类。",
+          "draftConfidence": "重新待核",
+          "draftSourceClass": "B07 右下折转折",
+          "suggestedTemplateId": null,
+          "note": "从共享标准体移回待整理。",
+          "glyphId": 88,
+          "character": "种",
+          "sourceStrokeId": "S8",
+          "shapeId": "P0394"
+        }
+      },
+      "cornerRadius": 0.28
     },
     {
       "sourceStrokeId": "S9",
@@ -73,18 +109,37 @@
     },
     {
       "sourceStrokeId": "S10",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B10",
+      "anchorX": 0.1346153846,
+      "anchorY": 0.1666666667,
+      "scaleX": 0.3076923077,
+      "scaleY": 0.4230769231,
+      "rotationDeg": 0.0
     },
     {
       "sourceStrokeId": "S11",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B11",
+      "anchorX": 0.1538461538,
+      "anchorY": 0.6923076923,
+      "scaleX": 0.25,
+      "scaleY": 0.2179487179,
+      "rotationDeg": 0.0
     },
     {
       "sourceStrokeId": "S12",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B03",
+      "anchorX": 0.2884615385,
+      "anchorY": 0.9102564103,
+      "scaleX": 0.25,
+      "scaleY": 0.1794871795,
+      "rotationDeg": 0.0,
+      "slantControls": [
+        0.5978637311,
+        0.7375488784
+      ]
     }
   ]
 }

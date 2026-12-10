@@ -1,0 +1,106 @@
+{
+  "id": "B20",
+  "label": "半方弧·开口向下",
+  "variants": [
+    {
+      "shapeId": "P0158",
+      "strokes": [
+        {
+          "glyphId": 39,
+          "character": "那",
+          "sourceStrokeId": "S2"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0209",
+      "strokes": [
+        {
+          "glyphId": 46,
+          "character": "学",
+          "sourceStrokeId": "S14"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0219",
+      "strokes": [
+        {
+          "glyphId": 50,
+          "character": "家",
+          "sourceStrokeId": "S1"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0297",
+      "strokes": [
+        {
+          "glyphId": 66,
+          "character": "动",
+          "sourceStrokeId": "S10"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0308",
+      "strokes": [
+        {
+          "glyphId": 70,
+          "character": "实",
+          "sourceStrokeId": "S1"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0338",
+      "strokes": [
+        {
+          "glyphId": 78,
+          "character": "高",
+          "sourceStrokeId": "S2"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0342",
+      "strokes": [
+        {
+          "glyphId": 79,
+          "character": "同",
+          "sourceStrokeId": "S4"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0343",
+      "strokes": [
+        {
+          "glyphId": 80,
+          "character": "而",
+          "sourceStrokeId": "S1"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0344",
+      "strokes": [
+        {
+          "glyphId": 80,
+          "character": "而",
+          "sourceStrokeId": "S4"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0347",
+      "strokes": [
+        {
+          "glyphId": 81,
+          "character": "定",
+          "sourceStrokeId": "S5"
+        }
+      ]
+    }
+  ]
+}

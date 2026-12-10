@@ -13,13 +13,46 @@
     },
     {
       "sourceStrokeId": "S2",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B04",
+      "anchorX": 0.34,
+      "anchorY": 0.6875,
+      "scaleX": 0.32,
+      "scaleY": 0.625,
+      "rotationDeg": 0.0,
+      "slantControls": [
+        0.0,
+        0.1380973185
+      ],
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "glyphId": 57,
+          "character": "心",
+          "sourceStrokeId": "S2",
+          "shapeId": "P0249",
+          "suggestedTemplateId": null,
+          "note": "撤回本轮归入 B08 的操作，恢复待整理。",
+          "draftClass": "单侧弯 · 竖向下端向右",
+          "draftBasis": "原中心线复核：主要变化在下端，由近竖走势向右偏转。",
+          "draftConfidence": "已复核笔形",
+          "draftSourceClass": "单侧弯 · 竖向下端向右"
+        }
+      }
     },
     {
       "sourceStrokeId": "S3",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B03",
+      "anchorX": 0.62,
+      "anchorY": 0.6875,
+      "scaleX": 0.16,
+      "scaleY": 0.4125,
+      "rotationDeg": 0.0,
+      "slantControls": [
+        0.180898758,
+        0.180898758
+      ]
     },
     {
       "sourceStrokeId": "S4",

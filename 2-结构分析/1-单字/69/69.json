@@ -8,13 +8,55 @@
   "strokes": [
     {
       "sourceStrokeId": "S1",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B25",
+      "anchorX": 0.5449295724,
+      "anchorY": 0.977977518,
+      "scaleX": 1.250715375,
+      "scaleY": 0.9085404058,
+      "rotationDeg": 0.0,
+      "curveHandleScale": 0.65,
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "glyphId": 69,
+          "character": "方",
+          "sourceStrokeId": "S1",
+          "shapeId": "P0306",
+          "suggestedTemplateId": "B25",
+          "note": "旧聚类：单弧⊃；人工聚类参照：反曲 · 竖向反曲，上段偏左 1（原 1、4）（覆盖 100%；高置信度）",
+          "draftClass": "反曲 · 竖向上段偏左",
+          "draftBasis": "原中心线复核：上段向左、下段向右，弯曲方向交替。",
+          "draftConfidence": "已复核笔形",
+          "draftSourceClass": "反曲 · 竖向反曲，上段偏左 1"
+        }
+      }
     },
     {
       "sourceStrokeId": "S2",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B08",
+      "anchorX": 0.1622265625,
+      "anchorY": 0.95,
+      "scaleX": 0.7777734375,
+      "scaleY": 0.2875,
+      "rotationDeg": 0.0,
+      "cornerRadius": 0.18,
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "glyphId": 69,
+          "character": "方",
+          "sourceStrokeId": "S2",
+          "shapeId": "P0307",
+          "suggestedTemplateId": null,
+          "note": "撤回本轮归入 B08 的操作，恢复待整理。",
+          "draftClass": "折转 · 左下向右收尾",
+          "draftBasis": "原中心线复核：左侧下行，经左下转折后向右延伸。",
+          "draftConfidence": "已复核笔形",
+          "draftSourceClass": "折转 · 左下向右收尾"
+        }
+      }
     },
     {
       "sourceStrokeId": "S4",

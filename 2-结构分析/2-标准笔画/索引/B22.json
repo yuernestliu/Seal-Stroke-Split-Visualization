@@ -1,0 +1,66 @@
+{
+  "id": "B22",
+  "label": "半方弧·开口向左",
+  "variants": [
+    {
+      "shapeId": "P0023",
+      "strokes": [
+        {
+          "glyphId": 7,
+          "character": "有",
+          "sourceStrokeId": "S6"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0136",
+      "strokes": [
+        {
+          "glyphId": 34,
+          "character": "时",
+          "sourceStrokeId": "S9"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0144",
+      "strokes": [
+        {
+          "glyphId": 35,
+          "character": "没",
+          "sourceStrokeId": "S8"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0247",
+      "strokes": [
+        {
+          "glyphId": 56,
+          "character": "后",
+          "sourceStrokeId": "S3"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0348",
+      "strokes": [
+        {
+          "glyphId": 82,
+          "character": "事",
+          "sourceStrokeId": "S1"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0438",
+      "strokes": [
+        {
+          "glyphId": 98,
+          "character": "等",
+          "sourceStrokeId": "S10"
+        }
+      ]
+    }
+  ]
+}

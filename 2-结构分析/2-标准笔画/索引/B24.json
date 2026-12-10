@@ -1,0 +1,66 @@
+{
+  "id": "B24",
+  "label": "竖向反曲·上段向右鼓",
+  "variants": [
+    {
+      "shapeId": "P0074",
+      "strokes": [
+        {
+          "glyphId": 20,
+          "character": "就",
+          "sourceStrokeId": "S9"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0155",
+      "strokes": [
+        {
+          "glyphId": 38,
+          "character": "能",
+          "sourceStrokeId": "S6"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0183",
+      "strokes": [
+        {
+          "glyphId": 42,
+          "character": "得",
+          "sourceStrokeId": "S2"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0281",
+      "strokes": [
+        {
+          "glyphId": 63,
+          "character": "经",
+          "sourceStrokeId": "S7"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0375",
+      "strokes": [
+        {
+          "glyphId": 85,
+          "character": "然",
+          "sourceStrokeId": "S4"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0400",
+      "strokes": [
+        {
+          "glyphId": 89,
+          "character": "很",
+          "sourceStrokeId": "S4"
+        }
+      ]
+    }
+  ]
+}

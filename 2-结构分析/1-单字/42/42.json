@@ -13,13 +13,38 @@
     },
     {
       "sourceStrokeId": "S2",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B24",
+      "anchorX": 0.2505067736,
+      "anchorY": 0.6751560588,
+      "scaleX": 0.3273398449,
+      "scaleY": 0.6137151726,
+      "rotationDeg": 0.0,
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "glyphId": 42,
+          "character": "得",
+          "sourceStrokeId": "S2",
+          "shapeId": "P0183",
+          "suggestedTemplateId": null,
+          "note": "旧聚类：竖；人工聚类参照：折角在右上（上端向左伸）（覆盖 100%；高置信度）",
+          "draftClass": "反曲 · 竖向上段偏右",
+          "draftBasis": "原中心线复核：上段向右、下段向左，弯曲方向交替。",
+          "draftConfidence": "已复核笔形",
+          "draftSourceClass": "折角在右上"
+        }
+      }
     },
     {
       "sourceStrokeId": "S3",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B12",
+      "anchorX": 0.0892857143,
+      "anchorY": 0.775,
+      "scaleX": 0.25,
+      "scaleY": 0.2125,
+      "rotationDeg": 0.0
     },
     {
       "sourceStrokeId": "S4",
@@ -58,28 +83,94 @@
     },
     {
       "sourceStrokeId": "S9",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B15",
+      "anchorX": 0.4821428571,
+      "anchorY": 0.475,
+      "scaleX": 0.3571428571,
+      "scaleY": 0.4,
+      "rotationDeg": 0.0,
+      "cornerRadius": 0.18,
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "glyphId": 42,
+          "character": "得",
+          "sourceStrokeId": "S9",
+          "shapeId": "P0186",
+          "suggestedTemplateId": null,
+          "note": "旧聚类：单弧∩；人工聚类参照：回弯 · 开口向上边界（覆盖 100%；高置信度）",
+          "draftClass": "单侧弯 · 斜入接竖收",
+          "draftBasis": "原中心线复核：上部斜入，下部逐渐转入较竖的走势。",
+          "draftConfidence": "已复核笔形",
+          "draftSourceClass": "回弯 · 开口向上边界"
+        }
+      }
     },
     {
       "sourceStrokeId": "S10",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B17",
+      "anchorX": 0.4285714286,
+      "anchorY": 0.475,
+      "scaleX": 0.4464285714,
+      "scaleY": 0.6,
+      "rotationDeg": 0.0,
+      "curveHandleScale": 1.25,
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "glyphId": 42,
+          "character": "得",
+          "sourceStrokeId": "S10",
+          "shapeId": "P0187",
+          "suggestedTemplateId": null,
+          "note": "旧聚类：单弧⊃；人工聚类参照：闭环 · 近方圆（覆盖 100%；高置信度）",
+          "draftClass": "回弯边界 · 开口向上",
+          "draftBasis": "原中心线复核：两端大致朝上，两臂长短或走势差异明显。",
+          "draftConfidence": "边界待复核",
+          "draftSourceClass": "闭环 · 近方圆"
+        }
+      }
     },
     {
       "sourceStrokeId": "S11",
       "status": "shared",
-      "templateId": "B05",
+      "templateId": "B06",
       "anchorX": 0.5059640067,
       "anchorY": 0.81875,
       "scaleX": 0.3868931362,
       "scaleY": 0.2625,
-      "rotationDeg": 0.0
+      "rotationDeg": 0.0,
+      "pendingReview": {
+        "family": "闭环待判",
+        "entry": {
+          "glyphId": 42,
+          "character": "得",
+          "sourceStrokeId": "S11",
+          "shapeId": "P0188",
+          "suggestedTemplateId": null,
+          "note": "从共享标准体移回待整理。",
+          "draftClass": "移出 · B05 圆圈",
+          "draftBasis": "已还原字内原中心线，可重新审核归类。",
+          "draftConfidence": "重新待核",
+          "draftSourceClass": "B05 圆圈"
+        }
+      }
     },
     {
       "sourceStrokeId": "S12",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B03",
+      "anchorX": 0.6607142857,
+      "anchorY": 0.65,
+      "scaleX": 0.2142857143,
+      "scaleY": 0.1,
+      "rotationDeg": 0.0,
+      "slantControls": [
+        0.1434690774,
+        0.4503335901
+      ]
     }
   ]
 }

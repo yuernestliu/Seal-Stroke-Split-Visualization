@@ -8,8 +8,14 @@
   "strokes": [
     {
       "sourceStrokeId": "S1",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B20",
+      "anchorX": 0.0545454545,
+      "anchorY": 0.0625,
+      "scaleX": 0.8545454545,
+      "scaleY": 1.2692307692,
+      "rotationDeg": 0.0,
+      "curveHandleScale": 1.2
     },
     {
       "sourceStrokeId": "S2",
@@ -33,18 +39,54 @@
     },
     {
       "sourceStrokeId": "S4",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B15",
+      "anchorX": 0.6,
+      "anchorY": 0.5174804687,
+      "scaleX": 0.1393821023,
+      "scaleY": 0.3174804687,
+      "rotationDeg": 0.0,
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "draftClass": "移出 · B15 右上折转·上端左伸接长竖",
+          "draftBasis": "已还原字内原中心线，可重新审核归类。",
+          "draftConfidence": "重新待核",
+          "draftSourceClass": "B15 右上折转·上端左伸接长竖",
+          "suggestedTemplateId": null,
+          "note": "从共享标准体移回待整理。",
+          "glyphId": 50,
+          "character": "家",
+          "sourceStrokeId": "S4",
+          "shapeId": "P0220"
+        }
+      },
+      "cornerRadius": 0.21
     },
     {
       "sourceStrokeId": "S5",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B19",
+      "anchorX": 0.4909090909,
+      "anchorY": 0.05,
+      "scaleX": 0.5495547379,
+      "scaleY": 0.6001301942,
+      "rotationDeg": -1.1934894243,
+      "curveHandleScale": 0.75
     },
     {
       "sourceStrokeId": "S6",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B03",
+      "anchorX": 0.5818181818,
+      "anchorY": 0.45,
+      "scaleX": 0.3636363636,
+      "scaleY": 0.25,
+      "rotationDeg": 0.0,
+      "slantControls": [
+        0.496682016,
+        0.6568018065
+      ]
     },
     {
       "sourceStrokeId": "S7",
@@ -58,8 +100,17 @@
     },
     {
       "sourceStrokeId": "S8",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B03",
+      "anchorX": 0.509090909,
+      "anchorY": 0.775,
+      "scaleX": 0.2545454545,
+      "scaleY": 0.1875,
+      "rotationDeg": 0.0,
+      "slantControls": [
+        0.0695268179,
+        0.4028601513
+      ]
     }
   ]
 }

@@ -1,0 +1,46 @@
+{
+  "id": "B25",
+  "label": "竖向反曲·上段向左鼓",
+  "variants": [
+    {
+      "shapeId": "P0077",
+      "strokes": [
+        {
+          "glyphId": 21,
+          "character": "到",
+          "sourceStrokeId": "S7"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0245",
+      "strokes": [
+        {
+          "glyphId": 55,
+          "character": "行",
+          "sourceStrokeId": "S8"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0306",
+      "strokes": [
+        {
+          "glyphId": 69,
+          "character": "方",
+          "sourceStrokeId": "S1"
+        }
+      ]
+    },
+    {
+      "shapeId": "P0314",
+      "strokes": [
+        {
+          "glyphId": 71,
+          "character": "分",
+          "sourceStrokeId": "S3"
+        }
+      ]
+    }
+  ]
+}

@@ -8,8 +8,13 @@
   "strokes": [
     {
       "sourceStrokeId": "S1",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B11",
+      "anchorX": 0.25,
+      "anchorY": 0.7625,
+      "scaleX": 0.5,
+      "scaleY": 0.15,
+      "rotationDeg": 0.0
     },
     {
       "sourceStrokeId": "S2",
@@ -18,8 +23,13 @@
     },
     {
       "sourceStrokeId": "S3",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B21",
+      "anchorX": 0.1363636364,
+      "anchorY": 0.5230769231,
+      "scaleX": 0.7272727273,
+      "scaleY": 0.2644230769,
+      "rotationDeg": 0.0
     },
     {
       "sourceStrokeId": "S4",
@@ -29,7 +39,8 @@
       "anchorY": 0.2875,
       "scaleX": 0.4242276278,
       "scaleY": 0.375,
-      "rotationDeg": 0.0
+      "rotationDeg": 0.0,
+      "curveHandleScale": 0.75
     },
     {
       "sourceStrokeId": "S5",

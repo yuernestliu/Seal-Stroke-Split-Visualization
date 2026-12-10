@@ -28,7 +28,13 @@ BOX_MAX_ERROR = 0.075
 ROUND_MIN_RADIUS = 0.90
 ROUND_MAX_ERROR = 0.08
 EDGE_MAX_DEVIATION = 0.055
-PENDING_FAMILIES = ("曲线", "闭环待判", "多子路径")
+FOLD_RADIUS_MIN = 0.06
+FOLD_RADIUS_MAX = 0.40
+FOLD_ANGLE_RANGE = (60, 125)
+LINE_BEND_LIMIT = 0.24
+CURVE_HANDLE_RANGE = (0.65, 1.35)
+RETURNED_FAMILY = "移回待整理"
+PENDING_FAMILIES = ("曲线", "闭环待判", "多子路径", RETURNED_FAMILY)
 SVG = "{http://www.w3.org/2000/svg}"
 TOKEN = re.compile(r"[MLQ]|[-+]?(?:[0-9]+(?:\.[0-9]*)?|\.[0-9]+)(?:[eE][-+]?[0-9]+)?")
 ARITY = {"M": 2, "L": 2, "Q": 4}
@@ -191,6 +197,173 @@ def sample_path(commands):
     return points
 
 
+def fold_commands(template, radius):
+    corner = template["corner"]
+    cx, cy = corner["point"]
+    factor = radius / corner["radius"]
+    start, *bend, end = template["commands"]
+    return [start, *map_commands(bend, lambda x, y: (cx + (x - cx) * factor, cy + (y - cy) * factor)), end]
+
+
+def valid_fold_radius(value):
+    return type(value) in {int, float} and FOLD_RADIUS_MIN <= value <= FOLD_RADIUS_MAX
+
+
+def fold_points(glyph, placement, template):
+    width, height = glyph["width"], glyph["height"]
+    if "foldJoint" in placement:
+        cx, cy, ex, ey = placement["foldJoint"]
+        return (placement["anchorX"] * width, placement["anchorY"] * height), (cx*width, cy*height), (ex*width, ey*height)
+    start, joint, end = placed_path(glyph, placement, [template["commands"][0], ("L", *template["corner"]["point"]),
+                                                        template["commands"][-1]])
+    return start[1:], joint[1:], end[1:]
+
+
+def fold_angle(points):
+    start, joint, end = points
+    ax, ay = start[0] - joint[0], start[1] - joint[1]
+    bx, by = end[0] - joint[0], end[1] - joint[1]
+    return math.degrees(math.atan2(abs(ax*by - ay*bx), ax*bx + ay*by))
+
+
+def place_fold_points(glyph, placement, points):
+    start, joint, end = points
+    width, height = glyph["width"], glyph["height"]
+    xs, ys = zip(*points)
+    return {**placement, "anchorX": rounded(start[0]/width), "anchorY": rounded(start[1]/height),
+            "scaleX": rounded((max(xs) - min(xs))/width), "scaleY": rounded((max(ys) - min(ys))/height),
+            "rotationDeg": 0,
+            "foldJoint": [rounded(joint[0]/width), rounded(joint[1]/height), rounded(end[0]/width), rounded(end[1]/height)]}
+
+
+def change_fold_angle(points, angle):
+    start, joint, end = points
+    dx, dy = end[0] - start[0], end[1] - start[1]
+    span = math.hypot(dx, dy)
+    ux, uy = dx/span, dy/span
+    x, y = joint[0] - start[0], joint[1] - start[1]
+    along = min(0.98*span, max(0.02*span, x*ux + y*uy))
+    side = math.copysign(1, -x*uy + y*ux)
+    low, high = 0.0, 2*span
+    for _ in range(30):
+        rise = (low + high)/2
+        turn = (start[0] + ux*along - side*uy*rise, start[1] + uy*along + side*ux*rise)
+        if fold_angle((start, turn, end)) > angle:
+            low = rise
+        else:
+            high = rise
+    return start, turn, end
+
+
+def angled_fold_path(points, radius):
+    start, joint, end = points
+    p = tuple(c + radius*(x - c) for c, x in zip(joint, start))
+    q = tuple(c + radius*(x - c) for c, x in zip(joint, end))
+    half_turn = math.radians(180 - fold_angle(points))/2
+    handle = 4 * math.tan(half_turn/2) / (3 * math.tan(half_turn))
+    a = tuple(x + handle*(c - x) for x, c in zip(p, joint))
+    b = tuple(x + handle*(c - x) for x, c in zip(q, joint))
+    return [("M", *start), ("L", *p), ("C", *a, *b, *q), ("L", *end)]
+
+
+def is_line_template(template):
+    return len(template["commands"]) == 2 and template["commands"][1][0] == "L"
+
+
+def adjusted_curve(commands, factor):
+    adjusted = []
+    for op, *coords in commands:
+        if op in {"Q", "C"}:
+            start, end = adjusted[-1][-2:], coords[-2:]
+            if op == "Q":
+                a = [x + 2*(c - x)/3 for x, c in zip(start, coords[:2])]
+                b = [x + 2*(c - x)/3 for x, c in zip(end, coords[:2])]
+            else:
+                a, b = coords[:2], coords[2:4]
+            first = [x + factor*(c - x) for x, c in zip(start, a)]
+            second = [x + factor*(c - x) for x, c in zip(end, b)]
+            adjusted.append(("C", *first, *second, *end))
+        else:
+            adjusted.append((op, *coords))
+    return adjusted
+
+
+def placed_path(glyph, placement, commands):
+    width, height = glyph["width"], glyph["height"]
+    ax, ay = placement["anchorX"] * width, placement["anchorY"] * height
+    sx, sy = placement["scaleX"] * width, placement["scaleY"] * height
+    angle = math.radians(placement["rotationDeg"])
+    c, s = math.cos(angle), math.sin(angle)
+    return map_commands(commands, lambda x, y: (ax + x*sx*c - y*sy*s, ay + x*sx*s + y*sy*c))
+
+
+def fitted_path(glyph, placement, template):
+    commands = template["commands"]
+    if "foldJoint" in placement:
+        return angled_fold_path(fold_points(glyph, placement, template), placement.get("cornerRadius", template["corner"]["radius"]))
+    if "lineBend" in placement:
+        start, end = placed_path(glyph, placement, commands)
+        x, y = start[1:]
+        ex, ey = end[1:]
+        dx, dy = ex - x, ey - y
+        a, b = placement["lineBend"]
+        return [start, ("C", x + dx/3 - dy*a, y + dy/3 + dx*a,
+                        ex - dx/3 - dy*b, ey - dy/3 + dx*b, ex, ey)]
+    if "slantControls" in placement:
+        _, x, y = commands[-1]
+        a, b = placement["slantControls"]
+        commands = [("M", 0, 0), ("C", x*a, y/3, x*b, 2*y/3, x, y)]
+    elif "cornerRadius" in placement:
+        commands = fold_commands(template, placement["cornerRadius"])
+    elif "curveHandleScale" in placement:
+        commands = adjusted_curve(commands, placement["curveHandleScale"])
+    return placed_path(glyph, placement, commands)
+
+
+def path_segments(points):
+    segments = []
+    for (x, y), (end_x, end_y) in zip(points, points[1:]):
+        dx, dy = end_x - x, end_y - y
+        squared = dx*dx + dy*dy
+        if squared:
+            segments.append((x, y, dx, dy, 1/squared))
+    return segments
+
+
+def nearest_on_path(point, segments):
+    x, y = point
+    best, nearest = math.inf, point
+    for ax, ay, dx, dy, inv_length in segments:
+        px, py = x - ax, y - ay
+        t = min(1, max(0, (px*dx + py*dy) * inv_length))
+        squared = (px - t*dx)**2 + (py - t*dy)**2
+        if squared < best:
+            best, nearest = squared, (ax + t*dx, ay + t*dy)
+    return nearest, best
+
+
+def distance_to_path_sq(point, segments):
+    return nearest_on_path(point, segments)[1]
+
+
+def preview_placement(glyph, placement, template):
+    preview = {**placement, "bendPercent": 0}
+    if "corner" in template:
+        preview["foldAngleDeg"] = round(fold_angle(fold_points(glyph, placement, template)), 1)
+    if not {"lineBend", "slantControls", "cornerRadius", "curveHandleScale", "foldJoint"}.intersection(placement):
+        return preview
+    path = fitted_path(glyph, placement, template)
+    reference = sample_path(placed_path(glyph, placement, template["commands"]))
+    width, height = (max(axis) - min(axis) for axis in zip(*reference))
+    span = math.hypot(width, height)
+    segments = path_segments(reference)
+    if span and segments:
+        maximum = max(distance_to_path_sq(p, segments) for p in sample_path(path))
+        preview["bendPercent"] = round(100 * math.sqrt(maximum) / span, 1)
+    preview["fittedCommands"] = [(op, *(rounded(n) for n in coords)) for op, *coords in path]
+    return preview
+
+
 def place_stroke(template_id, family, anchor, scale, angle, glyph):
     x,y = anchor
     sx,sy = scale
@@ -212,6 +385,56 @@ def place_line(points, family, glyph):
         return place_stroke("B02","竖线",start,(0,math.dist(start,end)),angle,glyph)
     template,family = ("B03","左斜线") if dx < 0 else ("B04","右斜线")
     return place_stroke(template,family,start,(abs(dx),abs(dy)),0,glyph)
+
+
+def place_slant(points, glyph, template_id):
+    start, end = sorted((points[0], points[-1]), key=lambda point: -point[1])
+    dx, height = end[0] - start[0], start[1] - end[1]
+    if height <= 0 or dx == 0 or (dx < 0) != (template_id == "B03"):
+        return None
+    placement = place_line(points, "斜", glyph)
+    width = abs(dx)
+    chord = math.hypot(width, height)
+    samples = []
+    for x, y in resample(points):
+        t = min(1, max(0, (start[1] - y) / height))
+        samples.append((3 * (1 - t)**2 * t, 3 * (1 - t) * t**2, (x - start[0]) / dx - t))
+
+    # y 线性推进，拟合两个控制点的横向位置，保留两端和笔身的轻弯。
+    limit = LINE_BEND_LIMIT * chord / width
+    controls = fit_offset_controls(samples, limit)
+    if controls is None:
+        return placement
+    d1, d2 = controls
+    c1, c2 = max(0, min(1, 1/3 + d1)), max(0, min(1, 2/3 + d2))
+    if c1 > c2:
+        c1 = c2 = (c1 + c2) / 2
+    if meaningful_bend(samples, (c1 - 1/3, c2 - 2/3), width, chord):
+        placement["slantControls"] = [rounded(c1), rounded(c2)]
+    return placement
+
+
+def fit_offset_controls(samples, limit):
+    aa = sum(a*a for a, _, _ in samples)
+    ab = sum(a*b for a, b, _ in samples)
+    bb = sum(b*b for _, b, _ in samples)
+    ar = sum(a*r for a, _, r in samples)
+    br = sum(b*r for _, b, r in samples)
+    det = aa*bb - ab*ab
+    if det <= 1e-8:
+        return None
+    d1 = max(-limit, min(limit, (ar*bb - br*ab) / det))
+    d2 = max(-limit, min(limit, (br*aa - ar*ab) / det))
+    return d1, d2
+
+
+def meaningful_bend(samples, controls, offset_scale, chord):
+    d1, d2 = controls
+    offsets = [a*d1 + b*d2 for a, b, _ in samples]
+    straight_error = sum(r*r for _, _, r in samples)
+    curved_error = sum((r - offset)**2 for (_, _, r), offset in zip(samples, offsets))
+    return (offset_scale * max(abs(offset) for offset in offsets) >= max(0.8, 0.018 * chord)
+            and curved_error <= 0.65 * straight_error)
 
 
 def rounded_box_error(points, radius):
@@ -495,16 +718,49 @@ def load_glyph(expected_original, templates):
     glyph = {**record, "source": expected_original["source"], "strokes": []}
     for source in expected_original["strokes"]:
         stroke_id = source["sourceStrokeId"]
-        standard = {key: value for key, value in placements[stroke_id].items() if key != "sourceStrokeId"}
+        standard = {key: value for key, value in placements[stroke_id].items()
+                    if key not in {"sourceStrokeId", "pendingReview"}}
         if standard["status"] == "shared":
             keys = ("anchorX", "anchorY", "scaleX", "scaleY", "rotationDeg")
             if standard.get("templateId") not in templates or any(
                 type(standard.get(key)) not in {int, float} or not math.isfinite(standard[key]) for key in keys
             ):
                 raise ValueError(f"{number}.json 的 {stroke_id} 原型编号或放置参数无效")
-            standard["family"] = templates[standard["templateId"]]["label"]
+            if "slantControls" in standard:
+                controls = standard["slantControls"]
+                if (standard["templateId"] not in {"B03", "B04"} or not isinstance(controls, list) or len(controls) != 2
+                        or any(type(value) not in {int, float} for value in controls)
+                        or not 0 <= controls[0] <= controls[1] <= 1):
+                    raise ValueError(f"{number}.json 的 {stroke_id} 斜笔弧度参数无效")
+            if "cornerRadius" in standard and (
+                "corner" not in templates[standard["templateId"]] or not valid_fold_radius(standard["cornerRadius"])
+            ):
+                raise ValueError(f"{number}.json 的 {stroke_id} 折笔圆角比例无效")
+            template = templates[standard["templateId"]]
+            if "foldJoint" in standard:
+                joint = standard["foldJoint"]
+                if ("corner" not in template or not isinstance(joint, list) or len(joint) != 4
+                        or any(type(n) not in {int, float} or not math.isfinite(n) for n in joint)):
+                    raise ValueError(f"{number}.json 的 {stroke_id} 折笔转角位置无效")
+                angle = fold_angle(fold_points(record, standard, template))
+                if not FOLD_ANGLE_RANGE[0] - 0.02 <= angle <= FOLD_ANGLE_RANGE[1] + 0.02:
+                    raise ValueError(f"{number}.json 的 {stroke_id} 折笔夹角超出范围")
+            if "lineBend" in standard:
+                bend = standard["lineBend"]
+                if (not is_line_template(template) or "slantControls" in standard or not isinstance(bend, list)
+                        or len(bend) != 2 or any(type(x) not in {int, float} or not -LINE_BEND_LIMIT <= x <= LINE_BEND_LIMIT for x in bend)):
+                    raise ValueError(f"{number}.json 的 {stroke_id} 笔身弧度参数无效")
+            if "curveHandleScale" in standard:
+                factor = standard["curveHandleScale"]
+                if (is_line_template(template) or "corner" in template or type(factor) not in {int, float}
+                        or not CURVE_HANDLE_RANGE[0] <= factor <= CURVE_HANDLE_RANGE[1]):
+                    raise ValueError(f"{number}.json 的 {stroke_id} 弧形控制点比例无效")
+            standard["family"] = template["label"]
+            standard = preview_placement(record, standard, template)
         else:
-            if standard["status"] != "pending" or "templateId" in standard or standard.get("family") not in PENDING_FAMILIES:
+            if (standard["status"] != "pending"
+                    or {"templateId", "slantControls", "cornerRadius", "foldJoint", "lineBend", "curveHandleScale"}.intersection(standard)
+                    or standard.get("family") not in PENDING_FAMILIES):
                 raise ValueError(f"{number}.json 的 {stroke_id} 待核记录无效")
             if not has_original:
                 raise ValueError(f"{number}.json 的 {stroke_id} 待核，仍需 {number}-orig.json")
@@ -542,7 +798,10 @@ def pending_records(pending, templates):
             key = (entry["glyphId"], entry["sourceStrokeId"])
             if key in marks:
                 raise ValueError(f"待整理笔段重复：{key}")
-            marks[key] = {"suggestedTemplateId": entry.get("suggestedTemplateId"), "note": entry.get("note", "")}
+            marks[key] = {"suggestedTemplateId": entry.get("suggestedTemplateId"), "note": entry.get("note", ""),
+                          "draftClass": entry.get("draftClass", ""), "draftBasis": entry.get("draftBasis", ""),
+                          "draftConfidence": entry.get("draftConfidence", ""),
+                          "draftSourceClass": entry.get("draftSourceClass", "")}
     records = []
     for family, entries in pending.items():
         record = {**previous.get(family, {}), "label": family, "strokes": []}
@@ -552,6 +811,9 @@ def pending_records(pending, templates):
             suggestion = mark["suggestedTemplateId"]
             if (suggestion is not None and suggestion not in templates) or not isinstance(mark["note"], str):
                 raise ValueError(f"待整理笔段 {key} 的建议编号或备注无效")
+            if any(not isinstance(mark[field], str) or not mark[field] for field in
+                   ("draftClass", "draftBasis", "draftConfidence", "draftSourceClass")):
+                raise ValueError(f"待整理笔段 {key} 的初分记录不完整")
             record["strokes"].append({**entry, **mark})
         records.append(record)
     return records
@@ -566,12 +828,7 @@ def emit(relative, content, check):
         path.write_text(content, encoding="utf-8")
 
 
-def main():
-    parser = argparse.ArgumentParser(description=__doc__)
-    mode = parser.add_mutually_exclusive_group()
-    mode.add_argument("--check", action="store_true", help="只核对逐字记录和预览。")
-    mode.add_argument("--prepare-glyphs", action="store_true", help="更新原笔画记录，只补建缺失的标准化 JSON。")
-    args = parser.parse_args()
+def generate(*, check=False, prepare_glyphs=False):
     glyphs, shapes, originals = extract()
     if [g["id"] for g in glyphs] != list(PILOT_IDS):
         raise ValueError("The pilot must contain exactly IDs 1–100 in order")
@@ -581,7 +838,7 @@ def main():
         raise ValueError("标准笔画须使用唯一的 B 编号")
     by_shape = {shape["id"]: shape for shape in shapes}
     original_records = [original_record(glyph, by_shape) for glyph in glyphs]
-    if args.prepare_glyphs:
+    if prepare_glyphs:
         standardize(glyphs, shapes, originals)
         verify_standard(glyphs, templates, originals)
         prepare_glyph_files(glyphs, original_records)
@@ -595,6 +852,7 @@ def main():
                                           "boxMaxRadius":BOX_MAX_RADIUS, "boxMaxError":BOX_MAX_ERROR,
                                           "roundMinRadius":ROUND_MIN_RADIUS, "roundMaxError":ROUND_MAX_ERROR,
                                           "edgeMaxDeviation":EDGE_MAX_DEVIATION},
+                  "foldRadiusRange": [FOLD_RADIUS_MIN, FOLD_RADIUS_MAX], "foldAngleRange": FOLD_ANGLE_RANGE,
                   "units": "proportion-of-canvas", "summary": statistics(glyphs,shapes,templates), "glyphs": glyphs}
     variants, pending = collect_samples(glyphs, templates)
     review = pending_records(pending, by_template)
@@ -614,12 +872,22 @@ def main():
             ]}
             if None in instances:
                 index["withoutOriginal"] = instances[None]
-            emit(INDEX / f"{number}.json", json_text(index), args.check)
+            emit(INDEX / f"{number}.json", json_text(index), check)
     if any(pending.values()) or safe(REVIEW).is_dir():
         for record in review:
-            emit(REVIEW / f'{record["label"]}.json', json_text(record), args.check)
-    emit(PREVIEW, preview, args.check)
-    print(json.dumps({**glyph_data["summary"],"maxSourceCoordinateError":error},ensure_ascii=False,indent=2))
+            emit(REVIEW / f'{record["label"]}.json', json_text(record), check)
+    emit(PREVIEW, preview, check)
+    return {**glyph_data["summary"],"maxSourceCoordinateError":error}
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--check", action="store_true", help="只核对逐字记录和预览。")
+    mode.add_argument("--prepare-glyphs", action="store_true", help="更新原笔画记录，只补建缺失的标准化 JSON。")
+    args = parser.parse_args()
+    summary = generate(check=args.check, prepare_glyphs=args.prepare_glyphs)
+    print(json.dumps(summary,ensure_ascii=False,indent=2))
 
 
 if __name__ == "__main__":

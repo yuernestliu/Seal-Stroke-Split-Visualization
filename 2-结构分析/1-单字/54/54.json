@@ -8,18 +8,68 @@
   "strokes": [
     {
       "sourceStrokeId": "S1",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B09",
+      "anchorX": 0.4693877551,
+      "anchorY": 0.975,
+      "scaleX": 0.3673469388,
+      "scaleY": 0.375,
+      "rotationDeg": 0.0,
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "draftClass": "移出 · B07 右下折转折",
+          "draftBasis": "已还原字内原中心线，可重新审核归类。",
+          "draftConfidence": "重新待核",
+          "draftSourceClass": "B07 右下折转折",
+          "suggestedTemplateId": null,
+          "note": "从共享标准体移回待整理。",
+          "glyphId": 54,
+          "character": "自",
+          "sourceStrokeId": "S1",
+          "shapeId": "P0237"
+        }
+      },
+      "cornerRadius": 0.28
     },
     {
       "sourceStrokeId": "S3",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B04",
+      "anchorX": 0.5102040816,
+      "anchorY": 0.725,
+      "scaleX": 0.3469387755,
+      "scaleY": 0.125,
+      "rotationDeg": 0.0,
+      "slantControls": [
+        0.1245006906,
+        0.4578340239
+      ],
+      "pendingReview": {
+        "family": "曲线",
+        "entry": {
+          "glyphId": 54,
+          "character": "自",
+          "sourceStrokeId": "S3",
+          "shapeId": "P0238",
+          "suggestedTemplateId": null,
+          "note": "撤回本轮归入 B08 的操作，恢复待整理。",
+          "draftClass": "单侧弯 · 斜入接横收",
+          "draftBasis": "原中心线复核：斜向走势逐渐转成接近水平的末段。",
+          "draftConfidence": "已复核笔形",
+          "draftSourceClass": "单侧弯 · 斜入接横收"
+        }
+      }
     },
     {
       "sourceStrokeId": "S4",
-      "status": "pending",
-      "family": "曲线"
+      "status": "shared",
+      "templateId": "B21",
+      "anchorX": 0.0816326531,
+      "anchorY": -0.3557391827,
+      "scaleX": 0.7959183673,
+      "scaleY": 1.1807391827,
+      "rotationDeg": 0.0
     },
     {
       "sourceStrokeId": "S5",
