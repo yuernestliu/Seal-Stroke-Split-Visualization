@@ -1,0 +1,32 @@
+{
+  "glyph": "S06973",
+  "char": "佽",
+  "canvas": [53, 80],
+  "parts": [
+    {
+      "component": "人",
+      "form": "人-2",
+      "anchorX": 0.0755,
+      "anchorY": 0.025,
+      "scaleX": 0.3019,
+      "scaleY": 0.925,
+      "role": "义",
+      "origin": "variant"
+    },
+    {
+      "component": "次",
+      "form": "次-1",
+      "anchorX": 0.3585,
+      "anchorY": 0.075,
+      "scaleX": 0.6038,
+      "scaleY": 0.9375,
+      "role": "声",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上（偏旁变体）"}]
+}

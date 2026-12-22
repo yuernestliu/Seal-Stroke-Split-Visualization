@@ -1,0 +1,32 @@
+{
+  "glyph": "S11149",
+  "char": "忍",
+  "canvas": [50, 80],
+  "parts": [
+    {
+      "component": "心",
+      "form": "心-1",
+      "anchorX": 0.02,
+      "anchorY": 0.0375,
+      "scaleX": 0.94,
+      "scaleY": 0.5375,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "刃",
+      "form": "刃-1",
+      "anchorX": 0.12,
+      "anchorY": 0.4875,
+      "scaleX": 0.64,
+      "scaleY": 0.525,
+      "role": "声",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上"}]
+}

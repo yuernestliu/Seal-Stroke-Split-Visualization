@@ -1,0 +1,238 @@
+{
+  "id": 81,
+  "character": "定",
+  "width": 55.0,
+  "height": 80.0,
+  "strokeCount": 6,
+  "source": {
+    "centerline": "2-字形/处理批次/current-167.zip/S10074/site-solid.svg",
+    "outline": "2-字形/标准字库.zip/81/outline.svg",
+    "original": "0-字库/原始字形.zip/S10074.png",
+    "originalViewBoxOrigin": [
+      0.0,
+      0.0
+    ]
+  },
+  "strokes": [
+    {
+      "sourceStrokeId": "S1",
+      "shapeId": "P0002",
+      "x": 0.2181818182,
+      "y": 0.7625,
+      "scaleX": 0.5454545455,
+      "scaleY": 0.0,
+      "classificationCandidate": {
+        "family": "横",
+        "directionAngleDeg": 0.0,
+        "nearThreshold": false
+      },
+      "geometryClass": "横直线",
+      "commands": [
+        [
+          "M",
+          0.0,
+          0.0
+        ],
+        [
+          "L",
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "sourceStrokeId": "S2",
+      "shapeId": "P0010",
+      "x": 0.4909090909,
+      "y": 0.3375,
+      "scaleX": 0.0,
+      "scaleY": 0.425,
+      "classificationCandidate": {
+        "family": "竖",
+        "directionAngleDeg": -90.0,
+        "nearThreshold": false
+      },
+      "geometryClass": "纵直线",
+      "commands": [
+        [
+          "M",
+          0.0,
+          1.0
+        ],
+        [
+          "L",
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "sourceStrokeId": "S3",
+      "shapeId": "P0345",
+      "x": 0.2545454545,
+      "y": 0.3125,
+      "scaleX": 0.5454545455,
+      "scaleY": 0.35,
+      "classificationCandidate": null,
+      "geometryClass": "曲线",
+      "commands": [
+        [
+          "M",
+          0.0,
+          1.0
+        ],
+        [
+          "Q",
+          0.0,
+          0.2857142857,
+          0.0333333333,
+          0.1785714286
+        ],
+        [
+          "Q",
+          0.0666666667,
+          0.0714285714,
+          0.25,
+          0.0357142857
+        ],
+        [
+          "Q",
+          0.4333333333,
+          0.0,
+          0.7166666667,
+          0.0178571429
+        ],
+        [
+          "Q",
+          1.0,
+          0.0357142857,
+          1.0,
+          0.0357142857
+        ]
+      ]
+    },
+    {
+      "sourceStrokeId": "S4",
+      "shapeId": "P0346",
+      "x": 0.4909090909,
+      "y": 0.475,
+      "scaleX": 0.1454545455,
+      "scaleY": 0.2,
+      "classificationCandidate": null,
+      "geometryClass": "曲线",
+      "commands": [
+        [
+          "M",
+          1.0,
+          1.0
+        ],
+        [
+          "Q",
+          0.875,
+          0.0625,
+          0.4375,
+          0.03125
+        ],
+        [
+          "Q",
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "sourceStrokeId": "S5",
+      "shapeId": "P0347",
+      "x": 0.0545454545,
+      "y": 0.0625,
+      "scaleX": 0.8545454545,
+      "scaleY": 0.825,
+      "classificationCandidate": null,
+      "geometryClass": "曲线",
+      "commands": [
+        [
+          "M",
+          0.0,
+          0.0
+        ],
+        [
+          "Q",
+          0.0,
+          0.7575757576,
+          0.0319148936,
+          0.8560606061
+        ],
+        [
+          "Q",
+          0.0638297872,
+          0.9545454545,
+          0.1276595745,
+          0.9772727273
+        ],
+        [
+          "Q",
+          0.1914893617,
+          1.0,
+          0.5,
+          1.0
+        ],
+        [
+          "Q",
+          0.8085106383,
+          1.0,
+          0.8829787234,
+          0.9696969697
+        ],
+        [
+          "Q",
+          0.9574468085,
+          0.9393939394,
+          0.9787234043,
+          0.8484848485
+        ],
+        [
+          "Q",
+          1.0,
+          0.7575757576,
+          1.0,
+          0.3787878788
+        ],
+        [
+          "Q",
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "sourceStrokeId": "S6",
+      "shapeId": "P0010",
+      "x": 0.4727272727,
+      "y": 0.9,
+      "scaleX": 0.0,
+      "scaleY": 0.075,
+      "classificationCandidate": {
+        "family": "竖",
+        "directionAngleDeg": -90.0,
+        "nearThreshold": false
+      },
+      "geometryClass": "纵直线",
+      "commands": [
+        [
+          "M",
+          0.0,
+          1.0
+        ],
+        [
+          "L",
+          0.0,
+          0.0
+        ]
+      ]
+    }
+  ]
+}

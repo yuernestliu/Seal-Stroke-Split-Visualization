@@ -1,0 +1,32 @@
+{
+  "glyph": "S37683",
+  "char": "𢖫",
+  "canvas": [81, 133],
+  "parts": [
+    {
+      "component": "心",
+      "form": "心-1",
+      "anchorX": 0.0268,
+      "anchorY": 0.0088,
+      "scaleX": 0.9464,
+      "scaleY": 0.5614,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "刀",
+      "form": "刀-1",
+      "anchorX": 0.0638,
+      "anchorY": 0.475,
+      "scaleX": 0.6995,
+      "scaleY": 0.5238,
+      "role": "声",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上"}]
+}

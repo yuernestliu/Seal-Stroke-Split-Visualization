@@ -1,0 +1,43 @@
+{
+  "glyph": "S11807",
+  "char": "扟",
+  "canvas": [58, 80],
+  "parts": [
+    {
+      "component": "手",
+      "form": "手-1",
+      "anchorX": 0.0172,
+      "anchorY": 0.0375,
+      "scaleX": 0.431,
+      "scaleY": 0.975,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "卂",
+      "form": "卂-1",
+      "anchorX": 0.431,
+      "anchorY": 0.1,
+      "scaleX": 0.4103,
+      "scaleY": 0.81,
+      "role": "声",
+      "origin": "matched"
+    },
+    {
+      "component": "上",
+      "form": null,
+      "anchorX": 0.4483,
+      "anchorY": 0.325,
+      "scaleX": 0.5172,
+      "scaleY": 0.5875,
+      "role": "义",
+      "origin": "remainder",
+      "note": "《说文》所说构件，部件库里还没有它的写法"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：有模板的构件对上"}]
+}

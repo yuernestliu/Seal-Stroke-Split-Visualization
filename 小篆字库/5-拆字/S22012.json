@@ -1,0 +1,32 @@
+{
+  "glyph": "S22012",
+  "char": "証",
+  "canvas": [70, 80],
+  "parts": [
+    {
+      "component": "言",
+      "form": "言-1",
+      "anchorX": 0.0143,
+      "anchorY": 0.025,
+      "scaleX": 0.4429,
+      "scaleY": 0.9875,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "正",
+      "form": "正-1",
+      "anchorX": 0.4714,
+      "anchorY": 0.05,
+      "scaleX": 0.4857,
+      "scaleY": 0.9125,
+      "role": "声",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上"}]
+}

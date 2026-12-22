@@ -1,0 +1,33 @@
+{
+  "glyph": "S24099",
+  "char": "鉣",
+  "canvas": [66, 78],
+  "parts": [
+    {
+      "component": "金",
+      "form": "金-1",
+      "anchorX": 0.0152,
+      "anchorY": 0.0256,
+      "scaleX": 0.8636,
+      "scaleY": 0.6154,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "劫",
+      "form": null,
+      "anchorX": 0.0,
+      "anchorY": 0.4103,
+      "scaleX": 0.9697,
+      "scaleY": 0.5769,
+      "role": "声",
+      "origin": "remainder",
+      "note": "《说文》所说构件，部件库里还没有它的写法"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：有模板的构件对上"}]
+}

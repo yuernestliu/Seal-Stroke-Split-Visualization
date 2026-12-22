@@ -1,0 +1,32 @@
+{
+  "glyph": "S51725",
+  "char": "𥲅",
+  "canvas": [78, 133],
+  "parts": [
+    {
+      "component": "心",
+      "form": "心-1",
+      "anchorX": 0.015,
+      "anchorY": 0.0088,
+      "scaleX": 0.9572,
+      "scaleY": 0.8245,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "其余",
+      "form": null,
+      "anchorX": 0.015,
+      "anchorY": 0.1366,
+      "scaleX": 0.9315,
+      "scaleY": 0.8771,
+      "origin": "remainder",
+      "note": "未分开的其余部分，《说文》构件：（、）"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：只找到主构件"}]
+}

@@ -1,0 +1,33 @@
+{
+  "glyph": "S14728",
+  "char": "淈",
+  "canvas": [62, 80],
+  "parts": [
+    {
+      "component": "水",
+      "form": "水-1",
+      "anchorX": 0.0161,
+      "anchorY": 0.0375,
+      "scaleX": 0.4355,
+      "scaleY": 0.9875,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "屈",
+      "form": "屈-1",
+      "anchorX": 0.4516,
+      "anchorY": 0.05,
+      "scaleX": 0.5161,
+      "scaleY": 0.9625,
+      "role": "声",
+      "origin": "remainder",
+      "note": "其余部分按《说文》推定，连接方式与单字形不同，待核"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：只找到主构件"}]
+}

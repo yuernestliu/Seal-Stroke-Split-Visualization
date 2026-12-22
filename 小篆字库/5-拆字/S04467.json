@@ -1,0 +1,33 @@
+{
+  "glyph": "S04467",
+  "char": "䕩",
+  "canvas": [52, 80],
+  "parts": [
+    {
+      "component": "艸",
+      "form": "艸-1",
+      "anchorX": 0.0305,
+      "anchorY": 0.5823,
+      "scaleX": 0.8621,
+      "scaleY": 0.4354,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "橑",
+      "form": "橑-1",
+      "anchorX": 0.0497,
+      "anchorY": 0.0198,
+      "scaleX": 0.9198,
+      "scaleY": 0.7229,
+      "role": "声",
+      "origin": "remainder",
+      "note": "其余部分按《说文》推定，连接方式与单字形不同，待核"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：只找到主构件"}]
+}

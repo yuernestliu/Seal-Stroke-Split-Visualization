@@ -1,0 +1,124 @@
+[
+ {
+  "bu": "言",
+  "glyphId": "22139_誻_Z_說文‧言部",
+  "char": "誻",
+  "edges": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   6,
+   7,
+   9,
+   10,
+   13,
+   20,
+   22
+  ],
+  "support": 78,
+  "failures": 194,
+  "desc": {
+   "ends": 5,
+   "junctions": 6,
+   "cycles": 2,
+   "parts": 1
+  },
+  "recovered": 5,
+  "recoveredAll": 5
+ },
+ {
+  "bu": "糸",
+  "glyphId": "18823_緇_Z_說文‧糸部",
+  "char": "緇",
+  "edges": [
+   0,
+   1,
+   2,
+   11,
+   12,
+   13,
+   17,
+   18,
+   19,
+   20
+  ],
+  "support": 87,
+  "failures": 150,
+  "desc": {
+   "ends": 4,
+   "junctions": 5,
+   "cycles": 2,
+   "parts": 1
+  },
+  "recovered": 0,
+  "recoveredAll": 0
+ },
+ {
+  "bu": "人",
+  "glyphId": "06935_佗_Z_說文‧人部",
+  "char": "佗",
+  "edges": [
+   10
+  ],
+  "support": 157,
+  "failures": 191,
+  "desc": {
+   "ends": 2,
+   "junctions": 0,
+   "cycles": 0,
+   "parts": 1
+  },
+  "recovered": 65,
+  "recoveredAll": 65
+ },
+ {
+  "bu": "女",
+  "glyphId": "09754_婚_Z_說文‧女部",
+  "char": "婚",
+  "edges": [
+   0,
+   1,
+   5,
+   6,
+   7,
+   8,
+   9,
+   17
+  ],
+  "support": 47,
+  "failures": 190,
+  "desc": {
+   "ends": 4,
+   "junctions": 3,
+   "cycles": 2,
+   "parts": 1
+  },
+  "recovered": 28,
+  "recoveredAll": 28
+ },
+ {
+  "bu": "金",
+  "glyphId": "24368_鍰_Z_說文‧金部",
+  "char": "鍰",
+  "edges": [
+   0,
+   1,
+   2,
+   3,
+   22,
+   25
+  ],
+  "support": 87,
+  "failures": 130,
+  "desc": {
+   "ends": 5,
+   "junctions": 2,
+   "cycles": 0,
+   "parts": 1
+  },
+  "recovered": 0,
+  "recoveredAll": 0
+ }
+]

@@ -1,0 +1,32 @@
+{
+  "glyph": "S11242",
+  "char": "怪",
+  "canvas": [58, 80],
+  "parts": [
+    {
+      "component": "心",
+      "form": "心-1",
+      "anchorX": 0.0172,
+      "anchorY": 0.025,
+      "scaleX": 0.4655,
+      "scaleY": 0.9875,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "圣",
+      "form": "圣-1",
+      "anchorX": 0.3966,
+      "anchorY": 0.0875,
+      "scaleX": 0.569,
+      "scaleY": 0.875,
+      "role": "声",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上"}]
+}

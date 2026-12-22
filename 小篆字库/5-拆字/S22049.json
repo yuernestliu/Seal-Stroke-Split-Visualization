@@ -1,0 +1,32 @@
+{
+  "glyph": "S22049",
+  "char": "詡",
+  "canvas": [59, 80],
+  "parts": [
+    {
+      "component": "言",
+      "form": "言-1",
+      "anchorX": 0.0,
+      "anchorY": 0.1625,
+      "scaleX": 0.4746,
+      "scaleY": 0.85,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "羽",
+      "form": "羽-2",
+      "anchorX": 0.4068,
+      "anchorY": 0.025,
+      "scaleX": 0.5424,
+      "scaleY": 0.9625,
+      "role": "声",
+      "origin": "variant"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：对上（组合变体）"}]
+}

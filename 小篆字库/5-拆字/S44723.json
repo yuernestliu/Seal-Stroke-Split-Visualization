@@ -1,0 +1,33 @@
+{
+  "glyph": "S44723",
+  "char": "𤄫",
+  "canvas": [100, 133],
+  "parts": [
+    {
+      "component": "水",
+      "form": "水-1",
+      "anchorX": 0.0,
+      "anchorY": 0.0075,
+      "scaleX": 0.422,
+      "scaleY": 0.9474,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "旛",
+      "form": "旛-1",
+      "anchorX": 0.35,
+      "anchorY": 0.0451,
+      "scaleX": 0.6,
+      "scaleY": 0.9624,
+      "role": "声",
+      "origin": "remainder",
+      "note": "其余部分按《说文》推定，连接方式与单字形不同，待核"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：只找到主构件"}]
+}

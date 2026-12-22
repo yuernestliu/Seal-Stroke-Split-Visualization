@@ -1,0 +1,32 @@
+{
+  "glyph": "S22017",
+  "char": "詁",
+  "canvas": [64, 80],
+  "parts": [
+    {
+      "component": "言",
+      "form": "言-1",
+      "anchorX": 0.0156,
+      "anchorY": 0.025,
+      "scaleX": 0.4688,
+      "scaleY": 0.975,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "古",
+      "form": "古-1",
+      "anchorX": 0.5,
+      "anchorY": 0.05,
+      "scaleX": 0.4688,
+      "scaleY": 0.9625,
+      "role": "声",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上"}]
+}

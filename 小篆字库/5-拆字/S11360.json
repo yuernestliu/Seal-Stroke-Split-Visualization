@@ -1,0 +1,32 @@
+{
+  "glyph": "S11360",
+  "char": "悠",
+  "canvas": [56, 80],
+  "parts": [
+    {
+      "component": "心",
+      "form": "心-1",
+      "anchorX": 0.3214,
+      "anchorY": 0.0375,
+      "scaleX": 0.5179,
+      "scaleY": 0.5375,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "攸",
+      "form": "攸-2",
+      "anchorX": 0.0536,
+      "anchorY": 0.025,
+      "scaleX": 0.9107,
+      "scaleY": 0.9875,
+      "role": "声",
+      "origin": "variant"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：对上（组合变体）"}]
+}

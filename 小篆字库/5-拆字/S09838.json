@@ -1,0 +1,32 @@
+{
+  "glyph": "S09838",
+  "char": "媮",
+  "canvas": [58, 80],
+  "parts": [
+    {
+      "component": "女",
+      "form": "女-1",
+      "anchorX": 0.0345,
+      "anchorY": 0.025,
+      "scaleX": 0.4138,
+      "scaleY": 0.975,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "俞",
+      "form": "俞-2",
+      "anchorX": 0.3276,
+      "anchorY": 0.025,
+      "scaleX": 0.6207,
+      "scaleY": 0.9625,
+      "role": "声",
+      "origin": "variant"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：对上（组合变体）"}]
+}

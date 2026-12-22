@@ -1,0 +1,33 @@
+{
+  "glyph": "S55618",
+  "char": "𦮺",
+  "canvas": [80, 133],
+  "parts": [
+    {
+      "component": "艸",
+      "form": "艸-1",
+      "anchorX": 0.0375,
+      "anchorY": 0.6316,
+      "scaleX": 0.9,
+      "scaleY": 0.3759,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "私",
+      "form": "私-1",
+      "anchorX": -0.0125,
+      "anchorY": 0.0301,
+      "scaleX": 0.975,
+      "scaleY": 0.6241,
+      "role": "声",
+      "origin": "remainder",
+      "note": "其余部分按《说文》推定，连接方式与单字形不同，待核"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：只找到主构件"}]
+}

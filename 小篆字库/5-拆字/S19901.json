@@ -1,0 +1,32 @@
+{
+  "glyph": "S19901",
+  "char": "臽",
+  "canvas": [52, 80],
+  "parts": [
+    {
+      "component": "人",
+      "form": "人-1",
+      "anchorX": 0.0192,
+      "anchorY": 0.0275,
+      "scaleX": 0.7885,
+      "scaleY": 0.9975,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "臼",
+      "form": "臼-1",
+      "anchorX": 0.1154,
+      "anchorY": 0.025,
+      "scaleX": 0.8462,
+      "scaleY": 0.575,
+      "role": "义",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上"}]
+}

@@ -1,0 +1,32 @@
+{
+  "glyph": "S24271",
+  "char": "錏",
+  "canvas": [66, 78],
+  "parts": [
+    {
+      "component": "金",
+      "form": "金-1",
+      "anchorX": 0.0152,
+      "anchorY": 0.0641,
+      "scaleX": 0.4545,
+      "scaleY": 0.9103,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "亞",
+      "form": "亞-2",
+      "anchorX": 0.4394,
+      "anchorY": 0.0385,
+      "scaleX": 0.5152,
+      "scaleY": 0.9103,
+      "role": "声",
+      "origin": "variant"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：对上（组合变体）"}]
+}

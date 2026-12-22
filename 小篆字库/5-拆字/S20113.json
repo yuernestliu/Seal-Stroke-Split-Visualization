@@ -1,0 +1,32 @@
+{
+  "glyph": "S20113",
+  "char": "苑",
+  "canvas": [52, 80],
+  "parts": [
+    {
+      "component": "艸",
+      "form": "艸-1",
+      "anchorX": 0.0385,
+      "anchorY": 0.675,
+      "scaleX": 0.9231,
+      "scaleY": 0.3375,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "夗",
+      "form": "夗-1",
+      "anchorX": 0.0385,
+      "anchorY": 0.0375,
+      "scaleX": 0.9038,
+      "scaleY": 0.6375,
+      "role": "声",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上"}]
+}

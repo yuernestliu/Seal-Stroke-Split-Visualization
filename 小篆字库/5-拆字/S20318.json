@@ -1,0 +1,32 @@
+{
+  "glyph": "S20318",
+  "char": "莞",
+  "canvas": [50, 80],
+  "parts": [
+    {
+      "component": "艸",
+      "form": "艸-1",
+      "anchorX": 0.02,
+      "anchorY": 0.7,
+      "scaleX": 0.94,
+      "scaleY": 0.325,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "完",
+      "form": "完-1",
+      "anchorX": 0.08,
+      "anchorY": 0.025,
+      "scaleX": 0.82,
+      "scaleY": 0.7875,
+      "role": "声",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上"}]
+}

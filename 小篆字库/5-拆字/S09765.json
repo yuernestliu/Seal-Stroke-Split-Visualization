@@ -1,0 +1,32 @@
+{
+  "glyph": "S09765",
+  "char": "婥",
+  "canvas": [58, 80],
+  "parts": [
+    {
+      "component": "女",
+      "form": "女-2",
+      "anchorX": 0.0345,
+      "anchorY": 0.0625,
+      "scaleX": 0.3448,
+      "scaleY": 0.95,
+      "role": "义",
+      "origin": "variant"
+    },
+    {
+      "component": "卓",
+      "form": "卓-1",
+      "anchorX": 0.431,
+      "anchorY": 0.025,
+      "scaleX": 0.5172,
+      "scaleY": 0.9625,
+      "role": "声",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上（偏旁变体）"}]
+}

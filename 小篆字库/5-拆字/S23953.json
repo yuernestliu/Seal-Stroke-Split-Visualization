@@ -1,0 +1,21 @@
+{
+  "glyph": "S23953",
+  "char": "金",
+  "canvas": [54, 80],
+  "parts": [
+    {
+      "component": "金",
+      "form": "金-1",
+      "anchorX": 0.0,
+      "anchorY": 0.025,
+      "scaleX": 0.9815,
+      "scaleY": 0.975,
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：部首本字"}]
+}

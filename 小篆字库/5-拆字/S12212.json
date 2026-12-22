@@ -1,0 +1,32 @@
+{
+  "glyph": "S12212",
+  "char": "援",
+  "canvas": [62, 80],
+  "parts": [
+    {
+      "component": "手",
+      "form": "手-1",
+      "anchorX": 0.0161,
+      "anchorY": 0.0375,
+      "scaleX": 0.3871,
+      "scaleY": 0.9875,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "爰",
+      "form": "爰-2",
+      "anchorX": 0.371,
+      "anchorY": 0.05,
+      "scaleX": 0.5968,
+      "scaleY": 0.9375,
+      "role": "声",
+      "origin": "variant"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：对上（组合变体）"}]
+}

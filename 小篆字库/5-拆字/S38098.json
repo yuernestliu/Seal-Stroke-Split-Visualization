@@ -1,0 +1,32 @@
+{
+  "glyph": "S38098",
+  "char": "𢝊",
+  "canvas": [73, 133],
+  "parts": [
+    {
+      "component": "心",
+      "form": "心-1",
+      "anchorX": 0.1781,
+      "anchorY": 0.0075,
+      "scaleX": 0.6438,
+      "scaleY": 0.5188,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "頁",
+      "form": "頁-1",
+      "anchorX": 0.0137,
+      "anchorY": 0.015,
+      "scaleX": 0.9589,
+      "scaleY": 0.985,
+      "role": "义",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上"}]
+}

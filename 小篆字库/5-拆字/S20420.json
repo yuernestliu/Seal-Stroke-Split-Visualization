@@ -1,0 +1,32 @@
+{
+  "glyph": "S20420",
+  "char": "萄",
+  "canvas": [53, 80],
+  "parts": [
+    {
+      "component": "艸",
+      "form": "艸-1",
+      "anchorX": 0.0943,
+      "anchorY": 0.025,
+      "scaleX": 0.8491,
+      "scaleY": 0.975,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "匋",
+      "form": "匋-1",
+      "anchorX": 0.0189,
+      "anchorY": 0.2875,
+      "scaleX": 0.8113,
+      "scaleY": 0.7375,
+      "role": "声",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上"}]
+}

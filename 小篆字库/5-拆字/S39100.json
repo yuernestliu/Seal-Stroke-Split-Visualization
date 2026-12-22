@@ -1,0 +1,33 @@
+{
+  "glyph": "S39100",
+  "char": "𢬴",
+  "canvas": [102, 133],
+  "parts": [
+    {
+      "component": "手",
+      "form": "手-1",
+      "anchorX": 0.0098,
+      "anchorY": 0.015,
+      "scaleX": 0.3824,
+      "scaleY": 0.9925,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "𦔮",
+      "form": null,
+      "anchorX": 0.4118,
+      "anchorY": 0.0226,
+      "scaleX": 0.5686,
+      "scaleY": 0.8797,
+      "role": "声",
+      "origin": "remainder",
+      "note": "《说文》所说构件，部件库里还没有它的写法"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：有模板的构件对上"}]
+}

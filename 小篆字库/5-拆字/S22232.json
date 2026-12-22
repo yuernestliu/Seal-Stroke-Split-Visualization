@@ -1,0 +1,32 @@
+{
+  "glyph": "S22232",
+  "char": "謘",
+  "canvas": [58, 80],
+  "parts": [
+    {
+      "component": "言",
+      "form": "言-1",
+      "anchorX": 0.0,
+      "anchorY": 0.0625,
+      "scaleX": 0.4655,
+      "scaleY": 0.95,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "屖",
+      "form": "屖-1",
+      "anchorX": 0.431,
+      "anchorY": 0.05,
+      "scaleX": 0.5517,
+      "scaleY": 0.95,
+      "role": "声",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上"}]
+}

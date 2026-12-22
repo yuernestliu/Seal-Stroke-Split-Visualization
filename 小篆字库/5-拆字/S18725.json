@@ -1,0 +1,32 @@
+{
+  "glyph": "S18725",
+  "char": "絥",
+  "canvas": [60, 80],
+  "parts": [
+    {
+      "component": "糸",
+      "form": "糸-1",
+      "anchorX": 0.0333,
+      "anchorY": 0.0375,
+      "scaleX": 0.35,
+      "scaleY": 0.9625,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "伏",
+      "form": "伏-1",
+      "anchorX": 0.35,
+      "anchorY": 0.025,
+      "scaleX": 0.6167,
+      "scaleY": 0.9125,
+      "role": "声",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上"}]
+}

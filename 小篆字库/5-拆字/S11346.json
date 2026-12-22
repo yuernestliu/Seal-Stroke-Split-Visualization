@@ -1,0 +1,32 @@
+{
+  "glyph": "S11346",
+  "char": "悒",
+  "canvas": [61, 80],
+  "parts": [
+    {
+      "component": "心",
+      "form": "心-1",
+      "anchorX": 0.0164,
+      "anchorY": 0.025,
+      "scaleX": 0.459,
+      "scaleY": 1.0,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "邑",
+      "form": "邑-1",
+      "anchorX": 0.4918,
+      "anchorY": 0.0375,
+      "scaleX": 0.459,
+      "scaleY": 0.9,
+      "role": "声",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上"}]
+}

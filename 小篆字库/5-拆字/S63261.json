@@ -1,0 +1,33 @@
+{
+  "glyph": "S63261",
+  "char": "𨦕",
+  "canvas": [104, 133],
+  "parts": [
+    {
+      "component": "金",
+      "form": "金-1",
+      "anchorX": 0.0192,
+      "anchorY": 0.4962,
+      "scaleX": 0.8654,
+      "scaleY": 0.5038,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "㓝",
+      "form": "㓝-1",
+      "anchorX": 0.0096,
+      "anchorY": 0.015,
+      "scaleX": 0.9615,
+      "scaleY": 0.6466,
+      "role": "声",
+      "origin": "remainder",
+      "note": "其余部分按《说文》推定，连接方式与单字形不同，待核"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：只找到主构件"}]
+}

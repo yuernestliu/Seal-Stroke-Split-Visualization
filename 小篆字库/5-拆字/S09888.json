@@ -1,0 +1,32 @@
+{
+  "glyph": "S09888",
+  "char": "嫠",
+  "canvas": [52, 80],
+  "parts": [
+    {
+      "component": "女",
+      "form": "女-1",
+      "anchorX": 0.2308,
+      "anchorY": 0.025,
+      "scaleX": 0.6923,
+      "scaleY": 0.5475,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "𠩺",
+      "form": "𠩺-1",
+      "anchorX": 0.0,
+      "anchorY": 0.0375,
+      "scaleX": 0.9615,
+      "scaleY": 0.9875,
+      "role": "声",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上"}]
+}

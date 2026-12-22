@@ -1,0 +1,32 @@
+{
+  "glyph": "S24147",
+  "char": "銓",
+  "canvas": [65, 78],
+  "parts": [
+    {
+      "component": "金",
+      "form": "金-1",
+      "anchorX": 0.0154,
+      "anchorY": 0.0385,
+      "scaleX": 0.4769,
+      "scaleY": 0.9231,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "全",
+      "form": "全-2",
+      "anchorX": 0.4923,
+      "anchorY": 0.0641,
+      "scaleX": 0.4769,
+      "scaleY": 0.9103,
+      "role": "声",
+      "origin": "variant"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：对上（组合变体）"}]
+}

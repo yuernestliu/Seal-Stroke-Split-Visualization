@@ -1,0 +1,32 @@
+{
+  "glyph": "S06939",
+  "char": "佛",
+  "canvas": [57, 80],
+  "parts": [
+    {
+      "component": "人",
+      "form": "人-2",
+      "anchorX": 0.0702,
+      "anchorY": 0.05,
+      "scaleX": 0.2982,
+      "scaleY": 0.8875,
+      "role": "义",
+      "origin": "variant"
+    },
+    {
+      "component": "弗",
+      "form": "弗-1",
+      "anchorX": 0.3509,
+      "anchorY": 0.0375,
+      "scaleX": 0.5965,
+      "scaleY": 0.9875,
+      "role": "声",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上（偏旁变体）"}]
+}

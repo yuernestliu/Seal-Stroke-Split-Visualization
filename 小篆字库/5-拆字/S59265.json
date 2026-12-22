@@ -1,0 +1,32 @@
+{
+  "glyph": "S59265",
+  "char": "𧧹",
+  "canvas": [98, 133],
+  "parts": [
+    {
+      "component": "言",
+      "form": "言-1",
+      "anchorX": 0.3265,
+      "anchorY": 0.015,
+      "scaleX": 0.602,
+      "scaleY": 0.609,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "伿",
+      "form": "伿-1",
+      "anchorX": 0.0,
+      "anchorY": 0.0226,
+      "scaleX": 0.9694,
+      "scaleY": 0.9774,
+      "role": "声",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上"}]
+}

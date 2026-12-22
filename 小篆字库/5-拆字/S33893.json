@@ -1,0 +1,33 @@
+{
+  "glyph": "S33893",
+  "char": "𡛝",
+  "canvas": [89, 133],
+  "parts": [
+    {
+      "component": "女",
+      "form": "女-1",
+      "anchorX": 0.4494,
+      "anchorY": 0.0075,
+      "scaleX": 0.5281,
+      "scaleY": 1.0075,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "𣦼",
+      "form": null,
+      "anchorX": 0.0112,
+      "anchorY": 0.0677,
+      "scaleX": 0.4045,
+      "scaleY": 0.9323,
+      "role": "声",
+      "origin": "remainder",
+      "note": "《说文》所说构件，部件库里还没有它的写法"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：有模板的构件对上"}]
+}

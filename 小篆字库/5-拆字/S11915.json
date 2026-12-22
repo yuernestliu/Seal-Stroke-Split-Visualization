@@ -1,0 +1,42 @@
+{
+  "glyph": "S11915",
+  "char": "拋",
+  "canvas": [57, 80],
+  "parts": [
+    {
+      "component": "手",
+      "form": "手-1",
+      "anchorX": 0.0175,
+      "anchorY": 0.0375,
+      "scaleX": 0.3684,
+      "scaleY": 0.975,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "尤",
+      "form": "尤-1",
+      "anchorX": 0.2702,
+      "anchorY": 0.075,
+      "scaleX": 0.3614,
+      "scaleY": 0.8625,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "力",
+      "form": "力-1",
+      "anchorX": 0.4561,
+      "anchorY": 0.0375,
+      "scaleX": 0.5088,
+      "scaleY": 0.9375,
+      "role": "义",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：有模板的构件对上"}]
+}

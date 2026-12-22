@@ -1,0 +1,32 @@
+{
+  "glyph": "S14339",
+  "char": "汃",
+  "canvas": [74, 106],
+  "parts": [
+    {
+      "component": "水",
+      "form": "水-1",
+      "anchorX": 0.0,
+      "anchorY": 0.0189,
+      "scaleX": 0.4865,
+      "scaleY": 1.0,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "八",
+      "form": "八-1",
+      "anchorX": 0.527,
+      "anchorY": 0.066,
+      "scaleX": 0.4189,
+      "scaleY": 0.9245,
+      "role": "声",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上"}]
+}

@@ -1,0 +1,32 @@
+{
+  "glyph": "S11236",
+  "char": "怤",
+  "canvas": [56, 80],
+  "parts": [
+    {
+      "component": "心",
+      "form": "心-1",
+      "anchorX": 0.1429,
+      "anchorY": 0.0125,
+      "scaleX": 0.8036,
+      "scaleY": 0.5625,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "付",
+      "form": "付-1",
+      "anchorX": 0.0179,
+      "anchorY": 0.525,
+      "scaleX": 0.9464,
+      "scaleY": 0.4875,
+      "role": "声",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上"}]
+}

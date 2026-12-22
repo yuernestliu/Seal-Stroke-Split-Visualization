@@ -1,0 +1,33 @@
+{
+  "glyph": "S20899",
+  "char": "藣",
+  "canvas": [50, 80],
+  "parts": [
+    {
+      "component": "艸",
+      "form": "艸-1",
+      "anchorX": 0.1,
+      "anchorY": 0.2375,
+      "scaleX": 0.84,
+      "scaleY": 0.775,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "罷",
+      "form": "罷-1",
+      "anchorX": 0.02,
+      "anchorY": 0.0375,
+      "scaleX": 0.94,
+      "scaleY": 0.9625,
+      "role": "声",
+      "origin": "remainder",
+      "note": "其余部分按《说文》推定，连接方式与单字形不同，待核"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：只找到主构件"}]
+}

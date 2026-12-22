@@ -1,0 +1,32 @@
+{
+  "glyph": "S20274",
+  "char": "荲",
+  "canvas": [49, 80],
+  "parts": [
+    {
+      "component": "艸",
+      "form": "艸-1",
+      "anchorX": 0.0408,
+      "anchorY": 0.5625,
+      "scaleX": 0.9184,
+      "scaleY": 0.4625,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "里",
+      "form": "里-1",
+      "anchorX": 0.0204,
+      "anchorY": 0.025,
+      "scaleX": 0.9184,
+      "scaleY": 0.6,
+      "role": "声",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上"}]
+}

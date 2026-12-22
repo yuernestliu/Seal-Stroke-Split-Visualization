@@ -1,0 +1,32 @@
+{
+  "glyph": "S07043",
+  "char": "促",
+  "canvas": [62, 80],
+  "parts": [
+    {
+      "component": "人",
+      "form": "人-1",
+      "anchorX": 0.0161,
+      "anchorY": 0.025,
+      "scaleX": 0.3548,
+      "scaleY": 0.9625,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "足",
+      "form": "足-1",
+      "anchorX": 0.3871,
+      "anchorY": 0.2,
+      "scaleX": 0.5806,
+      "scaleY": 0.8125,
+      "role": "声",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上"}]
+}

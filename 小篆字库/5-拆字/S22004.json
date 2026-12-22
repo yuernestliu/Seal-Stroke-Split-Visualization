@@ -1,0 +1,33 @@
+{
+  "glyph": "S22004",
+  "char": "訴",
+  "canvas": [66, 80],
+  "parts": [
+    {
+      "component": "言",
+      "form": "言-2",
+      "anchorX": 0.0455,
+      "anchorY": 0.075,
+      "scaleX": 0.4394,
+      "scaleY": 0.8125,
+      "role": "义",
+      "origin": "variant"
+    },
+    {
+      "component": "厈",
+      "form": null,
+      "anchorX": 0.0909,
+      "anchorY": 0.025,
+      "scaleX": 0.8788,
+      "scaleY": 0.9875,
+      "role": "声",
+      "origin": "remainder",
+      "note": "《说文》所说构件，部件库里还没有它的写法"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：有模板的构件对上（偏旁变体）"}]
+}

@@ -1,0 +1,33 @@
+{
+  "glyph": "S13909",
+  "char": "檕",
+  "canvas": [51, 80],
+  "parts": [
+    {
+      "component": "木",
+      "form": "木-1",
+      "anchorX": 0.1569,
+      "anchorY": 0.025,
+      "scaleX": 0.5686,
+      "scaleY": 0.45,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "毄",
+      "form": "毄-1",
+      "anchorX": 0.0,
+      "anchorY": 0.3875,
+      "scaleX": 0.9608,
+      "scaleY": 0.6375,
+      "role": "声",
+      "origin": "remainder",
+      "note": "其余部分按《说文》推定，连接方式与单字形不同，待核"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：只找到主构件"}]
+}

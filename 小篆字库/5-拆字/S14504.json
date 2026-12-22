@@ -1,0 +1,32 @@
+{
+  "glyph": "S14504",
+  "char": "注",
+  "canvas": [63, 80],
+  "parts": [
+    {
+      "component": "水",
+      "form": "水-1",
+      "anchorX": 0.0,
+      "anchorY": 0.0375,
+      "scaleX": 0.4603,
+      "scaleY": 0.9625,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "主",
+      "form": "主-1",
+      "anchorX": 0.3968,
+      "anchorY": 0.225,
+      "scaleX": 0.5556,
+      "scaleY": 0.8,
+      "role": "声",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上"}]
+}

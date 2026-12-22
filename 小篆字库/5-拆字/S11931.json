@@ -1,0 +1,32 @@
+{
+  "glyph": "S11931",
+  "char": "招",
+  "canvas": [48, 80],
+  "parts": [
+    {
+      "component": "手",
+      "form": "手-1",
+      "anchorX": 0.0208,
+      "anchorY": 0.0375,
+      "scaleX": 0.4583,
+      "scaleY": 0.975,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "召",
+      "form": "召-1",
+      "anchorX": 0.4583,
+      "anchorY": 0.2,
+      "scaleX": 0.5208,
+      "scaleY": 0.8125,
+      "role": "义",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上"}]
+}

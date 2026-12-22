@@ -1,0 +1,32 @@
+{
+  "glyph": "S20080",
+  "char": "芰",
+  "canvas": [55, 80],
+  "parts": [
+    {
+      "component": "艸",
+      "form": "艸-1",
+      "anchorX": 0.1455,
+      "anchorY": 0.025,
+      "scaleX": 0.7636,
+      "scaleY": 0.9875,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "支",
+      "form": "支-1",
+      "anchorX": 0.0,
+      "anchorY": 0.4775,
+      "scaleX": 0.9455,
+      "scaleY": 0.5225,
+      "role": "声",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上"}]
+}

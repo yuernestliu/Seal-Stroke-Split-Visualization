@@ -1,0 +1,32 @@
+{
+  "glyph": "S24180",
+  "char": "銴",
+  "canvas": [52, 80],
+  "parts": [
+    {
+      "component": "金",
+      "form": "金-1",
+      "anchorX": 0.0962,
+      "anchorY": 0.025,
+      "scaleX": 0.8462,
+      "scaleY": 0.55,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "折",
+      "form": "折-1",
+      "anchorX": 0.0192,
+      "anchorY": 0.5125,
+      "scaleX": 0.9231,
+      "scaleY": 0.5,
+      "role": "声",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上"}]
+}

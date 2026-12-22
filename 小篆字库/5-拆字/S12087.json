@@ -1,0 +1,33 @@
+{
+  "glyph": "S12087",
+  "char": "捷",
+  "canvas": [57, 80],
+  "parts": [
+    {
+      "component": "手",
+      "form": "手-1",
+      "anchorX": 0.0175,
+      "anchorY": 0.0375,
+      "scaleX": 0.6491,
+      "scaleY": 0.9875,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "疌",
+      "form": "疌-1",
+      "anchorX": 0.4035,
+      "anchorY": 0.1375,
+      "scaleX": 0.5614,
+      "scaleY": 0.85,
+      "role": "声",
+      "origin": "remainder",
+      "note": "其余部分按《说文》推定，连接方式与单字形不同，待核"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：只找到主构件"}]
+}

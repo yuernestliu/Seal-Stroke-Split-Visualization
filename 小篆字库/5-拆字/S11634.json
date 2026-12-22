@@ -1,0 +1,33 @@
+{
+  "glyph": "S11634",
+  "char": "憲",
+  "canvas": [51, 80],
+  "parts": [
+    {
+      "component": "心",
+      "form": "心-1",
+      "anchorX": 0.1765,
+      "anchorY": 0.025,
+      "scaleX": 0.6078,
+      "scaleY": 0.475,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "害",
+      "form": null,
+      "anchorX": 0.0196,
+      "anchorY": 0.075,
+      "scaleX": 0.9216,
+      "scaleY": 0.95,
+      "role": "声",
+      "origin": "remainder",
+      "note": "《说文》所说构件，部件库里还没有它的写法"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：只找到主构件"}]
+}

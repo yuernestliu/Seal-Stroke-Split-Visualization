@@ -1,0 +1,33 @@
+{
+  "glyph": "S22265",
+  "char": "謹",
+  "canvas": [68, 80],
+  "parts": [
+    {
+      "component": "言",
+      "form": "言-1",
+      "anchorX": 0.0147,
+      "anchorY": 0.025,
+      "scaleX": 0.4559,
+      "scaleY": 0.9375,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "堇",
+      "form": "堇-1",
+      "anchorX": 0.4118,
+      "anchorY": 0.075,
+      "scaleX": 0.5441,
+      "scaleY": 0.95,
+      "role": "声",
+      "origin": "remainder",
+      "note": "其余部分按《说文》推定，连接方式与单字形不同，待核"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：只找到主构件"}]
+}

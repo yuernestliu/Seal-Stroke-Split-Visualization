@@ -1,0 +1,32 @@
+{
+  "glyph": "S13518",
+  "char": "椎",
+  "canvas": [56, 80],
+  "parts": [
+    {
+      "component": "木",
+      "form": "木-1",
+      "anchorX": 0.0179,
+      "anchorY": 0.0375,
+      "scaleX": 0.4286,
+      "scaleY": 0.9875,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "隹",
+      "form": "隹-2",
+      "anchorX": 0.4821,
+      "anchorY": 0.075,
+      "scaleX": 0.5,
+      "scaleY": 0.925,
+      "role": "声",
+      "origin": "variant"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：对上（组合变体）"}]
+}

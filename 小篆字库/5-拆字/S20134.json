@@ -1,0 +1,32 @@
+{
+  "glyph": "S20134",
+  "char": "苦",
+  "canvas": [52, 80],
+  "parts": [
+    {
+      "component": "艸",
+      "form": "艸-1",
+      "anchorX": 0.0577,
+      "anchorY": 0.575,
+      "scaleX": 0.8846,
+      "scaleY": 0.4375,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "古",
+      "form": "古-1",
+      "anchorX": 0.0192,
+      "anchorY": 0.025,
+      "scaleX": 0.9423,
+      "scaleY": 0.7125,
+      "role": "声",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上"}]
+}

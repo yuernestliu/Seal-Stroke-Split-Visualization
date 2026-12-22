@@ -1,0 +1,33 @@
+{
+  "glyph": "S24156",
+  "char": "銜",
+  "canvas": [60, 80],
+  "parts": [
+    {
+      "component": "金",
+      "form": "金-1",
+      "anchorX": 0.1667,
+      "anchorY": 0.225,
+      "scaleX": 0.6867,
+      "scaleY": 0.7375,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "行",
+      "form": "行-1",
+      "anchorX": 0.0167,
+      "anchorY": 0.025,
+      "scaleX": 0.95,
+      "scaleY": 0.9875,
+      "role": "义",
+      "origin": "remainder",
+      "note": "其余部分按《说文》推定，连接方式与单字形不同，待核"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：只找到主构件"}]
+}

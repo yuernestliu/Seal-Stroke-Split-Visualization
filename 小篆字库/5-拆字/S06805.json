@@ -1,0 +1,32 @@
+{
+  "glyph": "S06805",
+  "char": "仕",
+  "canvas": [58, 80],
+  "parts": [
+    {
+      "component": "人",
+      "form": "人-1",
+      "anchorX": 0.0,
+      "anchorY": 0.025,
+      "scaleX": 0.431,
+      "scaleY": 0.95,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "士",
+      "form": "士-1",
+      "anchorX": 0.3621,
+      "anchorY": 0.3125,
+      "scaleX": 0.6034,
+      "scaleY": 0.7125,
+      "role": "义",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上"}]
+}

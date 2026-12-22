@@ -1,0 +1,18 @@
+name: 校验
+on:
+  push:
+  pull_request:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: 检查部件与拆字的格式和相互引用
+        run: python 工具/校验.py
+      - name: 单元测试
+        run: python -m unittest discover -s 工具/测试
+      - name: 6-分析 能从当前数据重新生成
+        run: python 工具/生成分析.py --不算拟合度

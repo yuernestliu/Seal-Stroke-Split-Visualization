@@ -1,0 +1,21 @@
+{
+  "glyph": "S20024",
+  "char": "艸",
+  "canvas": [53, 80],
+  "parts": [
+    {
+      "component": "艸",
+      "form": "艸-1",
+      "anchorX": 0.0189,
+      "anchorY": 0.025,
+      "scaleX": 0.9245,
+      "scaleY": 1.0,
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：部首本字"}]
+}

@@ -1,0 +1,33 @@
+{
+  "glyph": "S20965",
+  "char": "蘥",
+  "canvas": [56, 80],
+  "parts": [
+    {
+      "component": "艸",
+      "form": "艸-1",
+      "anchorX": 0.0536,
+      "anchorY": 0.7,
+      "scaleX": 0.7857,
+      "scaleY": 0.3,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "龠",
+      "form": "龠-1",
+      "anchorX": 0.0,
+      "anchorY": 0.025,
+      "scaleX": 0.9643,
+      "scaleY": 0.7875,
+      "role": "声",
+      "origin": "remainder",
+      "note": "其余部分按《说文》推定，连接方式与单字形不同，待核"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：只找到主构件"}]
+}

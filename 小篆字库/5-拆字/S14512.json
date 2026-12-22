@@ -1,0 +1,32 @@
+{
+  "glyph": "S14512",
+  "char": "泰",
+  "canvas": [54, 80],
+  "parts": [
+    {
+      "component": "水",
+      "form": "水-1",
+      "anchorX": 0.1056,
+      "anchorY": 0.0375,
+      "scaleX": 0.6167,
+      "scaleY": 0.6375,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "其余",
+      "form": null,
+      "anchorX": 0.0185,
+      "anchorY": 0.025,
+      "scaleX": 0.9444,
+      "scaleY": 0.925,
+      "origin": "remainder",
+      "note": "未分开的其余部分，《说文》构件：未知"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：只找到主构件"}]
+}

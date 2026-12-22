@@ -1,0 +1,32 @@
+{
+  "glyph": "S13109",
+  "char": "杵",
+  "canvas": [56, 80],
+  "parts": [
+    {
+      "component": "木",
+      "form": "木-1",
+      "anchorX": 0.0179,
+      "anchorY": 0.0625,
+      "scaleX": 0.4464,
+      "scaleY": 0.9375,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "午",
+      "form": "午-2",
+      "anchorX": 0.4821,
+      "anchorY": 0.025,
+      "scaleX": 0.4821,
+      "scaleY": 0.9875,
+      "role": "声",
+      "origin": "variant"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：对上（组合变体）"}]
+}

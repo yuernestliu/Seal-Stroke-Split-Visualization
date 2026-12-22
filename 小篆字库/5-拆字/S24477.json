@@ -1,0 +1,32 @@
+{
+  "glyph": "S24477",
+  "char": "鏝",
+  "canvas": [64, 80],
+  "parts": [
+    {
+      "component": "金",
+      "form": "金-1",
+      "anchorX": 0.0156,
+      "anchorY": 0.0375,
+      "scaleX": 0.9531,
+      "scaleY": 0.9625,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "曼",
+      "form": "曼-1",
+      "anchorX": 0.0312,
+      "anchorY": 0.075,
+      "scaleX": 0.8438,
+      "scaleY": 0.815,
+      "role": "声",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上"}]
+}

@@ -1,0 +1,32 @@
+{
+  "glyph": "S14738",
+  "char": "淒",
+  "canvas": [59, 80],
+  "parts": [
+    {
+      "component": "水",
+      "form": "水-1",
+      "anchorX": 0.0,
+      "anchorY": 0.05,
+      "scaleX": 0.4407,
+      "scaleY": 0.975,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "妻",
+      "form": "妻-2",
+      "anchorX": 0.3898,
+      "anchorY": 0.025,
+      "scaleX": 0.5763,
+      "scaleY": 1.0,
+      "role": "声",
+      "origin": "variant"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：对上（组合变体）"}]
+}

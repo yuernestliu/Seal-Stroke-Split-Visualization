@@ -1,0 +1,32 @@
+{
+  "glyph": "S18794",
+  "char": "綪",
+  "canvas": [52, 80],
+  "parts": [
+    {
+      "component": "糸",
+      "form": "糸-1",
+      "anchorX": 0.0192,
+      "anchorY": 0.05,
+      "scaleX": 0.4038,
+      "scaleY": 0.9625,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "其余",
+      "form": null,
+      "anchorX": 0.3846,
+      "anchorY": 0.025,
+      "scaleX": 0.5769,
+      "scaleY": 0.975,
+      "origin": "remainder",
+      "note": "未分开的其余部分，《说文》构件：未知"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：只找到主构件"}]
+}

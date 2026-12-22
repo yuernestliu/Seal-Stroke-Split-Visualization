@@ -1,0 +1,33 @@
+{
+  "glyph": "S09567",
+  "char": "妟",
+  "canvas": [44, 80],
+  "parts": [
+    {
+      "component": "女",
+      "form": "女-1",
+      "anchorX": 0.0455,
+      "anchorY": 0.025,
+      "scaleX": 0.9318,
+      "scaleY": 0.7475,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "日",
+      "form": "日-1",
+      "anchorX": 0.2045,
+      "anchorY": 0.7225,
+      "scaleX": 0.6136,
+      "scaleY": 0.29,
+      "role": "义",
+      "origin": "remainder",
+      "note": "其余部分按《说文》推定，连接方式与单字形不同，待核"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：只找到主构件"}]
+}

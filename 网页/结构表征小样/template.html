@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小篆结构表征小样</title>
+<meta name="claude:search" content="小篆（说文篆文）结构化表征的研究小样：15 个字的骨架图、构件标注和由程序推出的构件关系，可逐字切换查看节点、笔画与构件。页面还汇总了假设检验结果、镜像检测、数据分层方案和相关文献，形式类似一份带交互图的研究报告。">
+<style>/*__FONT__*/</style>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1217);--ink:light-dark(#10131a,#e7e9ec);--mute:light-dark(#596170,#9da6b2);--rule:light-dark(#e2e5e9,#272d36);--soft:light-dark(#f4f6f8,#171b22);--car:light-dark(#c1121f,#ff6b6b);--pru:light-dark(#0b4f8a,#6fb0ee);--och:light-dark(#9a6400,#e2a94a);--inv:0}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark;--inv:1}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--inv:1}}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "PingFang SC","Hiragino Sans GB","Noto Sans SC","Microsoft YaHei",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.big{font-family:"Noto Serif SC","Songti SC","STSong",serif;font-weight:600}
+h1{font-size:clamp(30px,4.4vw,48px);line-height:1.12;margin:.2em 0 .45em;max-width:22em}
+h2{font-size:clamp(24px,3vw,34px);line-height:1.15;margin:0 0 .5em}
+h3{font-size:17px;margin:1.3em 0 .4em}
+p{margin:.5em 0;max-width:68ch}
+a{color:var(--pru)}
+.band{padding-block:clamp(28px,4vw,60px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.rule{border-top:1px solid var(--rule)}
+.lead{font-size:17px;color:var(--ink)}
+.small{font-size:14px;color:var(--mute)}
+.nav{display:flex;gap:18px;overflow-x:auto;padding:10px max(5vw,16px);border-bottom:1px solid var(--rule);font-size:14px;white-space:nowrap}
+.nav a{flex:none;color:var(--mute);text-decoration:none}.nav a:hover{color:var(--ink)}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-top:22px}
+.fig{border-top:3px solid var(--ink);padding-top:8px}
+.fig b{display:block;font-size:clamp(30px,4vw,42px);line-height:1.1;font-family:"Noto Serif SC",serif}
+.fig.hot{border-color:var(--car)}.fig.hot b{color:var(--car)}
+.fig span{font-size:14px;color:var(--mute)}
+.viewer{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(16px,3vw,40px);align-items:start}
+@media(max-width:820px){.viewer{grid-template-columns:minmax(0,1fr)}}
+.stage{background:var(--soft);border-radius:6px;padding:12px}
+#big{width:100%;height:min(60vh,520px);display:block}
+.ctrl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px;font-size:14px;color:var(--mute)}
+.ctrl .grp{display:flex;gap:4px;align-items:center;margin-right:10px}
+button{font:inherit;color:inherit;background:var(--bg);border:1px solid var(--rule);border-radius:6px;min-height:44px;padding:6px 12px;cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+button:focus-visible{outline:3px solid var(--pru);outline-offset:2px}
+.strip{display:flex;gap:6px;overflow-x:auto;padding:12px 0 4px}
+.strip button{flex:none;display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 8px;min-width:58px}
+.strip svg{height:44px;width:40px}
+.strip span{font-size:15px}
+.charhead{display:flex;gap:14px;align-items:center}
+.bigchar{font-size:64px;line-height:1;font-family:"Noto Serif SC",serif}
+.sw{font-family:"Noto Serif SC","Songti SC",serif;font-size:17px;border-left:3px solid var(--ink);padding-left:12px;margin:.3em 0}
+.comps{display:flex;flex-direction:column;gap:6px}
+.comps button{text-align:left;display:flex;gap:10px;align-items:center}
+.sq{width:14px;height:14px;border-radius:3px;flex:none}
+.rel{border-top:1px solid var(--rule);padding:8px 0}
+.rel b{font-size:16px}
+.chip{display:inline-block;font-size:13px;padding:2px 8px;border-radius:99px;background:var(--soft);margin:2px 4px 2px 0}
+.chip.hot{background:var(--car);color:#fff}
+.contacts{display:flex;flex-direction:column;gap:4px;margin-top:6px}
+.contacts button{text-align:left;min-height:40px;font-size:14px;padding:4px 10px}
+.contacts button[aria-pressed=true]{background:var(--car);border-color:var(--car);color:#fff}
+.img{filter:invert(var(--inv))}
+.rows{display:flex;flex-direction:column}
+.prow{display:grid;grid-template-columns:72px minmax(0,1fr) minmax(0,1.6fr) 70px;gap:14px;align-items:center;border-top:1px solid var(--rule);padding:12px 0}
+@media(max-width:700px){.prow{grid-template-columns:56px minmax(0,1fr)}.prow .seq{grid-column:1/-1}}
+.prow svg{height:72px;width:100%}
+.seq{display:flex;flex-wrap:wrap;align-items:center;gap:4px;font-size:15px}
+.seq .n{padding:3px 10px;border-radius:4px;background:var(--soft)}
+.seq .n.g{background:var(--car);color:#fff}
+.seq i{color:var(--mute);font-style:normal}
+.ok{color:var(--car);font-weight:600}
+.groups{display:flex;flex-direction:column;gap:26px}
+.thumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(86px,1fr));gap:8px}
+.th{background:var(--soft);border-radius:6px;padding:6px;text-align:center;font-size:13px;color:var(--mute)}
+.th svg{height:84px;width:100%;display:block}
+.th b{color:var(--ink);font-size:15px;font-weight:600}
+.th.diff{outline:2px solid var(--och)}
+.mrow{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr) 8em;gap:12px;align-items:center;border-top:1px solid var(--rule);padding:10px 0}
+@media(max-width:600px){.mrow{grid-template-columns:minmax(0,1fr)}}
+.bar{height:14px;border-radius:2px;background:var(--mute);margin:3px 0}
+.bar.m{background:var(--car)}
+.bars span{font-size:13px;color:var(--mute)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:8px 10px;border-top:1px solid var(--rule)}
+th{font-weight:600;color:var(--mute);font-size:14px}
+pre{background:var(--soft);padding:14px;border-radius:6px;font-size:13px;line-height:1.5;max-height:420px;overflow:auto}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(16px,3vw,40px)}
+@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
+.lit{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px 32px}
+.lit h3{margin-top:.6em}
+.lit ul{margin:0;padding-left:1.1em}.lit li{margin:.35em 0;font-size:15px}
+ul.plain{padding-left:1.1em}ul.plain li{margin:.4em 0}
+footer{font-size:14px;color:var(--mute)}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+.bviz{--s1:#0e3d7e;--s2:#1b64be;--s3:#257de0;--s4:#519ced;--s5:#84b9f3;--t1:#fff;--t2:#fff;--t3:#fff;--t4:#10131a;--t5:#10131a}
+@media (prefers-color-scheme:dark){.bviz{--s1:#cce3fd;--s2:#9dc8f7;--s3:#6aabf1;--s4:#2370cd;--s5:#1757ac;--t1:#10131a;--t2:#10131a;--t3:#10131a;--t4:#fff;--t5:#fff}}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--ink);margin:14px 0 8px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.sbrow{display:grid;grid-template-columns:3.2em minmax(0,1fr) 3.4em;gap:10px;align-items:center;padding:5px 0}
+.sbrow b{font-family:"Noto Serif SC",serif;font-size:18px}
+.sbrow .n{font-size:13px;color:var(--mute);text-align:right;font-variant-numeric:tabular-nums}
+.sbtrack{display:flex;gap:2px;height:26px}
+.seg{height:100%;border-radius:4px;font-size:12px;line-height:26px;padding-left:6px;white-space:nowrap;overflow:visible;cursor:default;min-width:2px}
+.seg:focus-visible{outline:2px solid var(--ink);outline-offset:1px}
+.tip{position:fixed;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;padding:6px 9px;border-radius:6px;max-width:260px;z-index:9;display:none}
+.bgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(76px,1fr));gap:8px;margin-top:12px}
+.bgrid button{display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 4px;min-height:44px}
+.bgrid svg{height:66px;width:100%}
+.bgrid span{font-family:"Noto Serif SC",serif;font-size:16px}
+.bdet{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:20px;align-items:start;margin-top:16px;background:var(--soft);border-radius:6px;padding:14px}
+@media(max-width:620px){.bdet{grid-template-columns:minmax(0,1fr)}}
+.bdet svg{width:100%;max-height:260px}
+.pair{display:flex;gap:10px;align-items:flex-end}.pair figure{margin:0;text-align:center;font-size:13px;color:var(--mute)}.pair svg{height:110px;width:auto;max-width:120px;display:block}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-top:10px}
+.card{border-top:3px solid var(--ink);padding-top:8px}
+.chips{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:15px}.chips b{font-family:"Noto Serif SC",serif}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<nav class="nav" aria-label="章节">
+  <a href="#viewer">逐字查看</a><a href="#positions">位置描述</a><a href="#identity">构件同一性</a><a href="#mirror">镜像</a><a href="#qc">标注复核</a><a href="#batch">十个部跑批</a><a href="#schema">数据分层</a><a href="#lit">已有研究</a><a href="#next">下一步</a>
+</nav>
+
+<header class="band">
+  <div class="wrap">
+    <p class="small">小篆结构化数据库 · 第 2、3 轮讨论 · 2026 年 12 月 16 日</p>
+    <h1>以《说文》为起点，小篆的构件可以在骨架图上自动找出来</h1>
+    <p class="lead">我们把每个小篆字形转成一张骨架图：节点是笔画的端点、交点和接点，边是节点之间的笔段。先在 15 个字的小样里把边标到构件上，程序推出的位置关系与《说文》逐一对得上，同一构件换了位置，连接方式也不变。随后以《说文》的构形分析为起点，对收字最多的十个部共 3,047 个字自动定位构件：42% 的字，《说文》说的构件全部在图上找到；另有 27% 至少可靠地找到了部首。没对上的字，大多卡在偏旁和声符在合体字里的固定变体上。</p>
+    <div class="figs" id="figs"></div>
+  </div>
+</header>
+
+<section class="band rule" id="viewer">
+  <div class="wrap">
+    <h2>逐字查看：骨架、构件和推出的关系</h2>
+    <p class="small">点下方的字切换；点构件或关系可以在图上高亮。节点旁的小字是程序判定的类型：「交」是两笔十字相交，「接」是一笔的端点搭在另一笔身上，「分」是分叉。</p>
+    <div class="strip" id="strip" role="tablist" aria-label="选字"></div>
+    <div class="viewer">
+      <div class="stage">
+        <svg id="big" role="img" aria-label="小篆骨架图"></svg>
+        <div class="ctrl">
+          <div class="grp"><button id="b-img" aria-pressed="true">原图</button><button id="b-lab" aria-pressed="true">节点类型</button></div>
+          <div class="grp">着色：<button id="m-comp" aria-pressed="true">按构件</button><button id="m-stroke" aria-pressed="false">按笔</button></div>
+        </div>
+      </div>
+      <div>
+        <div class="charhead"><span class="bigchar" id="vc"></span><div><div id="vid" class="small"></div><div id="vstat" class="small"></div></div></div>
+        <h3>构意层：《说文》</h3>
+        <p class="sw" id="vsw"></p>
+        <h3>构件层</h3>
+        <div class="comps" id="vcomps"></div>
+        <div id="vshared"></div>
+        <h3>由图推出的构件关系</h3>
+        <div id="vrels"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band rule" id="positions">
+  <div class="wrap">
+    <h2>六处位置描述，图上推出来都与《说文》一致</h2>
+    <p>沿着木的主干从上往下走，依次经过它自己的两个分叉点（上面的枝、下面的根）和其他构件留下的交点。别的构件落在枝之上、根之下还是两者之间，就是《说文》说的「在其上、在其下、在其中」。这一步只用到骨架图和构件标注，不需要人工判断位置。</p>
+    <div class="rows" id="prows"></div>
+  </div>
+</section>
+
+<section class="band rule" id="identity">
+  <div class="wrap">
+    <h2>同一构件换了位置：形状变了，连接没变</h2>
+    <p>对每个构件实例，只看属于它的边，把只有两条边经过的中间点合并掉，剩下的就是它自己的连接方式（几个端点、几个分叉、几个闭环）。下面每张小图里，彩色部分是这个实例，灰色是同字其他部分；小图下的数字是宽高比，可以看出「林」的木被压窄、「森」上面的木被压扁、「北」的人被拉成细长。</p>
+    <div class="groups" id="groups"></div>
+    <p class="small" id="senstext"></p>
+  </div>
+</section>
+
+<section class="band rule" id="mirror">
+  <div class="wrap">
+    <h2>「反」可以量出来：翻转之后，距离明显变小</h2>
+    <p>把两个形状各自缩放到同样大小，比较骨架点之间的平均距离：一次原样比，一次把其中一个左右翻转后再比。《说文》「司，从反后」，翻转后的距离只有原样的不到一半；「北，从二人相背」，两个人互为镜像。</p>
+    <div id="mrows"></div>
+  </div>
+</section>
+
+<section class="band rule" id="qc">
+  <div class="wrap two">
+    <div>
+      <h2>拓扑检查能替人复核标注</h2>
+      <p>第一次标注「品」时，我把下面两个口的各一条边互相标反了。每条边都标到了，按「有没有漏标」检查发现不了；按拓扑检查，两个口都变成了「四个端点、没有闭环」，和参照的口对不上，一下就报出来。</p>
+      <p>多人协作标注时，这类检查可以在提交时自动跑：同名构件的连接方式和参照不一致，就提示标注者复看。连接方式真的不同的，再登记为变体。</p>
+    </div>
+    <div id="qcfig"></div>
+  </div>
+</section>
+
+<section class="band rule" id="batch">
+  <div class="wrap">
+    <h2>以《说文》为起点：收字最多的十个部，3,047 个字自动定位构件</h2>
+    <p class="lead">《说文》对每个字都说明了它由哪些构件组成，例如「松，从木公聲」。这正好可以作批量处理的起点。每个构件单独成字时也有一张骨架图，它的连接方式，即端点、分叉和闭环怎样相连，就是这个构件的模板。程序在合体字的骨架图里寻找一种把笔段分给各构件的分法，要求每一份的连接方式与该构件单字相同，形状也相近。这样人不必从零拆字，只需核对程序没有把握的字。下文把字所在部的部首称作主构件，例如木部字里的木。</p>
+    <p>我们对收字最多的十个部（木、水、艸、心、手、言、糸、人、女、金）全部跑了一遍。原图库里这十个部共 3,872 张字形图，其中 3,047 个字能对上维基文库大徐本《说文》的字头，且分析里至少有两个构件，可以检验；另有 767 张图对不上字头，多是重文或用字编码不同，这次没有处理。《说文》的分析由程序从原文抽取（9,589 条字头，其中形声 8,106 条），随机抽查 40 条全部抽对。</p>
+    <div class="figs" id="bfigs"></div>
+    <h3>各部的结果</h3>
+    <div class="bviz">
+      <div class="legend" id="blegend"></div>
+      <div id="bchart" role="img" aria-labelledby="bchartcap"></div>
+      <p class="small" id="bchartcap"></p>
+    </div>
+    <details><summary>数字表</summary><div id="btable"></div></details>
+    <p>两个构件都对上的结果，是两份笔段各自独立满足约束，很难出于巧合：随机抽查 30 个，目测全部分对。「用变体对上」的字，构件写法与单字不同，但同一种写法在多个字里重复出现（见下文），抽查 13 个也全对。只找到主构件的字，另一个构件没能印证：主构件落在一侧时，抽查 35 个全对；落在其余部分内部或与之交叠时，抽查 25 个只有 11 个对，图中单列为「待核」。</p>
+    <h3>没对上的字差在哪里</h3>
+    <p>剩下的字主要卡在三种情况上。它们都不是个别字形的偶然，而是小篆构件组合时的规律，正是结构数据库需要记录的内容。</p>
+    <div class="cards">
+      <div class="card"><b>偏旁有固定的另一种写法</b><p>「人」作左旁时，两笔在顶上折角相连，成了一条不分叉的折线；单字「人」则是一笔从另一笔上分出。程序从数据里找这种写法：统计没对上的字最左边的一块，同一种连接方式反复出现，就拿它当模板重找，并且只采用另一构件也随之对上的结果。人、女、言三部这样找回了 98 个字，见下方对照。木、心、手、糸四部最常见的左边一块与单字连接方式相同，说明它们作左旁时写法不变。金旁由几块分开的笔画组成，这个办法取不到完整的金旁。</p></div>
+      <div class="card"><b>声符在合体字里换了写法</b><p>「桂」右边的圭写成两个分开的土，单字「圭」却是连着的。主构件找到以后，如果剩下部分在几个字里以同一种方式偏离单字，就记作该声符的组合变体。这次自动发现 73 种，涉及 174 个字，下面列出出现最多的 20 种：</p><div class="chips" id="cvlist"></div></div>
+      <div class="card"><b>只差一两处接触</b><p>更多的字，声符写法与单字基本相同，只是某处笔画碰上或没碰上。只比较连接方式时，一处之差就算不同。抽取 300 个只找到主构件的字，剩下部分与《说文》所说构件单字的形状，93% 比随便换一个构件更接近（形状距离中位数 0.038 对 0.057）。构件本身认得出来，需要的是一种容许接触差异的比较。</p></div>
+    </div>
+    <div class="cards" id="rvcards"></div>
+    <p class="small">各部之间差别不小。艸部全部对上的比例最低（20%）：艸头的竖笔常与下面的构件连成一笔，它的两个屮也与别的构件里的屮形相似，容易认错。言部其次（25%）：言旁写法与单字不同，用学到的写法也只找回 5 字。待核的结果主要出在人、金、艸三部，程序在别的构件里认出了形似的替身。</p>
+    <h3>逐字查看</h3>
+    <p class="small">每个部、每类结果各随机放 8 个例字（全部结果见 <code>_资料/Cluade讨论1-26y1216/05-部首跑批/结果/全部结果.jsonl</code>）。红色是主构件（部首），蓝色、橙色是《说文》说的其他构件，灰色是没能分给任何构件的笔段。</p>
+    <div class="ctrl" id="bbu" role="group" aria-label="部"></div>
+    <div class="ctrl" id="bcat" role="group" aria-label="结果类别"></div>
+    <div class="bgrid" id="bgrid"></div>
+    <div class="bdet" id="bdet" aria-live="polite"></div>
+    <h3>《说文》明说了位置的字</h3>
+    <p>《说文》有 49 处直接说了位置，如「从日在木中」「一在其下」。其中 42 字在原图库里能对上字头，本次一并跑过；23 字两个构件都对上，可以核对位置。判法沿用小样：看构件中心的高低，落在参照构件自己的分叉点之上、之间还是之下。19 处与《说文》一致。不一致的 4 处（仄、孱、料、突）都属于「在厂下」「在穴中」一类：参照构件像盖子或洞穴，《说文》的「下」「中」指在盖子底下、在洞里，只比较高低表达不出这种被罩住的关系。</p>
+    <div id="bpos"></div>
+  </div>
+</section>
+
+<section class="band rule" id="schema">
+  <div class="wrap">
+    <h2>数据分五层，每层只引用下一层的编号</h2>
+    <div class="scroll">
+      <table class="stack">
+        <thead><tr><th>层</th><th>记什么</th><th>这次小样怎么得到</th><th>项目现状</th></tr></thead>
+        <tbody>
+          <tr><td>几何</td><td>原图、中心线、线宽</td><td>项目原图，未改动</td><td>已有中心线，1–100 号已标准化</td></tr>
+          <tr><td>骨架图</td><td>节点（端、交、接、分）与边（两节点间的笔段）</td><td>自动提取：细化、去毛刺、合并相邻分叉点；逐字人工核对，15 字均无需修补</td><td>每笔各自成线，167 份骨架 2,528 个节点里只有 1 个被两笔共用</td></tr>
+          <tr><td>笔</td><td>图上的一条路径</td><td>自动：在节点处顺着方向最接近 180° 的两条边连下去</td><td>已有 S/B 编号，可直接挂到路径上</td></tr>
+          <tr><td>构件</td><td>一组边、变换（原样、反、倒、侧转）；一条边可属于两个构件（共笔）</td><td>人工标注 15 字共 31 个构件实例</td><td>只有楷书 IDS 先验，未对到几何</td></tr>
+          <tr><td>构意</td><td>《说文》原文与分析：从某、某声、某省、象形、反某；注明出处</td><td>据维基文库《說文解字》（大徐本）</td><td>没有</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3>「本」的数据片段</h3>
+    <p class="small">节选自 <code>_资料/Cluade讨论1-26y1216/03-小样/结果/本.json</code>：两个节点、两条边、木的主干、两个构件和推出的一条关系。</p>
+    <button id="copy">复制这段</button> <span class="small" id="copied"></span>
+    <pre id="excerpt">__EXCERPT__</pre>
+  </div>
+</section>
+
+<section class="band rule" id="lit">
+  <div class="wrap">
+    <h2>已有研究：各自解决了哪一层</h2>
+    <p>完整清单和原文核对记录在 <code>_资料/Cluade讨论1-26y1216/02-文献/文献清单.md</code>，PDF 存在同目录 <code>pdf/</code> 下。</p>
+    <div class="lit">
+      <div><h3>构意层与构件层</h3><ul>
+        <li>中研院《汉字构形资料库》：《说文诂林》小篆及重文 11,100 个，「构字式」有三种连接符号和八种重叠符号，其中「三角状」「四角状」可直接描述品、茻。<a href="https://cdp.sinica.edu.tw/service/documents/T090904.pdf">研发报告</a></li>
+        <li>Hu & Wang 2014：用树模型描述《说文》全部字的结构。<a href="https://www.degruyterbrill.com/document/doi/10.1515/glot-2014-0005/html">Glottotheory</a></li>
+        <li>Morioka 2020：区分功能结构与表观结构，并能由前者自动改写出后者。<a href="https://repository.kulib.kyoto-u.ac.jp/dspace/handle/2433/266600">京都大学</a></li>
+        <li>Cook 2003：《说文》的数字化版本，主张字源构件与外观结构分作「相互关联的两层」。<a href="https://www.unicode.org/irg/docs/n0986-CDL.pdf">IRG N986</a></li>
+      </ul></div>
+      <div><h3>骨架与笔的连接</h3><ul>
+        <li>Lake 等 2015：新一笔与已有笔的关系分独立、接起点、接终点、搭中段四类，搭中段带位置参数。<a href="https://www.cs.cmu.edu/~rsalakhu/papers/LakeEtAl2015Science_supp.pdf">补充材料</a></li>
+        <li>Make Me a Hanzi：每一笔对应到 IDS 分解树里的构件，是几何对齐构件的先例。<a href="https://github.com/skishore/makemeahanzi">GitHub</a></li>
+        <li>Wenlin CDL：XML 递归描述构件与笔画，带坐标框。<a href="https://www.unicode.org/irg/docs/n0985-CDLSpecification.pdf">IRG N985</a></li>
+        <li>HieroSA：无标注地把古文字图像转成线段，可给其余字预提骨架。<a href="https://aclanthology.org/2026.findings-acl.1383/">ACL Findings 2026</a></li>
+      </ul></div>
+      <div><h3>复用与压缩</h3><ul>
+        <li>梯径：基于组装理论，把对象分解为由重复单元构成的层级。<a href="https://www.mdpi.com/1099-4300/24/8/1082">Entropy 2022</a></li>
+        <li>分子组装树：每步以化学键为单位拼接两个片段，是二维拼接的参照。<a href="https://www.chem.gla.ac.uk/cronin/images/pubs/liu-sciadv.abj2465.pdf">Science Advances 2021</a></li>
+        <li>Jiang 等 2024：库学习压缩笔画程序，比较甲骨文、小篆、繁体、简体；作者承认笔画序列丢失空间布局。<a href="https://arxiv.org/abs/2405.06906">arXiv</a></li>
+      </ul></div>
+      <div><h3>数据与标准</h3><ul>
+        <li>EVOBC：13,714 个字类、六个时期，含小篆。<a href="https://arxiv.org/abs/2401.12467">arXiv</a></li>
+        <li>R-GNN：甲骨字形建成图，用图神经网络学拓扑。<a href="https://www.nature.com/articles/s40494-024-01133-4">Heritage Science 2024</a></li>
+        <li>Unicode 小篆编码提案：按四个《说文》版本分四栏，以藤花榭本为基准。<a href="https://www.unicode.org/wg2/docs/n5318R-Proposal%20to%20encode%20Four-Column%20Small%20Seal%20Script%20in%20UCS.pdf">WG2 N5318R</a></li>
+        <li>Unicode IDC：到 18.0 仍是 U+2FF0–2FFF 加 U+31EF，含水平翻转、旋转、相减。<a href="https://www.unicode.org/charts/PDF/U2FF0.pdf">码表</a></li>
+      </ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="band rule" id="next">
+  <div class="wrap two">
+    <div>
+      <h2>这次没做到的</h2>
+      <ul class="plain">
+        <li>认构件只比较连接方式，笔画碰没碰上一处之差就判为不同。跑批里多数没对上的字属于这种情况，还没有一种容许接触差异的比较。</li>
+        <li>偏旁写法只从「最左边一块」去学，对分成几块的偏旁（金、水）和不在左边的偏旁（艸头、心底）不起作用。</li>
+        <li>只找到主构件的结果没有第二个构件印证；主构件落在其余部分内部或与之交叠时多半认错，只能待核。</li>
+        <li>原图库有 767 张图对不上《说文》字头（重文、用字编码不同），这次没有处理；《说文》分析的抽取漏掉「从八，丨見而分之」这类写在后半句里的构件。</li>
+        <li>骨架提取的参数没有扫描；原图只有 36–64 像素宽，转角和细小笔势会丢。小样里「果」那条竖线算共笔，是标注者的判断。</li>
+      </ul>
+    </div>
+    <div>
+      <h2>下一步</h2>
+      <ul class="plain">
+        <li>做一种容许接触差异的比较：两份笔段在某处碰上或没碰上，算同一构件的不同写法，并记下差在哪里。</li>
+        <li>建偏旁写法和组合变体表：这次自动发现的 73 种组合变体和人、女、言的偏旁写法，请熟悉小篆的人逐一确认，确认后作为模板。</li>
+        <li>把重文和用字编码对上，扩到全部 540 部。</li>
+        <li>网页标注工具只把「待核」和「没找到」的字交给人，提交时自动跑拓扑检查。</li>
+        <li>把带连接类型的拼接（交、接、共笔，加位置）写成 lppack 能读的序列，与梯径那边一起定。</li>
+        <li>确认原图的来源与授权，再决定公开网站上能展示什么。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<footer class="band rule">
+  <div class="wrap">
+    <p>原图取自项目 <code>字库/原始字形</code>，项目内未登记其来源和授权，公开分享前需要先确认。《说文》原文据维基文库《說文解字》（大徐本）。骨架提取、分析和跑批的脚本在 <code>_资料/Cluade讨论1-26y1216/</code> 的 <code>03-小样</code>、<code>05-部首跑批</code>，本页的构建脚本在 <code>网页/结构表征小样</code>。</p>
+  </div>
+</footer>
+
+<script>
+{
+const D = /*__DATA__*/null;
+const G = Object.fromEntries(D.glyphs.map(g => [g.char, g]));
+const CPAL = ['var(--pru)', 'var(--car)', 'var(--och)'];
+const SPAL = ['#0b6fb8', '#c1121f', '#a86b00', '#2b8a86', '#7a55b5', '#b8477f', '#5e7d1c', '#8a5a2b', '#3d5a99', '#cc5a1a'];
+const NCOL = {'交': 'var(--car)', '接': 'var(--pru)', '分': 'var(--och)', '接分': 'var(--och)', '多': 'var(--och)', '折': 'var(--och)'};
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
+const $ = id => document.getElementById(id);
+
+function compsOf(g, eid) { return g.comps.filter(c => c.edges.includes(eid)); }
+function compColor(g, cid) { return CPAL[g.comps.findIndex(c => c.id === cid) % CPAL.length]; }
+
+function svg(g, o) {
+  const pad = 3, vb = `${-pad} ${-pad} ${g.w + 2 * pad} ${g.h + 2 * pad}`;
+  const sid = {}; g.strokes.forEach((s, i) => s.edges.forEach(e => { sid[e] = i; }));
+  let out = '';
+  if (o.img) out += `<image class="img" href="${g.img}" x="0" y="0" width="${g.w}" height="${g.h}" opacity="${o.mode === 'none' ? 1 : 0.28}"/>`;
+  if (o.mode !== 'none') {
+    for (const e of g.edges) {
+      const cs = compsOf(g, e.id);
+      let col = 'var(--ink)', op = 1, dash = '';
+      if (o.mode === 'comp') {
+        col = cs.length ? compColor(g, cs[0].id) : 'var(--ink)';
+        if (cs.length > 1) dash = ' stroke-dasharray="5 4"';
+      } else if (o.mode === 'stroke') col = SPAL[sid[e.id] % SPAL.length];
+      if (o.only) { const mine = cs.some(c => c.id === o.only); col = mine ? compColor(g, o.only) : 'var(--mute)'; op = mine ? 1 : 0.35; }
+      if (o.focus && !cs.some(c => c.id === o.focus)) op = 0.15;
+      out += `<path d="${e.d}" fill="none" stroke="${col}" stroke-opacity="${op}" stroke-width="${o.thin ? 2 : 3.2}" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"${dash}/>`;
+    }
+    if (o.nodes) for (const n of g.nodes) {
+      if (n.t === '端') { out += `<circle cx="${n.x}" cy="${n.y}" r="0.9" fill="var(--bg)" stroke="var(--ink)" stroke-width="1" vector-effect="non-scaling-stroke"/>`; continue; }
+      out += `<circle cx="${n.x}" cy="${n.y}" r="1.7" fill="${NCOL[n.t] || 'var(--ink)'}"/>`;
+      if (o.labels) out += `<text x="${n.x + 2.3}" y="${n.y - 1.6}" font-size="4.2" fill="${NCOL[n.t] || 'var(--ink)'}" font-weight="600">${esc(n.t)}</text>`;
+    }
+    if (o.hl) { const n = g.nodes.find(x => x.id === o.hl); if (n) out += `<circle cx="${n.x}" cy="${n.y}" r="3.6" fill="none" stroke="var(--car)" stroke-width="2.5" vector-effect="non-scaling-stroke"/>`; }
+  }
+  return { vb, body: out };
+}
+function put(el, g, o) { const s = svg(g, o); el.setAttribute('viewBox', s.vb); el.innerHTML = s.body; }
+function mini(g, o) { const s = svg(g, o); return `<svg viewBox="${s.vb}" aria-hidden="true">${s.body}</svg>`; }
+
+// ---- 首屏数字 ----
+const R = D.results;
+const nPos = R.positionChecks.filter(c => c.ok).length;
+const rowsAll = R.identity.flatMap(x => x.rows);
+const nTopo = rowsAll.filter(r => r.sameTopology).length;
+const sensPos = D.sensitivity.filter(s => s.positionOK.split('/')[0] === s.positionOK.split('/')[1]).length;
+$('figs').innerHTML = [
+  [`${nPos}/${R.positionChecks.length}`, '小样：《说文》位置描述由图推出，全部一致', true],
+  [`${nTopo}/${rowsAll.length}`, '小样：构件换位置后连接方式不变', true],
+  [(() => { const B = D.batch; const t = B.rows.reduce((a, r) => a + r.testable, 0); return Math.round(100 * B.rows.reduce((a, r) => a + r.cnt.ok + r.cnt.var, 0) / t) + '%'; })(), '十个部 3,047 字，《说文》说的构件全部自动找到', false],
+  [(() => { const B = D.batch; const t = B.rows.reduce((a, r) => a + r.testable, 0); return Math.round(100 * B.rows.reduce((a, r) => a + r.cnt.ok + r.cnt.var + r.cnt.side, 0) / t) + '%'; })(), '至少部首可靠地找到', false],
+].map(([b, s, hot]) => `<div class="fig${hot ? ' hot' : ''}"><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join('');
+
+// ---- 逐字查看 ----
+const st = { ch: '本', img: true, lab: true, mode: 'comp', focus: null, hl: null };
+try { const h = location.hash.slice(1); if (h.startsWith('c-')) { const c = decodeURIComponent(h.slice(2)); if (G[c]) st.ch = c; } } catch (e) {}
+$('strip').innerHTML = D.glyphs.map(g => `<button role="tab" data-c="${esc(g.char)}" aria-pressed="false" aria-label="${esc(g.char)}">${mini(g, { img: true, mode: 'none' })}<span>${esc(g.char)}</span></button>`).join('');
+
+function renderViewer() {
+  const g = G[st.ch];
+  put($('big'), g, { img: st.img, nodes: true, labels: st.lab, mode: st.mode, focus: st.focus, hl: st.hl });
+  for (const b of $('strip').children) b.setAttribute('aria-pressed', String(b.dataset.c === st.ch));
+  $('b-img').setAttribute('aria-pressed', String(st.img));
+  $('b-lab').setAttribute('aria-pressed', String(st.lab));
+  $('m-comp').setAttribute('aria-pressed', String(st.mode === 'comp'));
+  $('m-stroke').setAttribute('aria-pressed', String(st.mode === 'stroke'));
+  $('vc').textContent = g.char;
+  $('vid').textContent = g.glyphId;
+  const junc = g.nodes.filter(n => n.t !== '端').length;
+  $('vstat').textContent = `${g.nodes.length} 个节点（${junc} 个交接点）· ${g.edges.length} 条边 · ${g.strokes.length} 笔 · ${g.comps.length} 个构件`;
+  $('vsw').textContent = g.shuowen;
+  $('vcomps').innerHTML = g.comps.map(c => {
+    const t = c.topology;
+    return `<button data-comp="${esc(c.id)}" aria-pressed="${st.focus === c.id}"><span class="sq" style="background:${compColor(g, c.id)}"></span><span><b>${esc(c.label)}</b><br><span class="small">${t.edges} 条边，节点度数 ${esc(t.degrees.join('·'))}，闭环 ${t.cycles}</span></span></button>`;
+  }).join('');
+  $('vshared').innerHTML = g.shared.map(s => `<p class="small">虚线是共笔：${esc(s.note)}</p>`).join('');
+  if (!g.relations.length) { $('vrels').innerHTML = '<p class="small">只有一个构件，没有构件之间的关系。</p>'; return; }
+  const lab = id => g.comps.find(c => c.id === id).label.split('（')[0];
+  $('vrels').innerHTML = g.relations.map(r => `<div class="rel"><b>${esc(lab(r.a))} 与 ${esc(lab(r.b))}${r.a !== lab(r.a) || r.b !== lab(r.b) ? `<span class="small">（${esc(r.a)}、${esc(r.b)}）</span>` : ''}</b><div>${r.summary.map(s => `<span class="chip${/贯穿|位置|共笔/.test(s) ? ' hot' : ''}">${esc(s)}</span>`).join('')}</div>${r.contacts.length ? `<div class="contacts">${r.contacts.map(c => `<button data-node="${esc(c.node)}" aria-pressed="${st.hl === c.node}">${esc(c.node)}：${esc(c.text)}${c.pos.length ? '；' + esc(c.pos.join('；')) : ''}</button>`).join('')}</div>` : ''}</div>`).join('');
+}
+$('strip').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; st.ch = b.dataset.c; st.focus = null; st.hl = null; try { history.replaceState(null, '', '#c-' + encodeURIComponent(st.ch)); } catch (err) {} renderViewer(); });
+$('vcomps').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; st.focus = st.focus === b.dataset.comp ? null : b.dataset.comp; renderViewer(); });
+$('vrels').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; st.hl = st.hl === b.dataset.node ? null : b.dataset.node; renderViewer(); });
+$('b-img').addEventListener('click', () => { st.img = !st.img; renderViewer(); });
+$('b-lab').addEventListener('click', () => { st.lab = !st.lab; renderViewer(); });
+$('m-comp').addEventListener('click', () => { st.mode = 'comp'; renderViewer(); });
+$('m-stroke').addEventListener('click', () => { st.mode = 'stroke'; renderViewer(); });
+document.addEventListener('keydown', e => {
+  if (!['ArrowLeft', 'ArrowRight'].includes(e.key) || !e.target.closest('#strip')) return;
+  const i = D.glyphs.findIndex(g => g.char === st.ch) + (e.key === 'ArrowRight' ? 1 : -1);
+  if (i < 0 || i >= D.glyphs.length) return;
+  st.ch = D.glyphs[i].char; st.focus = null; st.hl = null; renderViewer();
+  const b = $('strip').children[i]; b.focus(); b.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+});
+renderViewer();
+
+// ---- 位置描述 ----
+const WANT = { '本': '一在其下', '末': '一在其上', '朱': '一在其中', '東': '（官溥說）从日在木中', '果': '象果形在木之上', '束': '从囗、木' };
+const GOT = c => c.char === '束' ? '木干两次穿过囗的闭环' : `落在木干的${c.derived.join('、')}段`;
+$('prows').innerHTML = R.positionChecks.map(c => {
+  const g = G[c.char], sq = D.seqs[c.char];
+  const guest = g.comps.find(k => k.id !== '木');
+  const seq = sq.seq.map(s => `<span class="n${s.guest ? ' g' : ''}">${esc(s.label)}</span>`).join('<i>→</i>');
+  return `<div class="prow">${mini(g, { img: false, mode: 'comp', nodes: false, thin: true })}<div><b class="big" style="font-size:22px">${esc(c.char)}</b> <span class="sw" style="border:0;padding:0">${esc(WANT[c.char])}</span></div><div class="seq"><i>木干从上到下：</i>${seq}<i>；推出：${esc(GOT(c))}</i></div><div class="ok">${c.ok ? '一致' : '不一致'}</div></div>`;
+}).join('');
+
+// ---- 构件同一性 ----
+$('groups').innerHTML = R.identity.map(grp => {
+  const same = grp.rows.filter(r => r.sameTopology).length;
+  const t = grp.rows[0].topology;
+  return `<div><h3>${esc(grp.label)}：${grp.rows.length} 个实例，${same} 个与参照（${esc(grp.reference)}）连接方式相同 <span class="small">节点度数 ${esc(t.degrees.join('·'))}，闭环 ${t.cycles}</span></h3><div class="thumbs">${grp.rows.map(r => `<div class="th${r.sameTypedNodes ? '' : ' diff'}">${mini(G[r.char], { img: false, mode: 'comp', only: r.id, thin: true })}<b>${esc(r.char)}</b>${grp.rows.filter(x => x.char === r.char).length > 1 ? esc(r.id.replace(/^\D+/, '·')) : ''}<br>宽高比 ${r.aspect}${r.sameTopology ? '' : '<br>连接不同'}${r.sameTypedNodes ? '' : '<br>节点类型有 1 处不同'}</div>`).join('')}</div></div>`;
+}).join('');
+const sens = D.sensitivity;
+const typedRange = sens.map(s => +s.sameTypedNodes.split('/')[0]);
+$('senstext').textContent = `改动两个判定阈值（「同一笔」的夹角下限 130°–160°，取切线的距离 1.0–2.2 倍线宽），共 ${sens.length} 组：连接方式的判断在每一组下都是 ${sens[0].sameTopology}；「交、接、分」的节点类型一致数在 ${Math.min(...typedRange)}–${Math.max(...typedRange)} 之间波动。所以认定构件应靠连接方式，节点类型只作参考。橙框标出的是默认阈值下节点类型有出入的实例。`;
+
+// ---- 镜像 ----
+const host = R.identity.find(x => x.label === '厂形');
+const sRow = host && host.rows.find(r => r.char === '司');
+const mrows = R.mirror.map(m => ({ name: m.pair, d: m.shapeDist, dm: m.shapeDistMirrored }));
+if (sRow) mrows.splice(1, 0, { name: '后的厂形 ↔ 司的厂形', d: sRow.shapeDist, dm: sRow.shapeDistMirrored });
+const mx = Math.max(...mrows.flatMap(r => [r.d, r.dm]));
+$('mrows').innerHTML = mrows.map(r => {
+  const v = r.dm < 0.6 * r.d ? '翻转后明显更像' : (r.d < 0.6 * r.dm ? '原样更像' : '差别不大');
+  return `<div class="mrow"><b>${esc(r.name)}</b><div class="bars"><div class="bar" style="width:${(100 * r.d / mx).toFixed(1)}%"></div><span>原样比较 ${r.d.toFixed(3)}</span><div class="bar m" style="width:${(100 * r.dm / mx).toFixed(1)}%"></div><span>翻转后比较 ${r.dm.toFixed(3)}</span></div><div class="${v === '翻转后明显更像' ? 'ok' : 'small'}">${v}</div></div>`;
+}).join('') + '<p class="small">距离以构件外框为单位（0 表示完全重合）。单独的「人」与「北」里的两个人比较时差别不大：北的两个人被拉得很窄，形状比方向的影响更大。</p>';
+
+// ---- 标注复核 ----
+$('qcfig').innerHTML = `<div class="th" style="padding:14px">${mini(G['品'], { img: true, mode: 'comp', nodes: true, labels: false })}<b>品</b>（改正后）<br>${D.log.map(l => esc(l.change)).join('<br>')}</div>`;
+
+// ---- 十个部跑批 ----
+{
+const B = D.batch;
+const CATS = [['ok', '全部构件对上'], ['var', '用变体对上'], ['side', '只找到主构件（在一侧）'], ['doubt', '只找到主构件（待核）'], ['none', '主构件没找到']];
+const CN = Object.fromEntries(CATS);
+const PC = ['var(--car)', 'var(--pru)', 'var(--och)', 'var(--och)'];
+const pct = (a, b) => b ? Math.round(100 * a / b) + '%' : '—';
+const nf = n => n.toLocaleString('en-US');
+const T = B.total;
+const okAll = B.rows.reduce((a, r) => a + r.cnt.ok + r.cnt.var, 0);
+const okMain = B.rows.reduce((a, r) => a + r.cnt.ok + r.cnt.var + r.cnt.side, 0);
+const test = B.rows.reduce((a, r) => a + r.testable, 0);
+const posOK = B.positions.filter(p => p.shuowen === p.graph).length;
+$('bfigs').innerHTML = [
+  [nf(test), `个字可检验（十个部共 ${nf(T.images)} 张字形图）`, false],
+  [pct(okAll, test), `《说文》说的构件全部在图上找到（${nf(okAll)} 字）`, true],
+  [pct(okMain, test), `至少主构件可靠地找到（${nf(okMain)} 字）`, true],
+  [`${posOK}/${B.positions.length}`, '处《说文》明说的位置与图上一致', false],
+].map(([b, t, hot]) => `<div class="fig${hot ? ' hot' : ''}"><b>${esc(b)}</b><span>${esc(t)}</span></div>`).join('');
+
+$('blegend').innerHTML = CATS.map(([k, n], i) => `<span><i style="background:var(--s${i + 1})"></i>${n}</span>`).join('');
+const tip = document.createElement('div'); tip.className = 'tip'; document.body.appendChild(tip);
+$('bchart').innerHTML = B.rows.map(r => {
+  const segs = CATS.map(([k, n], i) => {
+    const v = r.cnt[k]; if (!v) return '';
+    const w = 100 * v / r.testable;
+    const lab = w >= 9 ? pct(v, r.testable) : '';
+    return `<div class="seg" tabindex="0" data-t="${esc(r.bu)}部 · ${n} ${v} 字（${pct(v, r.testable)}）" style="flex:${v} 0 0;background:var(--s${i + 1});color:var(--t${i + 1})">${lab}</div>`;
+  }).join('');
+  return `<div class="sbrow"><b>${esc(r.bu)}</b><div class="sbtrack">${segs}</div><span class="n">${r.testable} 字</span></div>`;
+}).join('');
+$('bchartcap').textContent = '每行是一个部，整行代表这个部里可检验的字（能对上《说文》字头、分析里至少有两个构件），分段是各类结果所占比例。悬停或用 Tab 键聚焦色块可看字数。';
+const showTip = (e, el) => { tip.textContent = el.dataset.t; tip.style.display = 'block'; const r = el.getBoundingClientRect(); tip.style.left = Math.min(innerWidth - 270, Math.max(8, r.left + r.width / 2 - 80)) + 'px'; tip.style.top = (r.top - 40) + 'px'; };
+$('bchart').querySelectorAll('.seg').forEach(el => {
+  el.addEventListener('mouseenter', e => showTip(e, el)); el.addEventListener('focus', e => showTip(e, el));
+  el.addEventListener('mouseleave', () => { tip.style.display = 'none'; }); el.addEventListener('blur', () => { tip.style.display = 'none'; });
+});
+const posTxt = m => Object.entries(m).slice(0, 3).map(([k, v]) => `${k} ${v}`).join('，');
+$('btable').innerHTML = `<table class="stack"><thead><tr><th>部</th><th>字形图</th><th>未链接到字头</th><th>可检验</th><th>全部构件对上</th><th>用变体对上</th><th>只找到主构件（在一侧）</th><th>只找到主构件（待核）</th><th>主构件没找到</th><th>主构件相对其余部分的位置</th></tr></thead><tbody>${B.rows.map(r => `<tr><td>${esc(r.bu)}</td><td>${r.images}</td><td>${r.unlinked}</td><td>${r.testable}</td><td>${r.cnt.ok}</td><td>${r.cnt.var}</td><td>${r.cnt.side}</td><td>${r.cnt.doubt}</td><td>${r.cnt.none}</td><td>${esc(posTxt(r.mainPos))}</td></tr>`).join('')}</tbody></table>`;
+
+// 变体示意
+function gsvg(g, o = {}) {
+  const pad = 3;
+  const body = g.e.map((d, i) => { const k = g.p[i]; const nm = g.parts && g.parts[k]; const col = k < 0 || nm === '其余' ? 'var(--mute)' : PC[k] || 'var(--ink)'; const op = k < 0 || nm === '其余' ? (o.dim ? .45 : .7) : 1; return `<path d="${d}" fill="none" stroke="${o.mono || col}" stroke-opacity="${op}" stroke-width="${o.sw || 2.2}" stroke-linecap="round" stroke-linejoin="round"/>`; }).join('');
+  return `<svg viewBox="${-pad} ${-pad} ${g.w + 2 * pad} ${g.h + 2 * pad}" aria-hidden="true">${body}</svg>`;
+}
+if ($('rvcards')) $('rvcards').innerHTML = B.radvars.map(v => `<div class="card"><div class="pair"><figure>${gsvg(B.std[v.bu], { mono: 'var(--ink)' })}单字「${esc(v.bu)}」</figure><figure>${gsvg({ ...v, parts: [v.bu] })}「${esc(v.char)}」的左旁</figure></div><p>${esc(v.bu)}部没能全部对上的 ${v.failures} 个字里，${v.support} 个最左边一块的连接方式相同：端点 ${v.desc.ends}、分叉 ${v.desc.junctions}、闭环 ${v.desc.cycles}（单字「${esc(v.bu)}」是端点 ${v.stdDesc.ends}、分叉 ${v.stdDesc.junctions}、闭环 ${v.stdDesc.cycles}，${v.stdDesc.parts} 块）。拿这种写法当模板重找，有 ${v.recovered} 个字的另一构件也随之对上。</p></div>`).join('');
+if ($('samerad')) $('samerad').textContent = B.sameRadicals.join('、');
+// 扩展 B 区以后的字多数字体没有，显示成方框，这里略去，用「等」表示
+const shown = cs => { const k = cs.filter(c => c.codePointAt(0) < 0x20000); return k.join('') + (k.length < cs.length ? '等' : ''); };
+if ($('cvlist')) $('cvlist').innerHTML = B.compvars.filter(v => v.component.codePointAt(0) < 0x20000).map(v => `<span><b>${esc(v.component)}</b>：${esc(shown(v.chars))}</span>`).join('');
+
+// 逐字查看
+const bs = { bu: B.rows[0].bu, cat: 'ok', sel: null };
+$('bbu').innerHTML = B.rows.map(r => `<button data-b="${esc(r.bu)}" aria-pressed="false">${esc(r.bu)}部</button>`).join('');
+$('bcat').innerHTML = CATS.map(([k, n]) => `<button data-k="${k}" aria-pressed="false">${n}</button>`).join('');
+function descTxt(d) { return d ? `端点 ${d.ends}、分叉 ${d.junctions}、闭环 ${d.cycles}、分成 ${d.parts} 块` : ''; }
+function detail(g) {
+  if (!g) { $('bdet').innerHTML = '<p class="small">这一类在这个部里没有字。</p>'; return; }
+  const lines = [];
+  lines.push(`<p class="sw">${esc(g.c)}：${esc(g.text)}</p>`);
+  lines.push(`<p><b>结果：</b>${esc(g.st)}</p>`);
+  if (g.parts.length) lines.push(`<p>${g.parts.map((n, i) => `<span style="color:${n === '其余' ? 'var(--mute)' : PC[i]}">■</span> ${esc(n)}${g.shape && g.shape[i] != null && n !== '其余' ? `（形状距离 ${g.shape[i]}）` : ''}`).join('　')}</p>`);
+  if (g.free.length) lines.push(`<p class="small">没有设模板的构件：${esc(g.free.join('，'))}。它们归入「其余」。</p>`);
+  const POSW = { '左': '在其余部分的左边', '右': '在其余部分的右边', '上': '在其余部分的上面', '下': '在其余部分的下面', '外': '把其余部分包在里面', '内': '落在其余部分里面', '交叠': '与其余部分交叠' };
+  if (g.pos) lines.push(`<p>主构件${esc(POSW[g.pos] || g.pos)}${g.con && g.con.length ? `，两者有 ${g.con.length} 处接触（${esc([...new Set(g.con)].map(k => k === '交' ? '相交' : '相接').join('、'))}）` : '，两者不相碰'}。</p>`);
+  if ((g.cat === 'side' || g.cat === 'doubt') && g.other) lines.push(`<p>剩下部分与单字「${esc(g.other)}」比较：剩下部分${esc(descTxt(g.rd))}；单字${esc(descTxt(g.td))}。形状距离 ${g.rsh}。</p>`);
+  if (g.vof) lines.push(`<p>剩下部分的连接方式与「${esc(g.vof)}」单字不同，但在别的字里以同一种方式重复出现，记作「${esc(g.vof)}」的组合变体。</p>`);
+  if (g.rv) lines.push(`<p>主构件是用从数据里找出的偏旁写法（见上文）找到的。</p>`);
+  if (g.cat === 'doubt') lines.push(`<p class="small">主构件落在其余部分内部或与之交叠。抽查这类结果，多数是程序在别的构件里认出了一个形似的替身，所以列为待核。</p>`);
+  if (g.cat === 'none') lines.push(`<p>按单字「${esc(g.bu)}」的连接方式，在图上找不到形状也相近的一份。</p>`);
+  $('bdet').innerHTML = `<div>${gsvg(g, { sw: 2.6 })}</div><div>${lines.join('')}</div>`;
+}
+function renderB() {
+  $('bbu').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.b === bs.bu));
+  $('bcat').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.k === bs.cat));
+  const xs = B.items.filter(g => g.bu === bs.bu && g.cat === bs.cat);
+  $('bgrid').innerHTML = xs.map((g, i) => `<button data-i="${i}" aria-pressed="${g === bs.sel}" aria-label="${esc(g.c)}">${gsvg(g, { sw: 2.4 })}<span>${esc(g.c)}</span></button>`).join('') || '<p class="small">没有例字。</p>';
+  $('bgrid').querySelectorAll('button').forEach(b => b.addEventListener('click', () => { bs.sel = xs[+b.dataset.i]; renderB(); }));
+  detail(xs.includes(bs.sel) ? bs.sel : xs[0]);
+}
+$('bbu').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { bs.bu = b.dataset.b; bs.sel = null; renderB(); } });
+$('bcat').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { bs.cat = b.dataset.k; bs.sel = null; renderB(); } });
+renderB();
+if ($('bpos')) $('bpos').innerHTML = `<table class="stack"><thead><tr><th>字</th><th>《说文》</th><th>图上推出</th><th>一致</th></tr></thead><tbody>${B.positions.map(p => `<tr><td>${esc(p.char)}</td><td>${esc(p.x)}在${esc(p.host)}${esc(p.shuowen)}</td><td>${esc(p.graph)}</td><td>${p.shuowen === p.graph ? '是' : '<b style="color:var(--car)">否</b>'}</td></tr>`).join('')}</tbody></table>`;
+}
+
+$('copy').addEventListener('click', () => {
+  navigator.clipboard.writeText($('excerpt').textContent).then(() => { $('copied').textContent = '已复制'; }, () => { $('copied').textContent = '浏览器不允许复制，请手动选中'; });
+});
+}
+</script>
+</body>
+</html>

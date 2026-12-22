@@ -1,0 +1,43 @@
+{
+  "glyph": "S34326",
+  "char": "𡢎",
+  "canvas": [95, 133],
+  "parts": [
+    {
+      "component": "女",
+      "form": "女-1",
+      "anchorX": 0.4737,
+      "anchorY": 0.0075,
+      "scaleX": 0.5158,
+      "scaleY": 0.6165,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "生",
+      "form": "生-1",
+      "anchorX": 0.4737,
+      "anchorY": 0.5714,
+      "scaleX": 0.4947,
+      "scaleY": 0.3835,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "免",
+      "form": null,
+      "anchorX": 0.0105,
+      "anchorY": 0.015,
+      "scaleX": 0.4632,
+      "scaleY": 0.9624,
+      "role": "声",
+      "origin": "remainder",
+      "note": "《说文》所说构件，部件库里还没有它的写法"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：有模板的构件对上"}]
+}

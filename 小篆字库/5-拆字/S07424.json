@@ -1,0 +1,32 @@
+{
+  "glyph": "S07424",
+  "char": "兀",
+  "canvas": [55, 80],
+  "parts": [
+    {
+      "component": "一",
+      "form": "一-1",
+      "anchorX": 0.0182,
+      "anchorY": 0.96,
+      "scaleX": 0.5273,
+      "scaleY": 0.0525,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "人",
+      "form": "人-1",
+      "anchorX": 0.0545,
+      "anchorY": 0.0375,
+      "scaleX": 0.8909,
+      "scaleY": 0.9875,
+      "role": "义",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上"}]
+}

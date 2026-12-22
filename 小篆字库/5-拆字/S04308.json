@@ -1,0 +1,32 @@
+{
+  "glyph": "S04308",
+  "char": "䓊",
+  "canvas": [50, 80],
+  "parts": [
+    {
+      "component": "艸",
+      "form": "艸-1",
+      "anchorX": 0.02,
+      "anchorY": 0.6375,
+      "scaleX": 0.88,
+      "scaleY": 0.3625,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "吾",
+      "form": "吾-1",
+      "anchorX": 0.02,
+      "anchorY": 0.025,
+      "scaleX": 0.92,
+      "scaleY": 0.6625,
+      "role": "声",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上"}]
+}

@@ -1,0 +1,961 @@
+{
+ "positionChecks": [
+  {
+   "char": "本",
+   "shuowen": "本，木下曰本。从木，一在其下。",
+   "expected": "下",
+   "derived": [
+    "下"
+   ],
+   "trunk": "S3",
+   "otherPositions": [
+    "S1:右",
+    "S1:左"
+   ],
+   "summary": [
+    "十字相交×1",
+    "端点相接×2",
+    "位置：下、右、左"
+   ],
+   "ok": true
+  },
+  {
+   "char": "末",
+   "shuowen": "末，木上曰末。从木，一在其上。",
+   "expected": "上",
+   "derived": [
+    "上"
+   ],
+   "trunk": "S1",
+   "otherPositions": [],
+   "summary": [
+    "十字相交×1",
+    "位置：上"
+   ],
+   "ok": true
+  },
+  {
+   "char": "朱",
+   "shuowen": "朱，赤心木。松柏屬。从木，一在其中。",
+   "expected": "中",
+   "derived": [
+    "中"
+   ],
+   "trunk": "S1",
+   "otherPositions": [],
+   "summary": [
+    "十字相交×1",
+    "位置：中"
+   ],
+   "ok": true
+  },
+  {
+   "char": "東",
+   "shuowen": "東，動也。从木。官溥說：从日在木中。",
+   "expected": "中",
+   "derived": [
+    "中"
+   ],
+   "trunk": "S1",
+   "otherPositions": [],
+   "summary": [
+    "十字相交×3",
+    "木的S1贯穿日的闭环",
+    "位置：中"
+   ],
+   "ok": true
+  },
+  {
+   "char": "果",
+   "shuowen": "果，木實也。从木，象果形在木之上。",
+   "expected": "上",
+   "derived": [
+    "上"
+   ],
+   "trunk": "S5",
+   "otherPositions": [],
+   "summary": [
+    "共笔",
+    "十字相交×2",
+    "端点相接×1",
+    "木的S5贯穿果形（象形，非成字构件）的闭环",
+    "位置：上"
+   ],
+   "ok": true
+  },
+  {
+   "char": "束",
+   "shuowen": "束，縛也。从囗、木。",
+   "expected": "木贯穿囗",
+   "derived": [
+    "十字相交×2",
+    "木的S1贯穿囗的闭环",
+    "位置：中"
+   ],
+   "summary": [
+    "十字相交×2",
+    "木的S1贯穿囗的闭环",
+    "位置：中"
+   ],
+   "ok": true
+  }
+ ],
+ "identity": [
+  {
+   "label": "木",
+   "reference": "木·木",
+   "rows": [
+    {
+     "char": "木",
+     "id": "木",
+     "sameTopology": true,
+     "sameTypedNodes": true,
+     "topology": {
+      "degrees": [
+       4,
+       4,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "edges": 7,
+      "cycles": 0
+     },
+     "typedNodes": [
+      "交",
+      "交",
+      "端",
+      "端",
+      "端",
+      "端",
+      "端",
+      "端"
+     ],
+     "aspect": 0.45,
+     "heightShare": 0.91,
+     "shapeDist": 0.0,
+     "shapeDistMirrored": 0.014
+    },
+    {
+     "char": "本",
+     "id": "木",
+     "sameTopology": true,
+     "sameTypedNodes": true,
+     "topology": {
+      "degrees": [
+       4,
+       4,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "edges": 7,
+      "cycles": 0
+     },
+     "typedNodes": [
+      "交",
+      "交",
+      "端",
+      "端",
+      "端",
+      "端",
+      "端",
+      "端"
+     ],
+     "aspect": 0.48,
+     "heightShare": 0.91,
+     "shapeDist": 0.028,
+     "shapeDistMirrored": 0.037
+    },
+    {
+     "char": "末",
+     "id": "木",
+     "sameTopology": true,
+     "sameTypedNodes": true,
+     "topology": {
+      "degrees": [
+       4,
+       4,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "edges": 7,
+      "cycles": 0
+     },
+     "typedNodes": [
+      "交",
+      "交",
+      "端",
+      "端",
+      "端",
+      "端",
+      "端",
+      "端"
+     ],
+     "aspect": 0.39,
+     "heightShare": 0.95,
+     "shapeDist": 0.037,
+     "shapeDistMirrored": 0.028
+    },
+    {
+     "char": "朱",
+     "id": "木",
+     "sameTopology": true,
+     "sameTypedNodes": true,
+     "topology": {
+      "degrees": [
+       4,
+       4,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "edges": 7,
+      "cycles": 0
+     },
+     "typedNodes": [
+      "交",
+      "交",
+      "端",
+      "端",
+      "端",
+      "端",
+      "端",
+      "端"
+     ],
+     "aspect": 0.39,
+     "heightShare": 0.94,
+     "shapeDist": 0.017,
+     "shapeDistMirrored": 0.027
+    },
+    {
+     "char": "束",
+     "id": "木",
+     "sameTopology": true,
+     "sameTypedNodes": true,
+     "topology": {
+      "degrees": [
+       4,
+       4,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "edges": 7,
+      "cycles": 0
+     },
+     "typedNodes": [
+      "交",
+      "交",
+      "端",
+      "端",
+      "端",
+      "端",
+      "端",
+      "端"
+     ],
+     "aspect": 0.43,
+     "heightShare": 0.94,
+     "shapeDist": 0.055,
+     "shapeDistMirrored": 0.058
+    },
+    {
+     "char": "東",
+     "id": "木",
+     "sameTopology": true,
+     "sameTypedNodes": true,
+     "topology": {
+      "degrees": [
+       4,
+       4,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "edges": 7,
+      "cycles": 0
+     },
+     "typedNodes": [
+      "交",
+      "交",
+      "端",
+      "端",
+      "端",
+      "端",
+      "端",
+      "端"
+     ],
+     "aspect": 0.46,
+     "heightShare": 0.95,
+     "shapeDist": 0.073,
+     "shapeDistMirrored": 0.064
+    },
+    {
+     "char": "果",
+     "id": "木",
+     "sameTopology": true,
+     "sameTypedNodes": true,
+     "topology": {
+      "degrees": [
+       4,
+       4,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "edges": 7,
+      "cycles": 0
+     },
+     "typedNodes": [
+      "交",
+      "交",
+      "端",
+      "端",
+      "端",
+      "端",
+      "端",
+      "端"
+     ],
+     "aspect": 0.39,
+     "heightShare": 0.92,
+     "shapeDist": 0.063,
+     "shapeDistMirrored": 0.074
+    },
+    {
+     "char": "林",
+     "id": "木1",
+     "sameTopology": true,
+     "sameTypedNodes": true,
+     "topology": {
+      "degrees": [
+       4,
+       4,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "edges": 7,
+      "cycles": 0
+     },
+     "typedNodes": [
+      "交",
+      "交",
+      "端",
+      "端",
+      "端",
+      "端",
+      "端",
+      "端"
+     ],
+     "aspect": 0.27,
+     "heightShare": 0.94,
+     "shapeDist": 0.03,
+     "shapeDistMirrored": 0.031
+    },
+    {
+     "char": "林",
+     "id": "木2",
+     "sameTopology": true,
+     "sameTypedNodes": true,
+     "topology": {
+      "degrees": [
+       4,
+       4,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "edges": 7,
+      "cycles": 0
+     },
+     "typedNodes": [
+      "交",
+      "交",
+      "端",
+      "端",
+      "端",
+      "端",
+      "端",
+      "端"
+     ],
+     "aspect": 0.28,
+     "heightShare": 0.94,
+     "shapeDist": 0.027,
+     "shapeDistMirrored": 0.036
+    },
+    {
+     "char": "森",
+     "id": "木1",
+     "sameTopology": true,
+     "sameTypedNodes": true,
+     "topology": {
+      "degrees": [
+       4,
+       4,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "edges": 7,
+      "cycles": 0
+     },
+     "typedNodes": [
+      "交",
+      "交",
+      "端",
+      "端",
+      "端",
+      "端",
+      "端",
+      "端"
+     ],
+     "aspect": 0.64,
+     "heightShare": 0.41,
+     "shapeDist": 0.042,
+     "shapeDistMirrored": 0.033
+    },
+    {
+     "char": "森",
+     "id": "木2",
+     "sameTopology": true,
+     "sameTypedNodes": true,
+     "topology": {
+      "degrees": [
+       4,
+       4,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "edges": 7,
+      "cycles": 0
+     },
+     "typedNodes": [
+      "交",
+      "交",
+      "端",
+      "端",
+      "端",
+      "端",
+      "端",
+      "端"
+     ],
+     "aspect": 0.45,
+     "heightShare": 0.53,
+     "shapeDist": 0.033,
+     "shapeDistMirrored": 0.033
+    },
+    {
+     "char": "森",
+     "id": "木3",
+     "sameTopology": true,
+     "sameTypedNodes": false,
+     "topology": {
+      "degrees": [
+       4,
+       4,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "edges": 7,
+      "cycles": 0
+     },
+     "typedNodes": [
+      "交",
+      "接分",
+      "端",
+      "端",
+      "端",
+      "端",
+      "端",
+      "端"
+     ],
+     "aspect": 0.45,
+     "heightShare": 0.5,
+     "shapeDist": 0.024,
+     "shapeDistMirrored": 0.024
+    }
+   ]
+  },
+  {
+   "label": "一",
+   "reference": "本·一",
+   "rows": [
+    {
+     "char": "本",
+     "id": "一",
+     "sameTopology": true,
+     "sameTypedNodes": true,
+     "topology": {
+      "degrees": [
+       1,
+       1
+      ],
+      "edges": 1,
+      "cycles": 0
+     },
+     "typedNodes": [
+      "端",
+      "端"
+     ],
+     "aspect": 7.59,
+     "heightShare": 0.0,
+     "shapeDist": 0.0,
+     "shapeDistMirrored": 0.0
+    },
+    {
+     "char": "末",
+     "id": "一",
+     "sameTopology": true,
+     "sameTypedNodes": true,
+     "topology": {
+      "degrees": [
+       1,
+       1
+      ],
+      "edges": 1,
+      "cycles": 0
+     },
+     "typedNodes": [
+      "端",
+      "端"
+     ],
+     "aspect": 11.25,
+     "heightShare": 0.0,
+     "shapeDist": 0.067,
+     "shapeDistMirrored": 0.067
+    },
+    {
+     "char": "朱",
+     "id": "一",
+     "sameTopology": true,
+     "sameTypedNodes": true,
+     "topology": {
+      "degrees": [
+       1,
+       1
+      ],
+      "edges": 1,
+      "cycles": 0
+     },
+     "typedNodes": [
+      "端",
+      "端"
+     ],
+     "aspect": 10.0,
+     "heightShare": 0.01,
+     "shapeDist": 0.063,
+     "shapeDistMirrored": 0.063
+    },
+    {
+     "char": "后",
+     "id": "一",
+     "sameTopology": true,
+     "sameTypedNodes": true,
+     "topology": {
+      "degrees": [
+       1,
+       1
+      ],
+      "edges": 1,
+      "cycles": 0
+     },
+     "typedNodes": [
+      "端",
+      "端"
+     ],
+     "aspect": 8.0,
+     "heightShare": 0.01,
+     "shapeDist": 0.114,
+     "shapeDistMirrored": 0.114
+    },
+    {
+     "char": "司",
+     "id": "一",
+     "sameTopology": true,
+     "sameTypedNodes": true,
+     "topology": {
+      "degrees": [
+       1,
+       1
+      ],
+      "edges": 1,
+      "cycles": 0
+     },
+     "typedNodes": [
+      "端",
+      "端"
+     ],
+     "aspect": 8.0,
+     "heightShare": 0.01,
+     "shapeDist": 0.121,
+     "shapeDistMirrored": 0.121
+    }
+   ]
+  },
+  {
+   "label": "口",
+   "reference": "口·口",
+   "rows": [
+    {
+     "char": "口",
+     "id": "口",
+     "sameTopology": true,
+     "sameTypedNodes": true,
+     "topology": {
+      "degrees": [
+       3,
+       3,
+       1,
+       1
+      ],
+      "edges": 4,
+      "cycles": 1
+     },
+     "typedNodes": [
+      "接",
+      "接",
+      "端",
+      "端"
+     ],
+     "aspect": 0.78,
+     "heightShare": 0.89,
+     "shapeDist": 0.0,
+     "shapeDistMirrored": 0.01
+    },
+    {
+     "char": "品",
+     "id": "口1",
+     "sameTopology": true,
+     "sameTypedNodes": true,
+     "topology": {
+      "degrees": [
+       3,
+       3,
+       1,
+       1
+      ],
+      "edges": 4,
+      "cycles": 1
+     },
+     "typedNodes": [
+      "接",
+      "接",
+      "端",
+      "端"
+     ],
+     "aspect": 0.87,
+     "heightShare": 0.39,
+     "shapeDist": 0.023,
+     "shapeDistMirrored": 0.019
+    },
+    {
+     "char": "品",
+     "id": "口2",
+     "sameTopology": true,
+     "sameTypedNodes": true,
+     "topology": {
+      "degrees": [
+       3,
+       3,
+       1,
+       1
+      ],
+      "edges": 4,
+      "cycles": 1
+     },
+     "typedNodes": [
+      "接",
+      "接",
+      "端",
+      "端"
+     ],
+     "aspect": 0.66,
+     "heightShare": 0.44,
+     "shapeDist": 0.021,
+     "shapeDistMirrored": 0.017
+    },
+    {
+     "char": "品",
+     "id": "口3",
+     "sameTopology": true,
+     "sameTypedNodes": true,
+     "topology": {
+      "degrees": [
+       3,
+       3,
+       1,
+       1
+      ],
+      "edges": 4,
+      "cycles": 1
+     },
+     "typedNodes": [
+      "接",
+      "接",
+      "端",
+      "端"
+     ],
+     "aspect": 0.66,
+     "heightShare": 0.44,
+     "shapeDist": 0.023,
+     "shapeDistMirrored": 0.018
+    },
+    {
+     "char": "后",
+     "id": "口",
+     "sameTopology": true,
+     "sameTypedNodes": true,
+     "topology": {
+      "degrees": [
+       3,
+       3,
+       1,
+       1
+      ],
+      "edges": 4,
+      "cycles": 1
+     },
+     "typedNodes": [
+      "接",
+      "接",
+      "端",
+      "端"
+     ],
+     "aspect": 0.73,
+     "heightShare": 0.38,
+     "shapeDist": 0.025,
+     "shapeDistMirrored": 0.02
+    },
+    {
+     "char": "司",
+     "id": "口",
+     "sameTopology": true,
+     "sameTypedNodes": true,
+     "topology": {
+      "degrees": [
+       3,
+       3,
+       1,
+       1
+      ],
+      "edges": 4,
+      "cycles": 1
+     },
+     "typedNodes": [
+      "接",
+      "接",
+      "端",
+      "端"
+     ],
+     "aspect": 0.92,
+     "heightShare": 0.3,
+     "shapeDist": 0.026,
+     "shapeDistMirrored": 0.021
+    }
+   ]
+  },
+  {
+   "label": "人",
+   "reference": "人·人",
+   "rows": [
+    {
+     "char": "人",
+     "id": "人",
+     "sameTopology": true,
+     "sameTypedNodes": true,
+     "topology": {
+      "degrees": [
+       3,
+       1,
+       1,
+       1
+      ],
+      "edges": 3,
+      "cycles": 0
+     },
+     "typedNodes": [
+      "接",
+      "端",
+      "端",
+      "端"
+     ],
+     "aspect": 0.71,
+     "heightShare": 0.94,
+     "shapeDist": 0.0,
+     "shapeDistMirrored": 0.066
+    },
+    {
+     "char": "北",
+     "id": "人1",
+     "sameTopology": true,
+     "sameTypedNodes": true,
+     "topology": {
+      "degrees": [
+       3,
+       1,
+       1,
+       1
+      ],
+      "edges": 3,
+      "cycles": 0
+     },
+     "typedNodes": [
+      "接",
+      "端",
+      "端",
+      "端"
+     ],
+     "aspect": 0.27,
+     "heightShare": 0.94,
+     "shapeDist": 0.112,
+     "shapeDistMirrored": 0.08
+    },
+    {
+     "char": "北",
+     "id": "人2",
+     "sameTopology": true,
+     "sameTypedNodes": true,
+     "topology": {
+      "degrees": [
+       3,
+       1,
+       1,
+       1
+      ],
+      "edges": 3,
+      "cycles": 0
+     },
+     "typedNodes": [
+      "接",
+      "端",
+      "端",
+      "端"
+     ],
+     "aspect": 0.26,
+     "heightShare": 0.93,
+     "shapeDist": 0.086,
+     "shapeDistMirrored": 0.099
+    }
+   ]
+  },
+  {
+   "label": "厂形",
+   "reference": "后·厂",
+   "rows": [
+    {
+     "char": "后",
+     "id": "厂",
+     "sameTopology": true,
+     "sameTypedNodes": true,
+     "topology": {
+      "degrees": [
+       1,
+       1
+      ],
+      "edges": 1,
+      "cycles": 0
+     },
+     "typedNodes": [
+      "端",
+      "端"
+     ],
+     "aspect": 0.58,
+     "heightShare": 0.93,
+     "shapeDist": 0.0,
+     "shapeDistMirrored": 0.335
+    },
+    {
+     "char": "司",
+     "id": "厂",
+     "sameTopology": true,
+     "sameTypedNodes": true,
+     "topology": {
+      "degrees": [
+       1,
+       1
+      ],
+      "edges": 1,
+      "cycles": 0
+     },
+     "typedNodes": [
+      "端",
+      "端"
+     ],
+     "aspect": 0.56,
+     "heightShare": 0.94,
+     "shapeDist": 0.341,
+     "shapeDistMirrored": 0.022
+    }
+   ]
+  }
+ ],
+ "mirror": [
+  {
+   "pair": "后 ↔ 司",
+   "sameTopology": true,
+   "shapeDist": 0.083,
+   "shapeDistMirrored": 0.032
+  },
+  {
+   "pair": "北：人1 ↔ 人2",
+   "sameTopology": true,
+   "shapeDist": 0.142,
+   "shapeDistMirrored": 0.02
+  },
+  {
+   "pair": "人 ↔ 北·人1",
+   "sameTopology": true,
+   "shapeDist": 0.112,
+   "shapeDistMirrored": 0.08
+  },
+  {
+   "pair": "人 ↔ 北·人2",
+   "sameTopology": true,
+   "shapeDist": 0.086,
+   "shapeDistMirrored": 0.099
+  }
+ ],
+ "params": {
+  "collinearDeg": 145,
+  "tangentStrokeWidths": 1.6
+ }
+}

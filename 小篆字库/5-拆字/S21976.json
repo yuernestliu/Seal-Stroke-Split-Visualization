@@ -1,0 +1,32 @@
+{
+  "glyph": "S21976",
+  "char": "記",
+  "canvas": [69, 80],
+  "parts": [
+    {
+      "component": "言",
+      "form": "言-1",
+      "anchorX": 0.0,
+      "anchorY": 0.025,
+      "scaleX": 0.5217,
+      "scaleY": 0.9875,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "己",
+      "form": "己-2",
+      "anchorX": 0.5217,
+      "anchorY": 0.1125,
+      "scaleX": 0.4493,
+      "scaleY": 0.775,
+      "role": "声",
+      "origin": "variant"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：对上（组合变体）"}]
+}

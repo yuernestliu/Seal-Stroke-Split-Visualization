@@ -1,0 +1,33 @@
+{
+  "glyph": "S41567",
+  "char": "𣓗",
+  "canvas": [83, 133],
+  "parts": [
+    {
+      "component": "木",
+      "form": "木-1",
+      "anchorX": 0.012,
+      "anchorY": 0.0075,
+      "scaleX": 0.4458,
+      "scaleY": 0.985,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "曶",
+      "form": "曶-1",
+      "anchorX": 0.4819,
+      "anchorY": 0.1729,
+      "scaleX": 0.494,
+      "scaleY": 0.7293,
+      "role": "声",
+      "origin": "remainder",
+      "note": "其余部分按《说文》推定，连接方式与单字形不同，待核"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：只找到主构件"}]
+}

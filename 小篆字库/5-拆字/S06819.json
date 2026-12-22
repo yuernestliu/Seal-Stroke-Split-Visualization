@@ -1,0 +1,32 @@
+{
+  "glyph": "S06819",
+  "char": "代",
+  "canvas": [51, 80],
+  "parts": [
+    {
+      "component": "人",
+      "form": "人-2",
+      "anchorX": 0.0784,
+      "anchorY": 0.075,
+      "scaleX": 0.3529,
+      "scaleY": 0.8875,
+      "role": "义",
+      "origin": "variant"
+    },
+    {
+      "component": "弋",
+      "form": "弋-1",
+      "anchorX": 0.4706,
+      "anchorY": 0.025,
+      "scaleX": 0.5098,
+      "scaleY": 0.975,
+      "role": "声",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上（偏旁变体）"}]
+}

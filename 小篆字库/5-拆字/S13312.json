@@ -1,0 +1,21 @@
+{
+  "glyph": "S13312",
+  "char": "桀",
+  "canvas": [60, 80],
+  "parts": [
+    {
+      "component": "桀",
+      "form": "桀-1",
+      "anchorX": 0.0,
+      "anchorY": 0.025,
+      "scaleX": 0.9667,
+      "scaleY": 0.975,
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：部首本字"}]
+}

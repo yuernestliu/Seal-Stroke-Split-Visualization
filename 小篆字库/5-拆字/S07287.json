@@ -1,0 +1,33 @@
+{
+  "glyph": "S07287",
+  "char": "傷",
+  "canvas": [54, 80],
+  "parts": [
+    {
+      "component": "人",
+      "form": "人-1",
+      "anchorX": 0.3704,
+      "anchorY": 0.2375,
+      "scaleX": 0.4296,
+      "scaleY": 0.3625,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "𥏻",
+      "form": null,
+      "anchorX": 0.0741,
+      "anchorY": 0.025,
+      "scaleX": 0.8889,
+      "scaleY": 0.975,
+      "role": "声",
+      "origin": "remainder",
+      "note": "《说文》所说构件，部件库里还没有它的写法"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：有模板的构件对上"}]
+}

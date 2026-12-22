@@ -1,0 +1,33 @@
+{
+  "glyph": "S11914",
+  "char": "拊",
+  "canvas": [58, 80],
+  "parts": [
+    {
+      "component": "手",
+      "form": "手-1",
+      "anchorX": 0.0172,
+      "anchorY": 0.075,
+      "scaleX": 0.4483,
+      "scaleY": 0.95,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "付",
+      "form": "付-1",
+      "anchorX": 0.3793,
+      "anchorY": 0.0375,
+      "scaleX": 0.5862,
+      "scaleY": 0.8875,
+      "role": "声",
+      "origin": "remainder",
+      "note": "其余部分按《说文》推定，连接方式与单字形不同，待核"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：只找到主构件"}]
+}

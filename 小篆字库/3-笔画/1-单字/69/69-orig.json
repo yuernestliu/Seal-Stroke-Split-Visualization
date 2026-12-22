@@ -1,0 +1,141 @@
+{
+  "id": 69,
+  "character": "方",
+  "width": 50.0,
+  "height": 80.0,
+  "strokeCount": 3,
+  "source": {
+    "centerline": "2-字形/处理批次/current-167.zip/S12665/site-solid.svg",
+    "outline": "2-字形/标准字库.zip/69/outline.svg",
+    "original": "0-字库/原始字形.zip/S12665.png",
+    "originalViewBoxOrigin": [
+      0.0,
+      0.0
+    ]
+  },
+  "strokes": [
+    {
+      "sourceStrokeId": "S1",
+      "shapeId": "P0306",
+      "x": 0.32,
+      "y": 0.0625,
+      "scaleX": 0.36,
+      "scaleY": 0.925,
+      "classificationCandidate": null,
+      "geometryClass": "曲线",
+      "commands": [
+        [
+          "M",
+          0.8888888889,
+          1.0
+        ],
+        [
+          "Q",
+          0.3888888889,
+          0.7162162162,
+          0.3611111111,
+          0.6486486486
+        ],
+        [
+          "Q",
+          0.3333333333,
+          0.5810810811,
+          0.6388888889,
+          0.4932432432
+        ],
+        [
+          "Q",
+          0.9444444444,
+          0.4054054054,
+          0.9722222222,
+          0.3378378378
+        ],
+        [
+          "Q",
+          1.0,
+          0.2702702703,
+          0.8611111111,
+          0.2094594595
+        ],
+        [
+          "Q",
+          0.7222222222,
+          0.1486486486,
+          0.3611111111,
+          0.0743243243
+        ],
+        [
+          "Q",
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "sourceStrokeId": "S2",
+      "shapeId": "P0307",
+      "x": 0.14,
+      "y": 0.6625,
+      "scaleX": 0.8,
+      "scaleY": 0.2875,
+      "classificationCandidate": null,
+      "geometryClass": "曲线",
+      "commands": [
+        [
+          "M",
+          0.05,
+          1.0
+        ],
+        [
+          "Q",
+          0.0,
+          0.5652173913,
+          0.0625,
+          0.4130434783
+        ],
+        [
+          "Q",
+          0.125,
+          0.2608695652,
+          0.5625,
+          0.1304347826
+        ],
+        [
+          "Q",
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "sourceStrokeId": "S4",
+      "shapeId": "P0024",
+      "x": 0.06,
+      "y": 0.2125,
+      "scaleX": 0.4,
+      "scaleY": 0.2875,
+      "classificationCandidate": {
+        "family": "斜",
+        "directionAngleDeg": -131.01,
+        "nearThreshold": false
+      },
+      "geometryClass": "斜直线",
+      "commands": [
+        [
+          "M",
+          1.0,
+          1.0
+        ],
+        [
+          "L",
+          0.0,
+          0.0
+        ]
+      ]
+    }
+  ]
+}

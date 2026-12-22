@@ -1,0 +1,33 @@
+{
+  "glyph": "S24464",
+  "char": "鏐",
+  "canvas": [60, 80],
+  "parts": [
+    {
+      "component": "金",
+      "form": "金-1",
+      "anchorX": 0.0167,
+      "anchorY": 0.175,
+      "scaleX": 0.75,
+      "scaleY": 0.5975,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "翏",
+      "form": "翏-1",
+      "anchorX": 0.0,
+      "anchorY": 0.025,
+      "scaleX": 0.9667,
+      "scaleY": 0.9875,
+      "role": "声",
+      "origin": "remainder",
+      "note": "其余部分按《说文》推定，连接方式与单字形不同，待核"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：只找到主构件"}]
+}

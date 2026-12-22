@@ -1,0 +1,22 @@
+{
+  "component": "二",
+  "kind": "compound",
+  "note": "",
+  "forms": [
+    {
+      "id": "二-1",
+      "name": "单字形",
+      "standard": true,
+      "aspect": 0.811,
+      "source": {"glyph": "S06732", "edges": [0, 1]},
+      "status": "auto",
+      "owner": "",
+      "reviewer": "",
+      "note": "跑批模板：该字单独成字时的字形",
+      "commands": [
+        ["M", 0.047, 0.038], ["L", 0.953, 0.038], ["M", 0.116, 0.943],
+        ["Q", 0.837, 0.943, 0.86, 0.962]
+      ]
+    }
+  ]
+}

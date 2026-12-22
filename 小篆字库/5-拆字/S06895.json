@@ -1,0 +1,32 @@
+{
+  "glyph": "S06895",
+  "char": "伯",
+  "canvas": [58, 80],
+  "parts": [
+    {
+      "component": "人",
+      "form": "人-1",
+      "anchorX": 0.0345,
+      "anchorY": 0.025,
+      "scaleX": 0.431,
+      "scaleY": 0.9875,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "白",
+      "form": "白-1",
+      "anchorX": 0.4655,
+      "anchorY": 0.35,
+      "scaleX": 0.4828,
+      "scaleY": 0.65,
+      "role": "声",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上"}]
+}

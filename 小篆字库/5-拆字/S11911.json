@@ -1,0 +1,33 @@
+{
+  "glyph": "S11911",
+  "char": "拇",
+  "canvas": [56, 80],
+  "parts": [
+    {
+      "component": "手",
+      "form": "手-1",
+      "anchorX": 0.0179,
+      "anchorY": 0.0375,
+      "scaleX": 0.3929,
+      "scaleY": 0.9625,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "母",
+      "form": "母-1",
+      "anchorX": 0.4107,
+      "anchorY": 0.0375,
+      "scaleX": 0.5536,
+      "scaleY": 0.9875,
+      "role": "声",
+      "origin": "remainder",
+      "note": "其余部分按《说文》推定，连接方式与单字形不同，待核"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：只找到主构件"}]
+}

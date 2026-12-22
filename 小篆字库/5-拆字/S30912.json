@@ -1,0 +1,33 @@
+{
+  "glyph": "S30912",
+  "char": "𠬸",
+  "canvas": [85, 134],
+  "parts": [
+    {
+      "component": "又",
+      "form": "又-1",
+      "anchorX": 0.002,
+      "anchorY": 0.0162,
+      "scaleX": 0.9842,
+      "scaleY": 0.5348,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "囘",
+      "form": "囘-1",
+      "anchorX": 0.0608,
+      "anchorY": 0.5759,
+      "scaleX": 0.7842,
+      "scaleY": 0.4228,
+      "role": "义",
+      "origin": "remainder",
+      "note": "其余部分按《说文》推定，连接方式与单字形不同，待核"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：只找到主构件"}]
+}

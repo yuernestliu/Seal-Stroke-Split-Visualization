@@ -1,0 +1,32 @@
+{
+  "glyph": "S07005",
+  "char": "依",
+  "canvas": [52, 80],
+  "parts": [
+    {
+      "component": "人",
+      "form": "人-1",
+      "anchorX": 0.0305,
+      "anchorY": 0.0323,
+      "scaleX": 0.3237,
+      "scaleY": 0.9354,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "衣",
+      "form": "衣-1",
+      "anchorX": 0.3766,
+      "anchorY": 0.0573,
+      "scaleX": 0.5737,
+      "scaleY": 0.9479,
+      "role": "声",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上"}]
+}

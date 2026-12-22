@@ -1,0 +1,32 @@
+{
+  "glyph": "S13835",
+  "char": "橋",
+  "canvas": [58, 80],
+  "parts": [
+    {
+      "component": "木",
+      "form": "木-1",
+      "anchorX": 0.0172,
+      "anchorY": 0.025,
+      "scaleX": 0.3793,
+      "scaleY": 1.0,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "喬",
+      "form": "喬-1",
+      "anchorX": 0.3621,
+      "anchorY": 0.0625,
+      "scaleX": 0.6034,
+      "scaleY": 0.95,
+      "role": "声",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上"}]
+}

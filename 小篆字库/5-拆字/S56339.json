@@ -1,0 +1,33 @@
+{
+  "glyph": "S56339",
+  "char": "𦺋",
+  "canvas": [89, 133],
+  "parts": [
+    {
+      "component": "艸",
+      "form": "艸-1",
+      "anchorX": 0.0244,
+      "anchorY": 0.0088,
+      "scaleX": 0.4119,
+      "scaleY": 0.9974,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "嫂",
+      "form": "嫂-1",
+      "anchorX": 0.1008,
+      "anchorY": 0.0464,
+      "scaleX": 0.8861,
+      "scaleY": 0.9448,
+      "role": "声",
+      "origin": "remainder",
+      "note": "其余部分按《说文》推定，连接方式与单字形不同，待核"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：只找到主构件"}]
+}

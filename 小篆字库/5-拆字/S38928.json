@@ -1,0 +1,32 @@
+{
+  "glyph": "S38928",
+  "char": "𢪈",
+  "canvas": [93, 133],
+  "parts": [
+    {
+      "component": "手",
+      "form": "手-1",
+      "anchorX": 0.0215,
+      "anchorY": 0.0075,
+      "scaleX": 0.3978,
+      "scaleY": 0.9925,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "冄",
+      "form": "冄-1",
+      "anchorX": 0.2871,
+      "anchorY": 0.0752,
+      "scaleX": 0.6914,
+      "scaleY": 0.8571,
+      "role": "声",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上"}]
+}

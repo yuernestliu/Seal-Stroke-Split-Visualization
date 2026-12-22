@@ -1,0 +1,32 @@
+{
+  "glyph": "S11240",
+  "char": "怨",
+  "canvas": [57, 80],
+  "parts": [
+    {
+      "component": "心",
+      "form": "心-1",
+      "anchorX": 0.1404,
+      "anchorY": 0.0625,
+      "scaleX": 0.7018,
+      "scaleY": 0.625,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "夗",
+      "form": "夗-2",
+      "anchorX": 0.0,
+      "anchorY": 0.475,
+      "scaleX": 0.9649,
+      "scaleY": 0.5375,
+      "role": "声",
+      "origin": "variant"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：对上（组合变体）"}]
+}

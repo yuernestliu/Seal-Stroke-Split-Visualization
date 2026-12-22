@@ -1,0 +1,32 @@
+{
+  "glyph": "S14548",
+  "char": "洔",
+  "canvas": [60, 80],
+  "parts": [
+    {
+      "component": "水",
+      "form": "水-1",
+      "anchorX": 0.0333,
+      "anchorY": 0.0625,
+      "scaleX": 0.4167,
+      "scaleY": 0.9375,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "寺",
+      "form": "寺-1",
+      "anchorX": 0.45,
+      "anchorY": 0.0375,
+      "scaleX": 0.5167,
+      "scaleY": 0.975,
+      "role": "声",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上"}]
+}

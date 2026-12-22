@@ -1,0 +1,32 @@
+{
+  "glyph": "S11148",
+  "char": "忌",
+  "canvas": [50, 80],
+  "parts": [
+    {
+      "component": "心",
+      "form": "心-1",
+      "anchorX": 0.04,
+      "anchorY": 0.025,
+      "scaleX": 0.92,
+      "scaleY": 0.6125,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "己",
+      "form": "己-2",
+      "anchorX": 0.14,
+      "anchorY": 0.625,
+      "scaleX": 0.76,
+      "scaleY": 0.3875,
+      "role": "声",
+      "origin": "variant"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：对上（组合变体）"}]
+}

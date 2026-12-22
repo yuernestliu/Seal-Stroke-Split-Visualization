@@ -1,0 +1,32 @@
+{
+  "glyph": "S14638",
+  "char": "浮",
+  "canvas": [63, 80],
+  "parts": [
+    {
+      "component": "水",
+      "form": "水-1",
+      "anchorX": 0.0,
+      "anchorY": 0.0375,
+      "scaleX": 0.5238,
+      "scaleY": 0.9625,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "孚",
+      "form": "孚-2",
+      "anchorX": 0.4921,
+      "anchorY": 0.0375,
+      "scaleX": 0.4921,
+      "scaleY": 0.9375,
+      "role": "声",
+      "origin": "variant"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：对上（组合变体）"}]
+}

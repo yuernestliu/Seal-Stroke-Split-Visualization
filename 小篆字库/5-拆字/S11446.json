@@ -1,0 +1,32 @@
+{
+  "glyph": "S11446",
+  "char": "惶",
+  "canvas": [62, 80],
+  "parts": [
+    {
+      "component": "心",
+      "form": "心-1",
+      "anchorX": 0.0323,
+      "anchorY": 0.025,
+      "scaleX": 0.4032,
+      "scaleY": 0.9875,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "皇",
+      "form": "皇-1",
+      "anchorX": 0.4355,
+      "anchorY": 0.175,
+      "scaleX": 0.5484,
+      "scaleY": 0.85,
+      "role": "声",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上"}]
+}

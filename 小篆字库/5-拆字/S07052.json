@@ -1,0 +1,32 @@
+{
+  "glyph": "S07052",
+  "char": "俌",
+  "canvas": [55, 80],
+  "parts": [
+    {
+      "component": "人",
+      "form": "人-2",
+      "anchorX": 0.0727,
+      "anchorY": 0.025,
+      "scaleX": 0.2545,
+      "scaleY": 0.8625,
+      "role": "义",
+      "origin": "variant"
+    },
+    {
+      "component": "甫",
+      "form": "甫-1",
+      "anchorX": 0.3455,
+      "anchorY": 0.05,
+      "scaleX": 0.6,
+      "scaleY": 0.975,
+      "role": "声",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上（偏旁变体）"}]
+}

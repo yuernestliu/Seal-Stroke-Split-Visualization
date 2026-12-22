@@ -1,0 +1,32 @@
+{
+  "glyph": "S39022",
+  "char": "𢫦",
+  "canvas": [99, 133],
+  "parts": [
+    {
+      "component": "手",
+      "form": "手-1",
+      "anchorX": 0.0202,
+      "anchorY": 0.015,
+      "scaleX": 0.3636,
+      "scaleY": 0.985,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "百",
+      "form": "百-1",
+      "anchorX": 0.3939,
+      "anchorY": 0.2857,
+      "scaleX": 0.596,
+      "scaleY": 0.6165,
+      "role": "声",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上"}]
+}

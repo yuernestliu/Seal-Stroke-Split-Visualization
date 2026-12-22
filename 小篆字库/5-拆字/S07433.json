@@ -1,0 +1,32 @@
+{
+  "glyph": "S07433",
+  "char": "光",
+  "canvas": [60, 80],
+  "parts": [
+    {
+      "component": "火",
+      "form": "火-1",
+      "anchorX": 0.0167,
+      "anchorY": 0.65,
+      "scaleX": 0.95,
+      "scaleY": 0.375,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "人",
+      "form": "人-1",
+      "anchorX": 0.2833,
+      "anchorY": 0.025,
+      "scaleX": 0.55,
+      "scaleY": 0.7375,
+      "role": "义",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上"}]
+}

@@ -1,0 +1,32 @@
+{
+  "glyph": "S20197",
+  "char": "茥",
+  "canvas": [53, 80],
+  "parts": [
+    {
+      "component": "艸",
+      "form": "艸-1",
+      "anchorX": 0.0189,
+      "anchorY": 0.6,
+      "scaleX": 0.9434,
+      "scaleY": 0.4125,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "圭",
+      "form": "圭-2",
+      "anchorX": 0.0566,
+      "anchorY": 0.025,
+      "scaleX": 0.8113,
+      "scaleY": 0.675,
+      "role": "声",
+      "origin": "variant"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：对上（组合变体）"}]
+}

@@ -1,0 +1,33 @@
+{
+  "glyph": "S15311",
+  "char": "瀏",
+  "canvas": [64, 80],
+  "parts": [
+    {
+      "component": "水",
+      "form": "水-1",
+      "anchorX": 0.3438,
+      "anchorY": 0.1,
+      "scaleX": 0.3281,
+      "scaleY": 0.525,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "劉",
+      "form": null,
+      "anchorX": 0.0312,
+      "anchorY": 0.0375,
+      "scaleX": 0.9375,
+      "scaleY": 0.9875,
+      "role": "声",
+      "origin": "remainder",
+      "note": "《说文》所说构件，部件库里还没有它的写法"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：有模板的构件对上"}]
+}

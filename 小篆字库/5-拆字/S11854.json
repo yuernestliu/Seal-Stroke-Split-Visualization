@@ -1,0 +1,32 @@
+{
+  "glyph": "S11854",
+  "char": "抎",
+  "canvas": [59, 80],
+  "parts": [
+    {
+      "component": "手",
+      "form": "手-1",
+      "anchorX": 0.0169,
+      "anchorY": 0.0375,
+      "scaleX": 0.3729,
+      "scaleY": 0.975,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "云",
+      "form": "云-2",
+      "anchorX": 0.3729,
+      "anchorY": 0.325,
+      "scaleX": 0.5763,
+      "scaleY": 0.5875,
+      "role": "声",
+      "origin": "variant"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：对上（组合变体）"}]
+}

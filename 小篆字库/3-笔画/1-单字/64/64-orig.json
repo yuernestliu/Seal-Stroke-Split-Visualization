@@ -1,0 +1,96 @@
+{
+  "id": 64,
+  "character": "工",
+  "width": 63.0,
+  "height": 67.0,
+  "strokeCount": 3,
+  "source": {
+    "centerline": "2-字形/处理批次/current-167.zip/S10661/site-solid.svg",
+    "outline": "2-字形/标准字库.zip/64/outline.svg",
+    "original": "0-字库/原始字形.zip/S10661.png",
+    "originalViewBoxOrigin": [
+      0.0,
+      0.0
+    ]
+  },
+  "strokes": [
+    {
+      "sourceStrokeId": "S1",
+      "shapeId": "P0003",
+      "x": 0.4920634921,
+      "y": 0.0597014925,
+      "scaleX": 0.0158730159,
+      "scaleY": 0.8955223881,
+      "classificationCandidate": {
+        "family": "竖",
+        "directionAngleDeg": -89.05,
+        "nearThreshold": false
+      },
+      "geometryClass": "斜直线",
+      "commands": [
+        [
+          "M",
+          0.0,
+          1.0
+        ],
+        [
+          "L",
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "sourceStrokeId": "S2",
+      "shapeId": "P0024",
+      "x": 0.0634920635,
+      "y": 0.0746268657,
+      "scaleX": 0.8571428571,
+      "scaleY": 0.0149253731,
+      "classificationCandidate": {
+        "family": "横",
+        "directionAngleDeg": -178.94,
+        "nearThreshold": false
+      },
+      "geometryClass": "斜直线",
+      "commands": [
+        [
+          "M",
+          1.0,
+          1.0
+        ],
+        [
+          "L",
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "sourceStrokeId": "S3",
+      "shapeId": "P0002",
+      "x": 0.0952380952,
+      "y": 0.9402985075,
+      "scaleX": 0.7619047619,
+      "scaleY": 0.0,
+      "classificationCandidate": {
+        "family": "横",
+        "directionAngleDeg": 0.0,
+        "nearThreshold": false
+      },
+      "geometryClass": "横直线",
+      "commands": [
+        [
+          "M",
+          0.0,
+          0.0
+        ],
+        [
+          "L",
+          1.0,
+          0.0
+        ]
+      ]
+    }
+  ]
+}

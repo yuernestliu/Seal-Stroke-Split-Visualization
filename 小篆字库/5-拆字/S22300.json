@@ -1,0 +1,33 @@
+{
+  "glyph": "S22300",
+  "char": "譜",
+  "canvas": [66, 80],
+  "parts": [
+    {
+      "component": "言",
+      "form": "言-1",
+      "anchorX": 0.0152,
+      "anchorY": 0.025,
+      "scaleX": 0.4955,
+      "scaleY": 0.9375,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "普",
+      "form": "普-1",
+      "anchorX": 0.45,
+      "anchorY": 0.0875,
+      "scaleX": 0.4742,
+      "scaleY": 0.9375,
+      "role": "声",
+      "origin": "remainder",
+      "note": "其余部分按《说文》推定，连接方式与单字形不同，待核"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：只找到主构件"}]
+}

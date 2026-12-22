@@ -1,0 +1,33 @@
+{
+  "glyph": "S20428",
+  "char": "萌",
+  "canvas": [54, 80],
+  "parts": [
+    {
+      "component": "艸",
+      "form": "艸-1",
+      "anchorX": 0.0926,
+      "anchorY": 0.6625,
+      "scaleX": 0.8519,
+      "scaleY": 0.3375,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "明",
+      "form": "明-1",
+      "anchorX": 0.037,
+      "anchorY": 0.0375,
+      "scaleX": 0.9259,
+      "scaleY": 0.6375,
+      "role": "声",
+      "origin": "remainder",
+      "note": "其余部分按《说文》推定，连接方式与单字形不同，待核"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：只找到主构件"}]
+}

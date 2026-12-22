@@ -1,0 +1,32 @@
+{
+  "glyph": "S18648",
+  "char": "紘",
+  "canvas": [55, 80],
+  "parts": [
+    {
+      "component": "糸",
+      "form": "糸-1",
+      "anchorX": 0.0182,
+      "anchorY": 0.025,
+      "scaleX": 0.4,
+      "scaleY": 0.9875,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "厷",
+      "form": "厷-1",
+      "anchorX": 0.4364,
+      "anchorY": 0.05,
+      "scaleX": 0.5091,
+      "scaleY": 0.8625,
+      "role": "声",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上"}]
+}

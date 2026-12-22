@@ -1,0 +1,106 @@
+{
+  "id": 60,
+  "character": "小",
+  "width": 52.0,
+  "height": 80.0,
+  "strokeCount": 3,
+  "source": {
+    "centerline": "2-字形/处理批次/current-167.zip/S10191/site-solid.svg",
+    "outline": "2-字形/标准字库.zip/60/outline.svg",
+    "original": "0-字库/原始字形.zip/S10191.png",
+    "originalViewBoxOrigin": [
+      0.0,
+      0.0
+    ]
+  },
+  "strokes": [
+    {
+      "sourceStrokeId": "S1",
+      "shapeId": "P0010",
+      "x": 0.4807692308,
+      "y": 0.05,
+      "scaleX": 0.0,
+      "scaleY": 0.925,
+      "classificationCandidate": {
+        "family": "竖",
+        "directionAngleDeg": -90.0,
+        "nearThreshold": false
+      },
+      "geometryClass": "纵直线",
+      "commands": [
+        [
+          "M",
+          0.0,
+          1.0
+        ],
+        [
+          "L",
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "sourceStrokeId": "S2",
+      "shapeId": "P0268",
+      "x": 0.0576923077,
+      "y": 0.1125,
+      "scaleX": 0.0961538462,
+      "scaleY": 0.775,
+      "classificationCandidate": null,
+      "geometryClass": "曲线",
+      "commands": [
+        [
+          "M",
+          0.8,
+          1.0
+        ],
+        [
+          "Q",
+          1.0,
+          0.3870967742,
+          0.5,
+          0.1935483871
+        ],
+        [
+          "Q",
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "sourceStrokeId": "S3",
+      "shapeId": "P0269",
+      "x": 0.8076923077,
+      "y": 0.1125,
+      "scaleX": 0.1153846154,
+      "scaleY": 0.7625,
+      "classificationCandidate": null,
+      "geometryClass": "曲线",
+      "commands": [
+        [
+          "M",
+          0.3333333333,
+          1.0
+        ],
+        [
+          "Q",
+          0.0,
+          0.5081967213,
+          0.5,
+          0.2540983607
+        ],
+        [
+          "Q",
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    }
+  ]
+}

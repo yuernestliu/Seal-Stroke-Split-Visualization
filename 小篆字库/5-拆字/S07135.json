@@ -1,0 +1,32 @@
+{
+  "glyph": "S07135",
+  "char": "借",
+  "canvas": [58, 80],
+  "parts": [
+    {
+      "component": "人",
+      "form": "人-2",
+      "anchorX": 0.0862,
+      "anchorY": 0.025,
+      "scaleX": 0.2586,
+      "scaleY": 0.8875,
+      "role": "义",
+      "origin": "variant"
+    },
+    {
+      "component": "昔",
+      "form": "昔-1",
+      "anchorX": 0.3103,
+      "anchorY": 0.225,
+      "scaleX": 0.6724,
+      "scaleY": 0.8,
+      "role": "声",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上（偏旁变体）"}]
+}

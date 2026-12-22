@@ -1,0 +1,32 @@
+{
+  "glyph": "S13611",
+  "char": "楫",
+  "canvas": [53, 80],
+  "parts": [
+    {
+      "component": "木",
+      "form": "木-1",
+      "anchorX": 0.0189,
+      "anchorY": 0.05,
+      "scaleX": 0.4151,
+      "scaleY": 0.975,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "咠",
+      "form": "咠-2",
+      "anchorX": 0.4528,
+      "anchorY": 0.025,
+      "scaleX": 0.4906,
+      "scaleY": 1.0,
+      "role": "声",
+      "origin": "variant"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：对上（组合变体）"}]
+}

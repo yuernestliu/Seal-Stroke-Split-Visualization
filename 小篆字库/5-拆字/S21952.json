@@ -1,0 +1,21 @@
+{
+  "glyph": "S21952",
+  "char": "言",
+  "canvas": [56, 80],
+  "parts": [
+    {
+      "component": "言",
+      "form": "言-1",
+      "anchorX": 0.0357,
+      "anchorY": 0.025,
+      "scaleX": 0.9107,
+      "scaleY": 0.9875,
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：部首本字"}]
+}

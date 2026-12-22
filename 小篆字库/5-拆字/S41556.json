@@ -1,0 +1,32 @@
+{
+  "glyph": "S41556",
+  "char": "𣓌",
+  "canvas": [96, 133],
+  "parts": [
+    {
+      "component": "木",
+      "form": "木-1",
+      "anchorX": 0.0104,
+      "anchorY": 0.0075,
+      "scaleX": 0.3646,
+      "scaleY": 1.0,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "咎",
+      "form": "咎-1",
+      "anchorX": 0.3438,
+      "anchorY": 0.0376,
+      "scaleX": 0.6354,
+      "scaleY": 0.9398,
+      "role": "声",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上"}]
+}

@@ -1,0 +1,32 @@
+{
+  "glyph": "S20433",
+  "char": "萑",
+  "canvas": [46, 80],
+  "parts": [
+    {
+      "component": "艸",
+      "form": "艸-1",
+      "anchorX": 0.0217,
+      "anchorY": 0.7,
+      "scaleX": 0.9348,
+      "scaleY": 0.325,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "隹",
+      "form": "隹-2",
+      "anchorX": 0.1304,
+      "anchorY": 0.0375,
+      "scaleX": 0.7826,
+      "scaleY": 0.7125,
+      "role": "声",
+      "origin": "variant"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：对上（组合变体）"}]
+}

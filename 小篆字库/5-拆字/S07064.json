@@ -1,0 +1,32 @@
+{
+  "glyph": "S07064",
+  "char": "俘",
+  "canvas": [54, 80],
+  "parts": [
+    {
+      "component": "人",
+      "form": "人-1",
+      "anchorX": 0.0185,
+      "anchorY": 0.0625,
+      "scaleX": 0.3889,
+      "scaleY": 0.9,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "孚",
+      "form": "孚-2",
+      "anchorX": 0.4259,
+      "anchorY": 0.025,
+      "scaleX": 0.5185,
+      "scaleY": 1.0,
+      "role": "声",
+      "origin": "variant"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：对上（组合变体）"}]
+}

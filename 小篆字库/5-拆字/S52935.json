@@ -1,0 +1,32 @@
+{
+  "glyph": "S52935",
+  "char": "𦄿",
+  "canvas": [95, 133],
+  "parts": [
+    {
+      "component": "糸",
+      "form": "糸-1",
+      "anchorX": 0.0105,
+      "anchorY": 0.0301,
+      "scaleX": 0.3474,
+      "scaleY": 0.9699,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "黑",
+      "form": "黑-2",
+      "anchorX": 0.3158,
+      "anchorY": 0.0451,
+      "scaleX": 0.6632,
+      "scaleY": 0.9098,
+      "role": "声",
+      "origin": "variant"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：对上（组合变体）"}]
+}

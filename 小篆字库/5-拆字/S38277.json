@@ -1,0 +1,33 @@
+{
+  "glyph": "S38277",
+  "char": "𢟽",
+  "canvas": [76, 133],
+  "parts": [
+    {
+      "component": "心",
+      "form": "心-1",
+      "anchorX": 0.0526,
+      "anchorY": 0.0075,
+      "scaleX": 0.8684,
+      "scaleY": 0.4887,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "莫",
+      "form": "莫-1",
+      "anchorX": 0.0,
+      "anchorY": 0.4962,
+      "scaleX": 0.9737,
+      "scaleY": 0.5188,
+      "role": "声",
+      "origin": "remainder",
+      "note": "其余部分按《说文》推定，连接方式与单字形不同，待核"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：只找到主构件"}]
+}

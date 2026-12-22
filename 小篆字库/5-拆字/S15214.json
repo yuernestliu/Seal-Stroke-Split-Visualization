@@ -1,0 +1,32 @@
+{
+  "glyph": "S15214",
+  "char": "澮",
+  "canvas": [60, 80],
+  "parts": [
+    {
+      "component": "水",
+      "form": "水-1",
+      "anchorX": 0.0167,
+      "anchorY": 0.0375,
+      "scaleX": 0.9167,
+      "scaleY": 0.925,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "會",
+      "form": "會-1",
+      "anchorX": 0.1833,
+      "anchorY": 0.1125,
+      "scaleX": 0.8,
+      "scaleY": 0.9125,
+      "role": "声",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上"}]
+}

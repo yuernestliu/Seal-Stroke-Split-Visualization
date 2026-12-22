@@ -1,0 +1,32 @@
+{
+  "glyph": "S24404",
+  "char": "鎔",
+  "canvas": [58, 80],
+  "parts": [
+    {
+      "component": "金",
+      "form": "金-1",
+      "anchorX": 0.0345,
+      "anchorY": 0.025,
+      "scaleX": 0.6207,
+      "scaleY": 0.825,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "容",
+      "form": "容-1",
+      "anchorX": 0.0172,
+      "anchorY": 0.05,
+      "scaleX": 0.9655,
+      "scaleY": 0.9625,
+      "role": "声",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上"}]
+}

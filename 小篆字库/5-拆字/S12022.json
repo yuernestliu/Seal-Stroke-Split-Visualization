@@ -1,0 +1,32 @@
+{
+  "glyph": "S12022",
+  "char": "挶",
+  "canvas": [58, 80],
+  "parts": [
+    {
+      "component": "手",
+      "form": "手-1",
+      "anchorX": 0.0172,
+      "anchorY": 0.0375,
+      "scaleX": 0.431,
+      "scaleY": 0.975,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "局",
+      "form": "局-1",
+      "anchorX": 0.4138,
+      "anchorY": 0.0375,
+      "scaleX": 0.5517,
+      "scaleY": 0.95,
+      "role": "声",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上"}]
+}

@@ -1,0 +1,19 @@
+{
+  "component": "一",
+  "kind": "basic",
+  "note": "",
+  "forms": [
+    {
+      "id": "一-1",
+      "name": "单字形",
+      "standard": true,
+      "aspect": 15.25,
+      "source": {"glyph": "S06592", "edges": [0]},
+      "status": "auto",
+      "owner": "",
+      "reviewer": "",
+      "note": "跑批模板：该字单独成字时的字形",
+      "commands": [["M", 0.967, 0.5], ["L", 0.033, 0.5]]
+    }
+  ]
+}

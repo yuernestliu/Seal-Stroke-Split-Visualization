@@ -1,0 +1,32 @@
+{
+  "glyph": "S23980",
+  "char": "釬",
+  "canvas": [64, 80],
+  "parts": [
+    {
+      "component": "金",
+      "form": "金-1",
+      "anchorX": 0.0312,
+      "anchorY": 0.0875,
+      "scaleX": 0.5156,
+      "scaleY": 0.9125,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "干",
+      "form": "干-1",
+      "anchorX": 0.5312,
+      "anchorY": 0.0375,
+      "scaleX": 0.4375,
+      "scaleY": 0.9625,
+      "role": "声",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上"}]
+}

@@ -1,0 +1,32 @@
+{
+  "glyph": "S14503",
+  "char": "泧",
+  "canvas": [58, 80],
+  "parts": [
+    {
+      "component": "水",
+      "form": "水-1",
+      "anchorX": 0.0172,
+      "anchorY": 0.05,
+      "scaleX": 0.4483,
+      "scaleY": 0.975,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "戉",
+      "form": "戉-2",
+      "anchorX": 0.431,
+      "anchorY": 0.025,
+      "scaleX": 0.5172,
+      "scaleY": 0.9875,
+      "role": "声",
+      "origin": "variant"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：对上（组合变体）"}]
+}

@@ -1,0 +1,32 @@
+{
+  "glyph": "S38341",
+  "char": "𢠽",
+  "canvas": [88, 133],
+  "parts": [
+    {
+      "component": "心",
+      "form": "心-1",
+      "anchorX": 0.0,
+      "anchorY": 0.0226,
+      "scaleX": 0.4432,
+      "scaleY": 0.9624,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "象",
+      "form": "象-2",
+      "anchorX": 0.3864,
+      "anchorY": 0.015,
+      "scaleX": 0.5909,
+      "scaleY": 0.985,
+      "role": "声",
+      "origin": "variant"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：对上（组合变体）"}]
+}

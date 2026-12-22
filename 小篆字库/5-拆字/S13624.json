@@ -1,0 +1,32 @@
+{
+  "glyph": "S13624",
+  "char": "楸",
+  "canvas": [60, 80],
+  "parts": [
+    {
+      "component": "木",
+      "form": "木-1",
+      "anchorX": 0.0333,
+      "anchorY": 0.0375,
+      "scaleX": 0.3533,
+      "scaleY": 0.9875,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "秋",
+      "form": "秋-2",
+      "anchorX": 0.32,
+      "anchorY": 0.075,
+      "scaleX": 0.6467,
+      "scaleY": 0.9,
+      "role": "声",
+      "origin": "variant"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：对上（组合变体）"}]
+}

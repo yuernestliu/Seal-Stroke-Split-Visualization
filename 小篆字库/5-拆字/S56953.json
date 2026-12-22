@@ -1,0 +1,33 @@
+{
+  "glyph": "S56953",
+  "char": "𧃱",
+  "canvas": [86, 133],
+  "parts": [
+    {
+      "component": "艸",
+      "form": "艸-1",
+      "anchorX": 0.0485,
+      "anchorY": 0.678,
+      "scaleX": 0.8798,
+      "scaleY": 0.3358,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "𤕦",
+      "form": "𤕦-1",
+      "anchorX": 0.002,
+      "anchorY": 0.0088,
+      "scaleX": 0.996,
+      "scaleY": 0.7268,
+      "role": "声",
+      "origin": "remainder",
+      "note": "其余部分按《说文》推定，连接方式与单字形不同，待核"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：只找到主构件"}]
+}

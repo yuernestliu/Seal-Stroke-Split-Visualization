@@ -1,0 +1,32 @@
+{
+  "glyph": "S13323",
+  "char": "桋",
+  "canvas": [58, 80],
+  "parts": [
+    {
+      "component": "木",
+      "form": "木-1",
+      "anchorX": 0.0345,
+      "anchorY": 0.025,
+      "scaleX": 0.3966,
+      "scaleY": 0.975,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "夷",
+      "form": "夷-2",
+      "anchorX": 0.3966,
+      "anchorY": 0.0625,
+      "scaleX": 0.5517,
+      "scaleY": 0.9625,
+      "role": "声",
+      "origin": "variant"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：对上（组合变体）"}]
+}

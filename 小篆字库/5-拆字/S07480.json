@@ -1,0 +1,32 @@
+{
+  "glyph": "S07480",
+  "char": "典",
+  "canvas": [55, 80],
+  "parts": [
+    {
+      "component": "冊",
+      "form": "冊-1",
+      "anchorX": 0.0545,
+      "anchorY": 0.5125,
+      "scaleX": 0.8545,
+      "scaleY": 0.5125,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "丌",
+      "form": "丌-1",
+      "anchorX": 0.0,
+      "anchorY": 0.025,
+      "scaleX": 0.9818,
+      "scaleY": 0.4625,
+      "role": "义",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上"}]
+}

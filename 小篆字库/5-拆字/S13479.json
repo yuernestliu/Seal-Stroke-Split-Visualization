@@ -1,0 +1,32 @@
+{
+  "glyph": "S13479",
+  "char": "棧",
+  "canvas": [54, 80],
+  "parts": [
+    {
+      "component": "木",
+      "form": "木-1",
+      "anchorX": 0.0185,
+      "anchorY": 0.025,
+      "scaleX": 0.3889,
+      "scaleY": 0.975,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "戔",
+      "form": "戔-1",
+      "anchorX": 0.3204,
+      "anchorY": 0.0625,
+      "scaleX": 0.6611,
+      "scaleY": 0.95,
+      "role": "声",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上"}]
+}

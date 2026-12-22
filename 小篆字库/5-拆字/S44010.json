@@ -1,0 +1,32 @@
+{
+  "glyph": "S44010",
+  "char": "𣹢",
+  "canvas": [98, 133],
+  "parts": [
+    {
+      "component": "水",
+      "form": "水-1",
+      "anchorX": 0.0204,
+      "anchorY": 0.015,
+      "scaleX": 0.4184,
+      "scaleY": 0.9774,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "圅",
+      "form": "圅-1",
+      "anchorX": 0.449,
+      "anchorY": 0.1203,
+      "scaleX": 0.5204,
+      "scaleY": 0.8571,
+      "role": "声",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上"}]
+}

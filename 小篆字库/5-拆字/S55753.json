@@ -1,0 +1,32 @@
+{
+  "glyph": "S55753",
+  "char": "𦱁",
+  "canvas": [75, 133],
+  "parts": [
+    {
+      "component": "艸",
+      "form": "艸-1",
+      "anchorX": 0.0289,
+      "anchorY": 0.5892,
+      "scaleX": 0.9421,
+      "scaleY": 0.4245,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "弦",
+      "form": "弦-2",
+      "anchorX": 0.0556,
+      "anchorY": 0.0088,
+      "scaleX": 0.8355,
+      "scaleY": 0.7042,
+      "role": "声",
+      "origin": "variant"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：对上（组合变体）"}]
+}

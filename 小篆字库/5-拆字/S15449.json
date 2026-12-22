@@ -1,0 +1,21 @@
+{
+  "glyph": "S15449",
+  "char": "炙",
+  "canvas": [55, 80],
+  "parts": [
+    {
+      "component": "炙",
+      "form": "炙-1",
+      "anchorX": 0.0,
+      "anchorY": 0.0375,
+      "scaleX": 0.9455,
+      "scaleY": 0.975,
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：部首本字"}]
+}

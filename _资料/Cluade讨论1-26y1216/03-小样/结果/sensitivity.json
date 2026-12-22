@@ -1,0 +1,149 @@
+[
+ {
+  "collinearDeg": 130,
+  "tangentSW": 1.0,
+  "positionOK": "6/6",
+  "sameTopology": "28/28",
+  "sameTypedNodes": "28/28"
+ },
+ {
+  "collinearDeg": 130,
+  "tangentSW": 1.6,
+  "positionOK": "6/6",
+  "sameTopology": "28/28",
+  "sameTypedNodes": "28/28"
+ },
+ {
+  "collinearDeg": 130,
+  "tangentSW": 2.2,
+  "positionOK": "6/6",
+  "sameTopology": "28/28",
+  "sameTypedNodes": "25/28"
+ },
+ {
+  "collinearDeg": 135,
+  "tangentSW": 1.0,
+  "positionOK": "6/6",
+  "sameTopology": "28/28",
+  "sameTypedNodes": "28/28"
+ },
+ {
+  "collinearDeg": 135,
+  "tangentSW": 1.6,
+  "positionOK": "6/6",
+  "sameTopology": "28/28",
+  "sameTypedNodes": "28/28"
+ },
+ {
+  "collinearDeg": 135,
+  "tangentSW": 2.2,
+  "positionOK": "6/6",
+  "sameTopology": "28/28",
+  "sameTypedNodes": "25/28"
+ },
+ {
+  "collinearDeg": 140,
+  "tangentSW": 1.0,
+  "positionOK": "6/6",
+  "sameTopology": "28/28",
+  "sameTypedNodes": "27/28"
+ },
+ {
+  "collinearDeg": 140,
+  "tangentSW": 1.6,
+  "positionOK": "6/6",
+  "sameTopology": "28/28",
+  "sameTypedNodes": "27/28"
+ },
+ {
+  "collinearDeg": 140,
+  "tangentSW": 2.2,
+  "positionOK": "6/6",
+  "sameTopology": "28/28",
+  "sameTypedNodes": "23/28"
+ },
+ {
+  "collinearDeg": 145,
+  "tangentSW": 1.0,
+  "positionOK": "6/6",
+  "sameTopology": "28/28",
+  "sameTypedNodes": "25/28"
+ },
+ {
+  "collinearDeg": 145,
+  "tangentSW": 1.6,
+  "positionOK": "6/6",
+  "sameTopology": "28/28",
+  "sameTypedNodes": "27/28"
+ },
+ {
+  "collinearDeg": 145,
+  "tangentSW": 2.2,
+  "positionOK": "6/6",
+  "sameTopology": "28/28",
+  "sameTypedNodes": "21/28"
+ },
+ {
+  "collinearDeg": 150,
+  "tangentSW": 1.0,
+  "positionOK": "6/6",
+  "sameTopology": "28/28",
+  "sameTypedNodes": "24/28"
+ },
+ {
+  "collinearDeg": 150,
+  "tangentSW": 1.6,
+  "positionOK": "6/6",
+  "sameTopology": "28/28",
+  "sameTypedNodes": "24/28"
+ },
+ {
+  "collinearDeg": 150,
+  "tangentSW": 2.2,
+  "positionOK": "6/6",
+  "sameTopology": "28/28",
+  "sameTypedNodes": "22/28"
+ },
+ {
+  "collinearDeg": 155,
+  "tangentSW": 1.0,
+  "positionOK": "6/6",
+  "sameTopology": "28/28",
+  "sameTypedNodes": "23/28"
+ },
+ {
+  "collinearDeg": 155,
+  "tangentSW": 1.6,
+  "positionOK": "6/6",
+  "sameTopology": "28/28",
+  "sameTypedNodes": "19/28"
+ },
+ {
+  "collinearDeg": 155,
+  "tangentSW": 2.2,
+  "positionOK": "6/6",
+  "sameTopology": "28/28",
+  "sameTypedNodes": "19/28"
+ },
+ {
+  "collinearDeg": 160,
+  "tangentSW": 1.0,
+  "positionOK": "5/6",
+  "sameTopology": "28/28",
+  "sameTypedNodes": "13/28"
+ },
+ {
+  "collinearDeg": 160,
+  "tangentSW": 1.6,
+  "positionOK": "6/6",
+  "sameTopology": "28/28",
+  "sameTypedNodes": "18/28"
+ },
+ {
+  "collinearDeg": 160,
+  "tangentSW": 2.2,
+  "positionOK": "5/6",
+  "sameTopology": "28/28",
+  "sameTypedNodes": "24/28"
+ }
+]

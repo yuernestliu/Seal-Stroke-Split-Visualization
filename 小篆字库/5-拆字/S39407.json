@@ -1,0 +1,32 @@
+{
+  "glyph": "S39407",
+  "char": "𢱧",
+  "canvas": [98, 133],
+  "parts": [
+    {
+      "component": "手",
+      "form": "手-1",
+      "anchorX": 0.0102,
+      "anchorY": 0.015,
+      "scaleX": 0.3776,
+      "scaleY": 0.985,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "𣬉",
+      "form": "𣬉-2",
+      "anchorX": 0.3673,
+      "anchorY": 0.0602,
+      "scaleX": 0.6122,
+      "scaleY": 0.9398,
+      "role": "声",
+      "origin": "variant"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：对上（组合变体）"}]
+}

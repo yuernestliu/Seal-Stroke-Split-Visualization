@@ -1,0 +1,32 @@
+{
+  "glyph": "S13236",
+  "char": "柴",
+  "canvas": [51, 80],
+  "parts": [
+    {
+      "component": "木",
+      "form": "木-1",
+      "anchorX": 0.1373,
+      "anchorY": 0.025,
+      "scaleX": 0.6863,
+      "scaleY": 0.675,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "此",
+      "form": "此-1",
+      "anchorX": 0.0392,
+      "anchorY": 0.6875,
+      "scaleX": 0.9216,
+      "scaleY": 0.3375,
+      "role": "声",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上"}]
+}

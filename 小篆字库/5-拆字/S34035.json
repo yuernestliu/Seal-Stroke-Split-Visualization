@@ -1,0 +1,32 @@
+{
+  "glyph": "S34035",
+  "char": "𡝫",
+  "canvas": [92, 133],
+  "parts": [
+    {
+      "component": "女",
+      "form": "女-1",
+      "anchorX": 0.4565,
+      "anchorY": 0.0376,
+      "scaleX": 0.5435,
+      "scaleY": 0.6376,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "沾",
+      "form": "沾-1",
+      "anchorX": 0.0,
+      "anchorY": 0.015,
+      "scaleX": 0.9239,
+      "scaleY": 1.0,
+      "role": "声",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上"}]
+}

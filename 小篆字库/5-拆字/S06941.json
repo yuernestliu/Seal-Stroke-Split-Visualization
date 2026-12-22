@@ -1,0 +1,32 @@
+{
+  "glyph": "S06941",
+  "char": "佝",
+  "canvas": [60, 80],
+  "parts": [
+    {
+      "component": "人",
+      "form": "人-2",
+      "anchorX": 0.1,
+      "anchorY": 0.05,
+      "scaleX": 0.3333,
+      "scaleY": 0.9,
+      "role": "义",
+      "origin": "variant"
+    },
+    {
+      "component": "句",
+      "form": "句-1",
+      "anchorX": 0.0167,
+      "anchorY": 0.025,
+      "scaleX": 0.95,
+      "scaleY": 0.9875,
+      "role": "声",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上（偏旁变体）"}]
+}

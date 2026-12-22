@@ -1,0 +1,33 @@
+{
+  "glyph": "S44754",
+  "char": "𤅊",
+  "canvas": [96, 133],
+  "parts": [
+    {
+      "component": "水",
+      "form": "水-1",
+      "anchorX": -0.0086,
+      "anchorY": 0.0088,
+      "scaleX": 0.4131,
+      "scaleY": 0.9674,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "獻",
+      "form": "獻-1",
+      "anchorX": 0.3872,
+      "anchorY": 0.0163,
+      "scaleX": 0.5902,
+      "scaleY": 0.9899,
+      "role": "义",
+      "origin": "remainder",
+      "note": "其余部分按《说文》推定，连接方式与单字形不同，待核"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：只找到主构件"}]
+}

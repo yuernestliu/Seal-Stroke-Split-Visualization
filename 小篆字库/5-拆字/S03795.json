@@ -1,0 +1,33 @@
+{
+  "glyph": "S03795",
+  "char": "䋉",
+  "canvas": [53, 80],
+  "parts": [
+    {
+      "component": "糸",
+      "form": "糸-1",
+      "anchorX": 0.0189,
+      "anchorY": 0.025,
+      "scaleX": 0.4151,
+      "scaleY": 0.9875,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "穴",
+      "form": "穴-1",
+      "anchorX": 0.434,
+      "anchorY": 0.025,
+      "scaleX": 0.5094,
+      "scaleY": 0.9875,
+      "role": "声",
+      "origin": "remainder",
+      "note": "其余部分按《说文》推定，连接方式与单字形不同，待核"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：只找到主构件"}]
+}

@@ -1,0 +1,33 @@
+{
+  "glyph": "S56844",
+  "char": "𧂄",
+  "canvas": [77, 133],
+  "parts": [
+    {
+      "component": "艸",
+      "form": "艸-1",
+      "anchorX": 0.026,
+      "anchorY": 0.594,
+      "scaleX": 0.9221,
+      "scaleY": 0.4211,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "閻",
+      "form": "閻-1",
+      "anchorX": 0.013,
+      "anchorY": 0.015,
+      "scaleX": 0.974,
+      "scaleY": 0.7083,
+      "role": "声",
+      "origin": "remainder",
+      "note": "其余部分按《说文》推定，连接方式与单字形不同，待核"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：只找到主构件"}]
+}

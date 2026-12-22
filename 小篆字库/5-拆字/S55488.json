@@ -1,0 +1,32 @@
+{
+  "glyph": "S55488",
+  "char": "𦬸",
+  "canvas": [82, 133],
+  "parts": [
+    {
+      "component": "艸",
+      "form": "艸-1",
+      "anchorX": 0.0122,
+      "anchorY": 0.6767,
+      "scaleX": 0.9634,
+      "scaleY": 0.3233,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "术",
+      "form": "术-2",
+      "anchorX": 0.1707,
+      "anchorY": 0.0301,
+      "scaleX": 0.6585,
+      "scaleY": 0.6541,
+      "role": "声",
+      "origin": "variant"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：对上（组合变体）"}]
+}

@@ -1,0 +1,33 @@
+{
+  "glyph": "S18875",
+  "char": "緻",
+  "canvas": [58, 80],
+  "parts": [
+    {
+      "component": "糸",
+      "form": "糸-1",
+      "anchorX": 0.0172,
+      "anchorY": 0.075,
+      "scaleX": 0.3103,
+      "scaleY": 0.925,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "致",
+      "form": "致-1",
+      "anchorX": 0.2586,
+      "anchorY": 0.025,
+      "scaleX": 0.7069,
+      "scaleY": 0.975,
+      "role": "声",
+      "origin": "remainder",
+      "note": "其余部分按《说文》推定，连接方式与单字形不同，待核"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：只找到主构件"}]
+}

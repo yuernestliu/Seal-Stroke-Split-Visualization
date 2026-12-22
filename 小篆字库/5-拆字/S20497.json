@@ -1,0 +1,32 @@
+{
+  "glyph": "S20497",
+  "char": "葑",
+  "canvas": [50, 80],
+  "parts": [
+    {
+      "component": "艸",
+      "form": "艸-1",
+      "anchorX": 0.52,
+      "anchorY": 0.2625,
+      "scaleX": 0.44,
+      "scaleY": 0.7375,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "封",
+      "form": "封-1",
+      "anchorX": 0.02,
+      "anchorY": 0.025,
+      "scaleX": 0.9,
+      "scaleY": 1.0,
+      "role": "声",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上"}]
+}

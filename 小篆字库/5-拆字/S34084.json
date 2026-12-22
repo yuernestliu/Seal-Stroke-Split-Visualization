@@ -1,0 +1,32 @@
+{
+  "glyph": "S34084",
+  "char": "𡞜",
+  "canvas": [106, 133],
+  "parts": [
+    {
+      "component": "女",
+      "form": "女-1",
+      "anchorX": 0.5755,
+      "anchorY": 0.0226,
+      "scaleX": 0.4151,
+      "scaleY": 0.9624,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "酋",
+      "form": "酋-2",
+      "anchorX": -0.0094,
+      "anchorY": 0.1353,
+      "scaleX": 0.6509,
+      "scaleY": 0.8797,
+      "role": "声",
+      "origin": "variant"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：对上（组合变体）"}]
+}

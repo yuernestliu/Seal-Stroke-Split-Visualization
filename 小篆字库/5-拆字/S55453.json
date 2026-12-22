@@ -1,0 +1,32 @@
+{
+  "glyph": "S55453",
+  "char": "𦬕",
+  "canvas": [74, 133],
+  "parts": [
+    {
+      "component": "艸",
+      "form": "艸-1",
+      "anchorX": 0.0,
+      "anchorY": 0.6316,
+      "scaleX": 0.973,
+      "scaleY": 0.3835,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "中",
+      "form": "中-1",
+      "anchorX": 0.0676,
+      "anchorY": 0.0075,
+      "scaleX": 0.8243,
+      "scaleY": 0.7068,
+      "role": "声",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上"}]
+}

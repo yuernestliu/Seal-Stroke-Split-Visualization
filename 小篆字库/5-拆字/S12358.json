@@ -1,0 +1,33 @@
+{
+  "glyph": "S12358",
+  "char": "撆",
+  "canvas": [53, 80],
+  "parts": [
+    {
+      "component": "手",
+      "form": "手-1",
+      "anchorX": 0.0755,
+      "anchorY": 0.025,
+      "scaleX": 0.7925,
+      "scaleY": 0.5125,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "敝",
+      "form": "敝-1",
+      "anchorX": 0.0189,
+      "anchorY": 0.4625,
+      "scaleX": 0.9434,
+      "scaleY": 0.55,
+      "role": "声",
+      "origin": "remainder",
+      "note": "其余部分按《说文》推定，连接方式与单字形不同，待核"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：只找到主构件"}]
+}

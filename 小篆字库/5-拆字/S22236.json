@@ -1,0 +1,32 @@
+{
+  "glyph": "S22236",
+  "char": "謜",
+  "canvas": [68, 80],
+  "parts": [
+    {
+      "component": "言",
+      "form": "言-1",
+      "anchorX": 0.0147,
+      "anchorY": 0.1,
+      "scaleX": 0.4118,
+      "scaleY": 0.9125,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "原",
+      "form": "原-2",
+      "anchorX": 0.3824,
+      "anchorY": 0.0375,
+      "scaleX": 0.5882,
+      "scaleY": 0.95,
+      "role": "声",
+      "origin": "variant"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：对上（组合变体）"}]
+}

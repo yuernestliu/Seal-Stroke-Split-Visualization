@@ -1,0 +1,32 @@
+{
+  "glyph": "S07353",
+  "char": "價",
+  "canvas": [58, 80],
+  "parts": [
+    {
+      "component": "人",
+      "form": "人-2",
+      "anchorX": 0.069,
+      "anchorY": 0.075,
+      "scaleX": 0.2586,
+      "scaleY": 0.9125,
+      "role": "义",
+      "origin": "variant"
+    },
+    {
+      "component": "賈",
+      "form": "賈-1",
+      "anchorX": 0.3276,
+      "anchorY": 0.025,
+      "scaleX": 0.6552,
+      "scaleY": 0.9875,
+      "role": "声",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上（偏旁变体）"}]
+}

@@ -1,0 +1,33 @@
+{
+  "glyph": "S07391",
+  "char": "償",
+  "canvas": [56, 80],
+  "parts": [
+    {
+      "component": "人",
+      "form": "人-1",
+      "anchorX": 0.4518,
+      "anchorY": 0.025,
+      "scaleX": 0.3696,
+      "scaleY": 0.3213,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "賞",
+      "form": "賞-1",
+      "anchorX": 0.0714,
+      "anchorY": 0.0875,
+      "scaleX": 0.8929,
+      "scaleY": 0.9125,
+      "role": "声",
+      "origin": "remainder",
+      "note": "其余部分按《说文》推定，连接方式与单字形不同，待核"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：只找到主构件"}]
+}

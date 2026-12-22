@@ -1,0 +1,33 @@
+{
+  "glyph": "S00727",
+  "char": "㛍",
+  "canvas": [56, 80],
+  "parts": [
+    {
+      "component": "女",
+      "form": "女-1",
+      "anchorX": 0.0179,
+      "anchorY": 0.05,
+      "scaleX": 0.4643,
+      "scaleY": 0.9625,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "夾",
+      "form": "夾-1",
+      "anchorX": 0.3929,
+      "anchorY": 0.025,
+      "scaleX": 0.5714,
+      "scaleY": 0.975,
+      "role": "声",
+      "origin": "remainder",
+      "note": "其余部分按《说文》推定，连接方式与单字形不同，待核"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：只找到主构件"}]
+}

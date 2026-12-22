@@ -1,0 +1,33 @@
+{
+  "glyph": "S11419",
+  "char": "惛",
+  "canvas": [60, 80],
+  "parts": [
+    {
+      "component": "心",
+      "form": "心-1",
+      "anchorX": 0.0167,
+      "anchorY": 0.0375,
+      "scaleX": 0.4167,
+      "scaleY": 0.975,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "昬",
+      "form": null,
+      "anchorX": 0.45,
+      "anchorY": 0.0375,
+      "scaleX": 0.5333,
+      "scaleY": 0.8875,
+      "role": "声",
+      "origin": "remainder",
+      "note": "《说文》所说构件，部件库里还没有它的写法"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：有模板的构件对上"}]
+}

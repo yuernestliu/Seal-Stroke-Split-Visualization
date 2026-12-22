@@ -1,0 +1,32 @@
+{
+  "glyph": "S24073",
+  "char": "鉉",
+  "canvas": [63, 79],
+  "parts": [
+    {
+      "component": "金",
+      "form": "金-1",
+      "anchorX": 0.0317,
+      "anchorY": 0.0506,
+      "scaleX": 0.4444,
+      "scaleY": 0.8987,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "玄",
+      "form": "玄-1",
+      "anchorX": 0.4921,
+      "anchorY": 0.0253,
+      "scaleX": 0.4603,
+      "scaleY": 0.9494,
+      "role": "声",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上"}]
+}

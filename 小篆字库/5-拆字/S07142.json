@@ -1,0 +1,33 @@
+{
+  "glyph": "S07142",
+  "char": "倦",
+  "canvas": [54, 80],
+  "parts": [
+    {
+      "component": "人",
+      "form": "人-1",
+      "anchorX": 0.3148,
+      "anchorY": 0.5875,
+      "scaleX": 0.6667,
+      "scaleY": 0.2125,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "卷",
+      "form": "卷-1",
+      "anchorX": 0.0741,
+      "anchorY": 0.025,
+      "scaleX": 0.8519,
+      "scaleY": 0.9875,
+      "role": "声",
+      "origin": "remainder",
+      "note": "其余部分按《说文》推定，连接方式与单字形不同，待核"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：只找到主构件"}]
+}

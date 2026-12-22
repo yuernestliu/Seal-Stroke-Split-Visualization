@@ -1,0 +1,32 @@
+{
+  "glyph": "S24069",
+  "char": "鉅",
+  "canvas": [63, 79],
+  "parts": [
+    {
+      "component": "金",
+      "form": "金-1",
+      "anchorX": 0.0159,
+      "anchorY": 0.038,
+      "scaleX": 0.4921,
+      "scaleY": 0.9241,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "巨",
+      "form": "巨-1",
+      "anchorX": 0.4762,
+      "anchorY": 0.0759,
+      "scaleX": 0.4921,
+      "scaleY": 0.8228,
+      "role": "声",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上"}]
+}

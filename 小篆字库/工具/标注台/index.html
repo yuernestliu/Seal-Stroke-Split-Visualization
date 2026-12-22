@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小篆标注台</title>
+<meta name="claude:search" content="小篆字库的本地标注工具。学生在原图上拖动、缩放部件框，把一个小篆字拼成若干部件写法的组合，并整理部件库里每个部件的标准写法。白底墨字、朱红强调，左边字表、中间画布、右边部件与记录。也叫拆字台、部件标注器。">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <button id="listToggle" class="ghost onlyNarrow" aria-controls="glyphPane" aria-expanded="false">字表</button>
+  <div class="brand"><span class="seal">篆</span><span>小篆字库</span><small>标注台</small></div>
+  <nav role="tablist">
+    <button role="tab" id="tabChai" data-tab="chai" class="on" aria-selected="true">拆字</button>
+    <button role="tab" id="tabComp" data-tab="comp" aria-selected="false">部件库</button>
+  </nav>
+  <span id="msg" role="status" aria-live="polite"></span>
+  <label class="me">我是 <input id="me" placeholder="姓名" autocomplete="name"></label>
+</header>
+
+<main id="tab-chai">
+  <aside class="list" id="glyphPane">
+    <input id="q" type="search" placeholder="查字或字形ID" aria-label="查字或字形ID">
+    <div class="filters">
+      <select id="fStatus" aria-label="状态"><option value="">全部状态</option></select>
+      <select id="fBu" aria-label="部"><option value="">全部部</option></select>
+      <select id="fSort" aria-label="排序">
+        <option value="id">按字形ID</option>
+        <option value="rank">按常用字频序</option>
+        <option value="dev">偏差从大到小</option>
+        <option value="cover">覆盖从小到大</option>
+      </select>
+      <label class="check"><input type="checkbox" id="fHas" checked> 只看有拆字记录的</label>
+      <label class="check"><input type="checkbox" id="f500"> 只看常用 500 字</label>
+      <label class="check"><input type="checkbox" id="fMine"> 只看我负责的</label>
+    </div>
+    <div id="count" class="muted small"></div>
+    <ul id="glyphs" aria-label="字形列表"></ul>
+  </aside>
+
+  <section class="stage">
+    <div class="stageHead">
+      <div class="who">
+        <span id="bigChar" class="bigChar">—</span>
+        <div>
+          <div id="glyphId" class="muted small">从字表里选一个字</div>
+          <div class="chips"><span id="statusBadge" class="badge s-none">—</span><span id="fit" class="fit"></span></div>
+        </div>
+      </div>
+      <div class="tools">
+        <button id="undo" class="icon" title="撤销（Ctrl+Z）" aria-label="撤销">↶</button>
+        <button id="redo" class="icon" title="重做（Ctrl+Shift+Z）" aria-label="重做">↷</button>
+        <label class="slider">原图 <input type="range" id="opImg" min="0" max="100" value="45"></label>
+        <label class="toggle"><input type="checkbox" id="showSkel"><span>骨架</span></label>
+        <label class="toggle"><input type="checkbox" id="showComp" checked><span>合成</span></label>
+        <label class="toggle"><input type="checkbox" id="showBox" checked><span>框</span></label>
+      </div>
+    </div>
+    <div class="canvasWrap"><svg id="canvas" xmlns="http://www.w3.org/2000/svg" aria-label="编辑画布"></svg></div>
+    <p class="hint">
+      点框选中部件，拖框移动，拖角或边改大小（<kbd>Shift</kbd> 保持比例）。
+      <kbd>←↑→↓</kbd> 微调选中的部件，没选中时 <kbd>↑</kbd><kbd>↓</kbd> 换字；<kbd>Esc</kbd> 取消选中；<kbd>Delete</kbd> 删除部件；
+      <kbd>Ctrl</kbd>+<kbd>Z</kbd> 撤销；<kbd>Ctrl</kbd>+<kbd>S</kbd> 保存。
+    </p>
+    <p class="legend">拟合度：<b>偏差</b>是合成笔画离原字骨架平均多远（线宽为单位），≤0.3 <i class="good">好</i>，0.3–0.5 <i class="mid">一般</i>，更大 <i class="bad">要看</i>；<b>覆盖</b>是原字骨架落在合成笔画一个线宽内的比例，≥95% 好，85–95% 一般，更低说明漏了部件或缺写法。</p>
+  </section>
+
+  <aside class="panel">
+    <section class="card">
+      <h3>《说文》</h3>
+      <div id="sw" class="sw muted">—</div>
+    </section>
+    <section class="card">
+      <h3>部件 <span class="muted small">这个字由哪些写法组成</span></h3>
+      <ol id="parts"></ol>
+      <div class="row">
+        <input id="addName" list="compNames" placeholder="部件名，如 木" aria-label="要添加的部件名">
+        <button id="addBtn">添加</button>
+      </div>
+      <button id="extractBtn" class="wide">用选中框里的笔画建一种新写法</button>
+    </section>
+    <section class="card previewCard">
+      <h3>标准写法</h3>
+      <div id="preview" class="preview"></div>
+    </section>
+    <section class="card">
+      <h3>记录</h3>
+      <div class="grid3">
+        <label>状态 <select id="status"></select></label>
+        <label>负责人 <input id="owner"></label>
+        <label>复核人 <input id="reviewer"></label>
+      </div>
+      <label class="block">备注 <textarea id="note" rows="2"></textarea></label>
+      <button id="approve" class="wide" hidden>复核通过（记我为复核人）</button>
+      <details><summary class="muted small">修改记录</summary><ul id="history" class="small"></ul></details>
+    </section>
+    <div id="errors" aria-live="polite"></div>
+    <div class="actions">
+      <button id="save" class="primary">保存</button>
+      <button id="next">下一个</button>
+      <button id="revert">放弃改动</button>
+    </div>
+  </aside>
+</main>
+
+<main id="tab-comp" hidden>
+  <aside class="list">
+    <input id="cq" type="search" placeholder="查部件" aria-label="查部件">
+    <div class="filters">
+      <select id="cKind" aria-label="部件类别"><option value="">全部类别</option></select>
+      <select id="cStatus" aria-label="写法状态"><option value="">写法：全部状态</option></select>
+    </div>
+    <div id="ccount" class="muted small"></div>
+    <ul id="comps" aria-label="部件列表"></ul>
+  </aside>
+  <section class="compview" id="compView"><p class="muted">从左边选一个部件。</p></section>
+</main>
+
+<datalist id="compNames"></datalist>
+<datalist id="formNames"><option value="单字形"><option value="偏旁形"><option value="组合形"><option value="变体"></datalist>
+
+<dialog id="extract" aria-labelledby="exTitle">
+  <div class="ex">
+    <h3 id="exTitle">从字形提取一种写法</h3>
+    <div class="exGrid">
+      <div>
+        <div class="row">
+          <input id="exGlyph" placeholder="字或字形ID" aria-label="字或字形ID">
+          <button type="button" id="exLoad">载入</button>
+          <button type="button" id="exClear">清空选择</button>
+        </div>
+        <svg id="exCanvas" xmlns="http://www.w3.org/2000/svg" aria-label="骨架选边"></svg>
+        <p class="hint">点一条骨架边选中或取消；在图上拖一个框，框内的边全部选中。</p>
+      </div>
+      <div class="exSide">
+        <label class="block">部件 <input id="exComp" list="compNames"></label>
+        <label class="block">写法名称 <input id="exName" list="formNames" placeholder="单字形 / 偏旁形 / 组合形"></label>
+        <label class="block">部件类别（新部件才用） <select id="exKind"></select></label>
+        <label class="block">备注 <input id="exNote"></label>
+        <div class="muted small" id="exInfo"></div>
+        <svg id="exPreview" xmlns="http://www.w3.org/2000/svg" aria-label="写法预览"></svg>
+      </div>
+    </div>
+    <div id="exErrors"></div>
+    <div class="actions">
+      <button type="button" id="exCancel">取消</button>
+      <button type="button" id="exSave" class="primary">保存为新写法</button>
+    </div>
+  </div>
+</dialog>
+
+<script src="/static/app.js"></script>
+</body>
+</html>

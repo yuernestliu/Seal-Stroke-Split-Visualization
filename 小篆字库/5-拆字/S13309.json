@@ -1,0 +1,33 @@
+{
+  "glyph": "S13309",
+  "char": "栽",
+  "canvas": [54, 80],
+  "parts": [
+    {
+      "component": "木",
+      "form": "木-1",
+      "anchorX": 0.1296,
+      "anchorY": 0.0375,
+      "scaleX": 0.463,
+      "scaleY": 0.6125,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "𢦔",
+      "form": null,
+      "anchorX": 0.0185,
+      "anchorY": 0.0375,
+      "scaleX": 0.9444,
+      "scaleY": 0.9875,
+      "role": "声",
+      "origin": "remainder",
+      "note": "《说文》所说构件，部件库里还没有它的写法"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：有模板的构件对上"}]
+}

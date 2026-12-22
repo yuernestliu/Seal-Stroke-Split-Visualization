@@ -1,0 +1,33 @@
+{
+  "glyph": "S52760",
+  "char": "𦂐",
+  "canvas": [84, 133],
+  "parts": [
+    {
+      "component": "糸",
+      "form": "糸-1",
+      "anchorX": 0.0119,
+      "anchorY": 0.0526,
+      "scaleX": 0.3929,
+      "scaleY": 0.9624,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "矦",
+      "form": "矦-1",
+      "anchorX": 0.3929,
+      "anchorY": 0.0075,
+      "scaleX": 0.5833,
+      "scaleY": 0.9774,
+      "role": "声",
+      "origin": "remainder",
+      "note": "其余部分按《说文》推定，连接方式与单字形不同，待核"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：只找到主构件"}]
+}

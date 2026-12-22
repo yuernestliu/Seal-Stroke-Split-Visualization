@@ -1,0 +1,74 @@
+[
+ {
+  "bu": "木",
+  "glyphId": "13316_桄_Z_說文‧木部",
+  "char": "桄",
+  "edges": [
+   4,
+   5,
+   6,
+   7,
+   10,
+   11,
+   13
+  ],
+  "support": 179,
+  "failures": 224,
+  "desc": {
+   "ends": 6,
+   "junctions": 2,
+   "cycles": 0,
+   "parts": 1
+  },
+  "recovered": 0,
+  "recoveredAll": 0
+ },
+ {
+  "bu": "心",
+  "glyphId": "11384_悸_Z_說文‧心部",
+  "char": "悸",
+  "edges": [
+   9,
+   10,
+   11,
+   16,
+   17,
+   18,
+   19
+  ],
+  "support": 60,
+  "failures": 160,
+  "desc": {
+   "ends": 5,
+   "junctions": 3,
+   "cycles": 0,
+   "parts": 1
+  },
+  "recovered": 0,
+  "recoveredAll": 0
+ },
+ {
+  "bu": "手",
+  "glyphId": "01516_㧢_Z_說文‧手部",
+  "char": "㧢",
+  "edges": [
+   0,
+   1,
+   2,
+   3,
+   8,
+   9,
+   10
+  ],
+  "support": 132,
+  "failures": 175,
+  "desc": {
+   "ends": 6,
+   "junctions": 2,
+   "cycles": 0,
+   "parts": 1
+  },
+  "recovered": 0,
+  "recoveredAll": 0
+ }
+]

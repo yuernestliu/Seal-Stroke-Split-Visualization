@@ -1,0 +1,32 @@
+{
+  "glyph": "S10007",
+  "char": "字",
+  "canvas": [49, 80],
+  "parts": [
+    {
+      "component": "子",
+      "form": "子-1",
+      "anchorX": 0.1837,
+      "anchorY": 0.0375,
+      "scaleX": 0.5918,
+      "scaleY": 0.775,
+      "role": "声",
+      "origin": "matched"
+    },
+    {
+      "component": "宀",
+      "form": "宀-1",
+      "anchorX": 0.0204,
+      "anchorY": 0.025,
+      "scaleX": 0.9388,
+      "scaleY": 1.0,
+      "role": "义",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上"}]
+}

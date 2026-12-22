@@ -1,0 +1,33 @@
+{
+  "glyph": "S07364",
+  "char": "億",
+  "canvas": [56, 80],
+  "parts": [
+    {
+      "component": "人",
+      "form": "人-1",
+      "anchorX": 0.5304,
+      "anchorY": 0.0625,
+      "scaleX": 0.225,
+      "scaleY": 0.1787,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "𢡃",
+      "form": "𢡃-1",
+      "anchorX": 0.0714,
+      "anchorY": 0.0875,
+      "scaleX": 0.8929,
+      "scaleY": 0.9375,
+      "role": "声",
+      "origin": "remainder",
+      "note": "其余部分按《说文》推定，连接方式与单字形不同，待核"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：只找到主构件"}]
+}

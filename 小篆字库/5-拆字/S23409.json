@@ -1,0 +1,32 @@
+{
+  "glyph": "S23409",
+  "char": "辱",
+  "canvas": [48, 80],
+  "parts": [
+    {
+      "component": "寸",
+      "form": "寸-1",
+      "anchorX": 0.1875,
+      "anchorY": 0.025,
+      "scaleX": 0.7083,
+      "scaleY": 0.5125,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "辰",
+      "form": "辰-1",
+      "anchorX": 0.0208,
+      "anchorY": 0.0625,
+      "scaleX": 0.9375,
+      "scaleY": 0.95,
+      "role": "义",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上"}]
+}

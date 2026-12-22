@@ -1,0 +1,32 @@
+{
+  "glyph": "S34267",
+  "char": "𡡓",
+  "canvas": [94, 133],
+  "parts": [
+    {
+      "component": "女",
+      "form": "女-1",
+      "anchorX": 0.0018,
+      "anchorY": 0.0088,
+      "scaleX": 0.4857,
+      "scaleY": 0.7854,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "須",
+      "form": "須-1",
+      "anchorX": 0.0337,
+      "anchorY": 0.0389,
+      "scaleX": 0.9432,
+      "scaleY": 0.9674,
+      "role": "声",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上"}]
+}

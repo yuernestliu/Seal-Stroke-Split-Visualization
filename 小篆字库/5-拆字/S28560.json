@@ -1,0 +1,32 @@
+{
+  "glyph": "S28560",
+  "char": "𠈈",
+  "canvas": [57, 80],
+  "parts": [
+    {
+      "component": "人",
+      "form": "人-1",
+      "anchorX": 0.0,
+      "anchorY": 0.0375,
+      "scaleX": 0.386,
+      "scaleY": 0.925,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "囟",
+      "form": "囟-1",
+      "anchorX": 0.3684,
+      "anchorY": 0.2375,
+      "scaleX": 0.5789,
+      "scaleY": 0.7875,
+      "role": "声",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上"}]
+}

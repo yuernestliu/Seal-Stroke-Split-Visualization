@@ -1,0 +1,32 @@
+{
+  "glyph": "S24020",
+  "char": "鈔",
+  "canvas": [57, 80],
+  "parts": [
+    {
+      "component": "金",
+      "form": "金-1",
+      "anchorX": 0.0,
+      "anchorY": 0.1375,
+      "scaleX": 0.5088,
+      "scaleY": 0.8375,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "少",
+      "form": "少-2",
+      "anchorX": 0.4737,
+      "anchorY": 0.0375,
+      "scaleX": 0.4737,
+      "scaleY": 0.975,
+      "role": "声",
+      "origin": "variant"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：对上（组合变体）"}]
+}

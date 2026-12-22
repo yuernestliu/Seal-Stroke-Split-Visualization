@@ -1,0 +1,21 @@
+{
+  "glyph": "S13105",
+  "char": "東",
+  "canvas": [40, 80],
+  "parts": [
+    {
+      "component": "東",
+      "form": "東-1",
+      "anchorX": 0.0146,
+      "anchorY": 0.0323,
+      "scaleX": 0.9457,
+      "scaleY": 0.9854,
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：部首本字"}]
+}

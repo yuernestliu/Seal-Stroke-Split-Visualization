@@ -1,0 +1,32 @@
+{
+  "glyph": "S06838",
+  "char": "件",
+  "canvas": [52, 80],
+  "parts": [
+    {
+      "component": "人",
+      "form": "人-1",
+      "anchorX": 0.0,
+      "anchorY": 0.05,
+      "scaleX": 0.4231,
+      "scaleY": 0.875,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "牛",
+      "form": "牛-1",
+      "anchorX": 0.3654,
+      "anchorY": 0.025,
+      "scaleX": 0.6154,
+      "scaleY": 0.9875,
+      "role": "义",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上"}]
+}

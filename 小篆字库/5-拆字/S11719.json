@@ -1,0 +1,33 @@
+{
+  "glyph": "S11719",
+  "char": "戇",
+  "canvas": [52, 80],
+  "parts": [
+    {
+      "component": "心",
+      "form": "心-1",
+      "anchorX": 0.0,
+      "anchorY": 0.3875,
+      "scaleX": 0.3654,
+      "scaleY": 0.55,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "𥫔",
+      "form": "𥫔-1",
+      "anchorX": 0.0827,
+      "anchorY": 0.0125,
+      "scaleX": 0.8788,
+      "scaleY": 1.0,
+      "role": "声",
+      "origin": "remainder",
+      "note": "其余部分按《说文》推定，连接方式与单字形不同，待核"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：只找到主构件"}]
+}

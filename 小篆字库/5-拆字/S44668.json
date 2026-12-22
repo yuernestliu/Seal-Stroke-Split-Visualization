@@ -1,0 +1,33 @@
+{
+  "glyph": "S44668",
+  "char": "𤃴",
+  "canvas": [96, 133],
+  "parts": [
+    {
+      "component": "水",
+      "form": "水-1",
+      "anchorX": -0.0104,
+      "anchorY": 0.0827,
+      "scaleX": 0.4167,
+      "scaleY": 0.8947,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "薉",
+      "form": "薉-1",
+      "anchorX": 0.4062,
+      "anchorY": 0.0075,
+      "scaleX": 0.5833,
+      "scaleY": 0.9925,
+      "role": "声",
+      "origin": "remainder",
+      "note": "其余部分按《说文》推定，连接方式与单字形不同，待核"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：只找到主构件"}]
+}

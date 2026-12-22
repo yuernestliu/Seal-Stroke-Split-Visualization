@@ -1,0 +1,32 @@
+{
+  "glyph": "S15089",
+  "char": "漱",
+  "canvas": [62, 80],
+  "parts": [
+    {
+      "component": "水",
+      "form": "水-1",
+      "anchorX": 0.0161,
+      "anchorY": 0.025,
+      "scaleX": 0.4194,
+      "scaleY": 0.9625,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "欶",
+      "form": "欶-2",
+      "anchorX": 0.4194,
+      "anchorY": 0.0375,
+      "scaleX": 0.5484,
+      "scaleY": 0.9875,
+      "role": "声",
+      "origin": "variant"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：对上（组合变体）"}]
+}

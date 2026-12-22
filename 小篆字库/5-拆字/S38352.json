@@ -1,0 +1,32 @@
+{
+  "glyph": "S38352",
+  "char": "𢡈",
+  "canvas": [93, 133],
+  "parts": [
+    {
+      "component": "心",
+      "form": "心-1",
+      "anchorX": 0.4731,
+      "anchorY": 0.015,
+      "scaleX": 0.4946,
+      "scaleY": 0.6015,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "𠭥",
+      "form": "𠭥-1",
+      "anchorX": 0.0108,
+      "anchorY": 0.0602,
+      "scaleX": 0.9785,
+      "scaleY": 0.9398,
+      "role": "声",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上"}]
+}

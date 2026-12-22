@@ -1,0 +1,32 @@
+{
+  "glyph": "S14570",
+  "char": "洪",
+  "canvas": [60, 80],
+  "parts": [
+    {
+      "component": "水",
+      "form": "水-1",
+      "anchorX": 0.0167,
+      "anchorY": 0.025,
+      "scaleX": 0.4833,
+      "scaleY": 0.9875,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "共",
+      "form": "共-1",
+      "anchorX": 0.4217,
+      "anchorY": 0.025,
+      "scaleX": 0.5617,
+      "scaleY": 0.975,
+      "role": "声",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上"}]
+}

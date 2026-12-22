@@ -1,0 +1,32 @@
+{
+  "glyph": "S24406",
+  "char": "鎖",
+  "canvas": [60, 80],
+  "parts": [
+    {
+      "component": "金",
+      "form": "金-1",
+      "anchorX": 0.0,
+      "anchorY": 0.175,
+      "scaleX": 0.5667,
+      "scaleY": 0.85,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "𧴪",
+      "form": "𧴪-1",
+      "anchorX": 0.1,
+      "anchorY": 0.0375,
+      "scaleX": 0.8667,
+      "scaleY": 0.9625,
+      "role": "声",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上"}]
+}

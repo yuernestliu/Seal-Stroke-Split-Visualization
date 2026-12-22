@@ -1,0 +1,33 @@
+{
+  "glyph": "S38575",
+  "char": "𢤧",
+  "canvas": [85, 133],
+  "parts": [
+    {
+      "component": "心",
+      "form": "心-1",
+      "anchorX": 0.1667,
+      "anchorY": 0.0163,
+      "scaleX": 0.6313,
+      "scaleY": 0.4711,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "䫉",
+      "form": "䫉-1",
+      "anchorX": 0.0138,
+      "anchorY": 0.4148,
+      "scaleX": 0.9725,
+      "scaleY": 0.5839,
+      "role": "声",
+      "origin": "remainder",
+      "note": "其余部分按《说文》推定，连接方式与单字形不同，待核"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：只找到主构件"}]
+}

@@ -1,0 +1,33 @@
+{
+  "glyph": "S07174",
+  "char": "偆",
+  "canvas": [57, 80],
+  "parts": [
+    {
+      "component": "人",
+      "form": "人-1",
+      "anchorX": 0.2982,
+      "anchorY": 0.5875,
+      "scaleX": 0.6842,
+      "scaleY": 0.1875,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "春",
+      "form": "春-1",
+      "anchorX": 0.0526,
+      "anchorY": 0.025,
+      "scaleX": 0.8596,
+      "scaleY": 1.0,
+      "role": "声",
+      "origin": "remainder",
+      "note": "其余部分按《说文》推定，连接方式与单字形不同，待核"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：只找到主构件"}]
+}

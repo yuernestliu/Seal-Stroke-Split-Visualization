@@ -1,0 +1,32 @@
+{
+  "glyph": "S52830",
+  "char": "𦃖",
+  "canvas": [96, 133],
+  "parts": [
+    {
+      "component": "糸",
+      "form": "糸-1",
+      "anchorX": 0.0104,
+      "anchorY": 0.0226,
+      "scaleX": 0.3646,
+      "scaleY": 0.9925,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "剡",
+      "form": "剡-1",
+      "anchorX": 0.2917,
+      "anchorY": 0.015,
+      "scaleX": 0.6979,
+      "scaleY": 0.9699,
+      "role": "声",
+      "origin": "matched"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：全部构件对上"}]
+}

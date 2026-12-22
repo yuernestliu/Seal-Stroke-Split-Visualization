@@ -1,0 +1,33 @@
+{
+  "glyph": "S63637",
+  "char": "𨬍",
+  "canvas": [95, 133],
+  "parts": [
+    {
+      "component": "金",
+      "form": "金-1",
+      "anchorX": -0.0105,
+      "anchorY": 0.015,
+      "scaleX": 0.9789,
+      "scaleY": 0.6992,
+      "role": "义",
+      "origin": "matched"
+    },
+    {
+      "component": "隋",
+      "form": "隋-1",
+      "anchorX": 0.0105,
+      "anchorY": 0.2256,
+      "scaleX": 0.9789,
+      "scaleY": 0.7744,
+      "role": "声",
+      "origin": "remainder",
+      "note": "其余部分按《说文》推定，连接方式与单字形不同，待核"
+    }
+  ],
+  "status": "auto",
+  "owner": "",
+  "reviewer": "",
+  "note": "",
+  "history": [{"date": "2026-12-16", "by": "部首跑批", "what": "自动生成：只找到主构件"}]
+}
