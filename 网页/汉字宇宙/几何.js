@@ -56,7 +56,48 @@
     return o;
   }
 
-  const G = { parse, placePoint, placed, toD, box, lerp };
+  /* 把一个字（或部件）的全部笔画变成短线段，供星空里逐笔「写」出来。
+     list: [{ cmds, pl, part }]，cmds 是单位框里的路径，pl 是放置参数，part 是第几个部件（上色用）。
+     返回 Float32Array，每段 8 个数：x0 y0 x1 y1（以字的中心为原点、长边为 1，Y 向下）、
+     这一段在本笔里的起止 0–1、本笔什么时候开始写 0–0.55、部件序号。写法里没有笔顺，只按路径的先后错开。 */
+  function strokes(list, W, H, fine) {
+    const lines = [];
+    for (const { cmds, pl, part } of list) {
+      let cur = null, x = 0, y = 0;
+      for (const c of placed(cmds, pl, W, H)) {
+        if (c[0] === 'M') { cur = { part, p: [c[1], c[2]] }; lines.push(cur); }
+        else if (c[0] === 'L') cur.p.push(c[1], c[2]);
+        else {
+          const q = c[0] === 'Q', x1 = c[1], y1 = c[2], x2 = q ? x1 : c[3], y2 = q ? y1 : c[4], x3 = c[c.length - 2], y3 = c[c.length - 1];
+          const bend = Math.hypot(x - x1 - x2 + x3, y - y1 - y2 + y3) / Math.max(W, H), n = Math.max(1, Math.min(8, Math.ceil(Math.sqrt(bend * (fine || 60)))));
+          for (let i = 1; i <= n; i++) {
+            const t = i / n, u = 1 - t;
+            if (q) cur.p.push(u * u * x + 2 * u * t * x1 + t * t * x3, u * u * y + 2 * u * t * y1 + t * t * y3);
+            else cur.p.push(u ** 3 * x + 3 * u * u * t * x1 + 3 * u * t * t * x2 + t ** 3 * x3, u ** 3 * y + 3 * u * u * t * y1 + 3 * u * t * t * y2 + t ** 3 * y3);
+          }
+        }
+        x = c[c.length - 2]; y = c[c.length - 1];
+      }
+    }
+    let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity, n = 0;
+    for (const l of lines) { n += Math.max(1, l.p.length / 2 - 1); for (let i = 0; i < l.p.length; i += 2) { x0 = Math.min(x0, l.p[i]); x1 = Math.max(x1, l.p[i]); y0 = Math.min(y0, l.p[i + 1]); y1 = Math.max(y1, l.p[i + 1]); } }
+    const cx = (x0 + x1) / 2, cy = (y0 + y1) / 2, k = 1 / Math.max(x1 - x0, y1 - y0, 1e-6), out = new Float32Array(n * 8);
+    let o = 0;
+    lines.forEach((l, i) => {
+      const p = l.p, m = p.length / 2, wait = 0.55 * i / Math.max(1, lines.length);
+      let total = 0, at = 0;
+      for (let j = 1; j < m; j++) total += Math.hypot(p[j * 2] - p[j * 2 - 2], p[j * 2 + 1] - p[j * 2 - 1]);
+      if (m === 1) { const a = (p[0] - cx) * k, b = (p[1] - cy) * k; out.set([a, b, a, b, 0, 1, wait, l.part], o); o += 8; }
+      for (let j = 1; j < m; j++) {
+        const d = Math.hypot(p[j * 2] - p[j * 2 - 2], p[j * 2 + 1] - p[j * 2 - 1]), f0 = total ? at / total : 0;
+        at += d;
+        out.set([(p[j * 2 - 2] - cx) * k, (p[j * 2 - 1] - cy) * k, (p[j * 2] - cx) * k, (p[j * 2 + 1] - cy) * k, f0, total ? at / total : 1, wait, l.part], o); o += 8;
+      }
+    });
+    return out;
+  }
+
+  const G = { parse, placePoint, placed, toD, box, lerp, strokes };
   if (typeof module !== 'undefined' && module.exports) module.exports = G;
   else root.Geo = G;
 })(typeof window !== 'undefined' ? window : this);

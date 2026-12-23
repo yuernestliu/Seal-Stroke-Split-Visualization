@@ -7,7 +7,7 @@
   标准写法.json  用到的写法（单位框内路径）和每个字的放置参数
   层级.json      每个字一层层拆到底的树：取其中每个节点「由什么组成、依据是拆字还是《说文》」
   部件索引.json  每个部件的类别和各写法（名称、是否标准、状态、用字数）
-  字表.json      每个部件在字里是怎么来的（程序对上 / 用变体对上 / 程序推定 / 人工）
+  字表.json      每个部件在字里是怎么来的（程序对上 / 用变体对上 / 程序推定 / 人工），以及拼得准不准（fit）
 字族（同声符、同义符）由页面按各字部件的作用现算，与 字族.json 的算法相同。
 
 星图坐标在这里一次算好（见 银河()）：整片星空是一条斜着的银河。同部的字聚成一片星云，共用声符的部排在一起；
@@ -25,6 +25,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent))
+sys.dont_write_bytecode = True      # 不在「网页」里留下 __pycache__
 import 字库  # noqa: E402
 
 OUT = HERE / '数据.js'
@@ -49,10 +50,26 @@ def r4(x):
 
 LENGTH = 15.5            # 河的长度：每片星云沿河占 LENGTH × √字数
 TILT = math.radians(-27)  # 河的倾斜：左下到右上
+BEND = 0.045             # 河的弯度：S 形摆幅占河长的几成
+
+
+def 能画(parts, forms, fit):
+    """这个字的标准写法能不能直接画在星空里：部件都有写法和位置，而且没有叠成一团。
+    部件的框互相盖住一半以上、又与原字对不上的（多是「程序推定」的部件），星空里先用宋体字代替。"""
+    if not parts or any(p[2] is None or p[0] not in forms for p in parts):
+        return 0
+    box = [(*sorted((p[2], p[2] + p[4])), *sorted((p[3], p[3] + p[5]))) for p in parts]
+    over = 0
+    for i, a in enumerate(box):
+        for b in box[i + 1:]:
+            w, h = min(a[1], b[1]) - max(a[0], b[0]), min(a[3], b[3]) - max(a[2], b[2])
+            if w > 0 and h > 0:
+                over = max(over, w * h / (min((a[1] - a[0]) * (a[3] - a[2]), (b[1] - b[0]) * (b[3] - b[2])) or 1e-9))
+    return int(over <= 0.5 or (fit or {}).get('dev', 9) <= 0.5 and (fit or {}).get('cover', 0) >= 0.85)
 
 
 def 银河(comps, chars, kids, shown):
-    """算每颗星的位置。返回 部件坐标、字坐标、星云中心（用字最多的部件，即十个部首）。"""
+    """算每颗星的位置。返回 部件坐标、字坐标、星云中心（用字最多的部件，即十个部首）、河长。"""
     rnd = random.Random(1216)
     uses = [n.get('uses', 0) for n in comps]
     gal = [i for i in range(len(comps)) if uses[i] >= 40]
@@ -139,8 +156,8 @@ def 银河(comps, chars, kids, shown):
         if P[i] is None:
             P[i] = [rnd.uniform(0, total), rnd.gauss(0, 160)]
 
-    # 推开重叠：部首不动，其余保持最小间距
-    pts = [(P[i], 13 if i in centre else 7 + min(3, uses[i] * 0.4), i in centre) for i in sorted(shown)] + [(c, 7, False) for c in C]
+    # 推开重叠：部首不动，其余保持最小间距。间距有大有小，密处才像星群，不像网点
+    pts = [(P[i], 13 if i in centre else 4 + 6 * rnd.random() ** 2, i in centre) for i in sorted(shown)] + [(c, 3.6 + 6.4 * rnd.random() ** 2, False) for c in C]
     cell = 26.0
     for _ in range(24):
         grid = {}
@@ -176,9 +193,9 @@ def 银河(comps, chars, kids, shown):
     c, s = math.cos(TILT), math.sin(TILT)
     for q in P + C:
         x = q[0] - total / 2
-        y = q[1] + 0.045 * total * math.sin(x / total * math.pi * 1.7)
+        y = q[1] + BEND * total * math.sin(x / total * math.pi * 1.7)
         q[0], q[1] = x * c - y * s, x * s + y * c
-    return P, C, gal
+    return P, C, gal, total
 
 
 def main():
@@ -240,7 +257,7 @@ def main():
 
     # ---------------- 星图坐标
     shown_i = {i for i, n in enumerate(comps) if n['label'] in shown}
-    P, C, gal = 银河(comps, chars, {ci[c]: [ci[k] for k in kids if k in ci] for c, (_, kids) in decomp.items()}, shown_i)
+    P, C, gal, total = 银河(comps, chars, {ci[c]: [ci[k] for k in kids if k in ci] for c, (_, kids) in decomp.items()}, shown_i)
 
     # ---------------- 写法
     forms = {}
@@ -259,22 +276,24 @@ def main():
     char_out = []
     for k, ch in enumerate(chars):
         char_out.append([ch['c'], ch['g'], ch['s'], round(C[k][0], 1), round(C[k][1], 1), ch['cv'], ch['p'], ch['d'],
-                         table.get(ch['g'], {}).get('bu', ''), int(table.get(ch['g'], {}).get('rank500') or 0)])
+                         table.get(ch['g'], {}).get('bu', ''), int(table.get(ch['g'], {}).get('rank500') or 0),
+                         能画(ch['p'], forms, table.get(ch['g'], {}).get('fit'))])
 
     data = {
         'built': datetime.now().strftime('%Y-%m-%d %H:%M'),
         'fields': {
             'comp': ['label', 'kind', 'uses', 'x', 'y', 'forms[id,name,standard,status,uses]', 'by', 'kids'],
-            'char': ['char', 'glyph', 'status', 'x', 'y', 'canvas', 'parts', 'depth', 'bu', 'rank500'],
+            'char': ['char', 'glyph', 'status', 'x', 'y', 'canvas', 'parts', 'depth', 'bu', 'rank500', 'drawable'],
             'part': ['form', 'comp', 'anchorX', 'anchorY', 'scaleX', 'scaleY', 'rotationDeg', 'role', 'origin'],
         },
         'status': STATUS, 'kinds': KINDS, 'origins': ORIGINS, 'by': ['', '拆字', '说文'],
         'galaxies': gal,
+        'river': [round(total, 1), round(TILT, 5), BEND],       # 河长、倾斜、弯度：银河.js 让星尘顺着河走
         'comps': comp_out, 'chars': char_out, 'forms': forms,
     }
     js = 'window.UNIVERSE = ' + json.dumps(data, ensure_ascii=False, separators=(',', ':')) + ';\n'
     OUT.write_text(js, encoding='utf-8')
-    print(f'部件 {len(comp_out)}，字 {len(char_out)}，写法 {len(forms)}；数据.js {len(js.encode("utf-8")) / 1024:.0f} KB')
+    print(f'部件 {len(comp_out)}，字 {len(char_out)}（{sum(c[10] for c in char_out)} 个可直接画标准写法），写法 {len(forms)}；数据.js {len(js.encode("utf-8")) / 1024:.0f} KB')
 
 
 if __name__ == '__main__':
