@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#05070c">
+<title>汉字银河</title>
+<meta name="description" content="《说文解字》近万个小篆排成一条银河。点一个字，看它一层层拆成最基本的构件；写下名字，看名字由什么构成；拆得不对，还可以告诉我们。">
+<link rel="stylesheet" href="字体.css">
+<link rel="stylesheet" href="页面.css">
+</head>
+<body>
+<canvas id="sky" aria-label="汉字银河：每颗星是一个小篆，金色的是不能再拆的基本构件"></canvas>
+<canvas id="ink" aria-hidden="true"></canvas>
+
+<header id="top">
+  <h1>汉字银河</h1>
+  <button id="parts" aria-pressed="false">构件</button>
+  <button id="merge" aria-pressed="false">合字</button>
+  <div class="search" id="search">
+    <button id="qopen" title="写一个字，或一个名字（按 /）" aria-label="找字" aria-expanded="false" aria-controls="q"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="M15.2 15.2 20 20"/></svg></button>
+    <input id="q" type="search" placeholder="写你的名字" autocomplete="off" maxlength="12" aria-label="写一个字，或一个名字" tabindex="-1">
+  </div>
+</header>
+
+<div id="tools">
+  <button id="save" title="存成图片" aria-label="存成图片"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4.5v10M8 11l4 4 4-4M5.5 19.5h13"/></svg></button>
+  <button id="music" title="音乐（按 M）" aria-label="背景音乐" aria-pressed="false"><span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span></button>
+  <button id="menu" title="介绍" aria-label="介绍" aria-expanded="false" aria-controls="book"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7.5h14M5 12h14M5 16.5h14"/></svg></button>
+  <button id="close" title="回到银河（Esc）" aria-label="回到银河"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button>
+</div>
+
+<div id="word" aria-live="polite"><b></b><p></p></div>
+<div id="kin"></div>
+<p id="hint">点一颗星，或<button id="ask">写下你的名字</button></p>
+<p id="note" aria-live="polite"></p>
+<p id="count"></p>
+<div id="scrub"><span></span><input type="range" min="0" max="1000" value="0"><span></span></div>
+<button id="mendopen">拆得不对？</button>
+<div id="tip" hidden></div>
+
+<div id="quiz" hidden></div>
+<aside id="mend" aria-label="校字" hidden></aside>
+<section id="book" aria-label="介绍" hidden>
+  <nav aria-label="目录"></nav>
+  <div class="page" tabindex="-1">
+
+    <article data-page="这是什么">
+      <h2>一条由字组成的银河</h2>
+      <p>天上每一颗星都是一个小篆。小篆是两千两百多年前，秦朝统一文字时定下的写法。三百多年后，东汉的许慎把能收集到的字编成《说文解字》，一个一个讲它们是怎么造出来的。这里的 <b data-n="字"></b> 颗星，大多从那本书里来。</p>
+      <figure data-fig="拆" data-of="湘"></figure>
+      <p>金色的星不能再拆，叫基本构件，只有 <b data-n="构件"></b> 个。别的字都由它们搭成：「湘」拆成水和相，相又拆成木和目。点哪颗星，哪个字就走到面前，一层一层拆给你看。</p>
+      <p>所以认字不必从几千张不相干的图画开始。先认得最常用的一百个构件，就看得懂 <b data-n="认得" data-of="100"></b> 个字是用什么搭成的。</p>
+      <p class="do"><button data-do="name">写下你的名字</button><button data-do="parts">看全部构件</button></p>
+    </article>
+
+    <article data-page="怎么玩">
+      <h2>怎么玩</h2>
+      <dl>
+        <dt>看一个字</dt><dd>点一颗星。拖底下的滑杆，可以把字合上，再慢慢拆开。拆出来的构件也能点，点了就接着看它。</dd>
+        <dt>写你的名字</dt><dd>点放大镜，打几个字，它们会并排拆到底，右上角可以存成图片。今天的有些写法《说文》里没有，比如「刘」，页面会换成书里的「<a data-open="刘">鐂</a>」，并告诉你一声。「<a data-open="她">她</a>」「<a data-open="婷">婷</a>」这样的字，书里根本没有，就用女、也、亭的小篆现拼一个，旁边写明是今天拼的。</dd>
+        <dt>拉近，拉远</dt><dd>用滚轮、两根手指，或者底下的滑杆。远处只看得见几十个大部首，越往近处走，字越多，也越细。</dd>
+        <dt>停在一颗星上</dt><dd>鼠标停在金色的构件上，用到它的字会一起亮起来。停在别的字上，亮起来的是它的构件。</dd>
+        <dt>构件</dt><dd>全部基本构件排成一张表，越亮的用得越多。拖滑杆试试：认得前几个，就能看懂多少字。</dd>
+        <dt>合字</dt><dd>反过来玩。手里先有八个构件，把它们合成字；合出来的字会点亮银河里的一颗星，又能拿去合更大的字。</dd>
+        <dt>音乐</dt><dd>右上角的四根细线，或者按 M。曲子是现场编的，每次都不一样。</dd>
+      </dl>
+    </article>
+
+    <article data-page="星星怎么排">
+      <h2>星星怎么排</h2>
+      <p>每颗星待在哪里，都是按四条规矩算出来的。</p>
+      <h3>沿着河走，看它说的是哪一类事</h3>
+      <p>从左下到右上，依次是天地、鸟兽、草木、人、身体、衣食、屋舍、器物，最后是数字、天干地支这些记号。次序照许慎讲造字的一段话：抬头看天，低头看地，看鸟兽身上的花纹和地上长的东西，近处看自己的身体，远处看各种器物。</p>
+      <figure data-fig="河"></figure>
+      <h3>聚成一团的，是同一个部首</h3>
+      <p>部首自己待在团心，手下的字围着它。最大的一团是「<span data-n="大团"></span>」，有 <b data-n="大团数"></b> 个字，江、河、湖、海都在里面。</p>
+      <h3>站在团的哪一边，看它的另一半住在哪边</h3>
+      <p>「挂」是手加圭。圭住在天地那一段，在手的左边，所以「挂」也站在左边。「按」是手加安。安住在屋舍那一段，所以「按」站在右边。</p>
+      <figure data-fig="团" data-of="手" data-with="挂推拙扶按探揮打"></figure>
+      <p>全部量下来，<b data-n="同侧"></b>% 的字站在朝着自己另一半的那一侧。随便放的话，只会有一半。</p>
+      <h3>离团心多远，看它常不常用</h3>
+      <p>常用的、简单的靠里，笔画多的、少见的靠外。最常用的五百个字，平均排在自己那一团从里往外数的前 <b data-n="靠里"></b>%。最冷僻的几个散在河外面，单独亮着。</p>
+      <h3>所以邻居多半沾亲带故</h3>
+      <p>随便挑一个字，看离它最近的八颗星，平均有 <b data-n="邻居"></b> 颗和它共用构件。要是把所有的字打乱了随便撒，平均只有 <b data-n="乱撒"></b> 颗。</p>
+      <p class="aside">（每个构件归哪一类，是 Claude 照《说文》的解释分的，有些放两处都说得通，比如「肉」。分好以后，位置由规则算出。每颗星另外留了一点参差，免得排成方阵；这点参差是从字的编码算来的，所以重算多少遍，它都还在原处。）</p>
+    </article>
+
+    <article data-page="字怎么拆">
+      <h2>字怎么拆</h2>
+      <p>许慎在每个字底下，都写了一句它是怎么来的。「湘」底下写的是「从水，相聲」：水说明它的意思，相告诉你读音。这里的拆法，就是照着这些话一层一层往下读，读到许慎说「象形」、不能再拆的字为止。</p>
+      <p>有些笔画自己不成字，比如「<a data-open="父">父</a>」手里拿的那根杖，「<a data-open="金">金</a>」里的几点金粒。它们不算构件，只在旁边注上画的是什么。</p>
+      <p>会拆的字有 <b data-n="会拆"></b> 个，其中 <b data-n="一层"></b> 个拆一层就到底，<b data-n="两层"></b> 个要拆两层。「薄」看起来平常，却要拆<b data-n="层数" data-of="薄"></b>层。</p>
+      <p class="do"><button data-open="薄">拆「薄」给我看</button></p>
+      <h3>同一个木，放进不同的字</h3>
+      <figure data-fig="框" data-of="木" data-with="相休李集"></figure>
+      <p>「木」站在左边，就压窄；顶在头上，就压扁。样子还是那个样子。所以一个构件只要记住怎么写，再记住它在字里的位置和宽窄，就能拼出整个字。你在这里看到的字，都是这样照着原图拼回去的，拼不像的地方，才顺着原图画。</p>
+      <h3>会错在哪里</h3>
+      <p>程序会读错。「泬」底下写着「水从孔穴疾出也。从水从穴」。前半句在说水从洞里喷出来，程序却把「从孔」也当成了拆法。这一个已经改正，别的字里可能还有。</p>
+      <p>许慎自己也有说错的。他说「<a data-open="爲">爲</a>」是一只母猴，后来出土的甲骨文里，它是一只手牵着大象。这里的拆法跟着许慎走；出土文字和他说的不一样，就写在字旁边的故事里。</p>
+      <h3>谁看过</h3>
+      <p>常用的一千七百个字，还有三百八十个读出来不合常例的，Claude 把拆法逐个看过一遍。其余的是程序读出来的，还没有人看过。你要是看到不对的，正好可以帮忙。</p>
+      <p class="do"><button data-page-to="一起校字">怎么帮忙</button></p>
+    </article>
+
+    <article data-page="一起校字">
+      <h2>看见不对的，告诉我们</h2>
+      <p>近万个字，靠一两个人看不过来。看到哪个字拆得不对，点开它，按底下的「拆得不对？」。</p>
+      <ol>
+        <li>去掉错的构件，加上对的。</li>
+        <li>哪一笔的颜色分错了，就点那一笔。</li>
+        <li>想说说为什么，写一句。</li>
+        <li>可以留下名字和联系方式，只有整理的人看得到。不写也能寄。</li>
+      </ol>
+      <h3>寄出以后</h3>
+      <p>同一个字，几个人的说法一样，就会排到最前面，整理的人先看它。采纳以后，银河里的这个字就换成新的拆法。别人点开同一个字，看得到有几个人怎么想，看不到是谁。</p>
+      <p>没联网的时候也能写，会先存在你的电脑上，连上以后自动寄出。</p>
+      <h3>不想自己找</h3>
+      <p>我们拿字来问你，点「对」或「不对」就行。先问的是程序最没把握的字。</p>
+      <p class="do"><button data-do="quiz">给我几个字看看</button></p>
+      <p class="aside" data-total></p>
+    </article>
+
+    <article data-page="为什么做">
+      <h2>研究小篆的书已经很多了，为什么还要这条银河</h2>
+      <p>近万个小篆怎么拆，中研院二十多年前就整理成了资料库；2026 年，小篆也有了自己的 Unicode 编码。查一个字已经很方便，只是你得先知道要查哪个字。</p>
+      <p>这里想让没学过的人也看见：字是怎样从几百个构件一层一层搭起来的。你不用知道要查什么，点一颗星，或者写下自己的名字，就看见了。</p>
+      <figure data-fig="比" data-of="東杲杳" data-say="日在树中间，是東|日在树上，是杲：亮|日在树下，是杳：暗"></figure>
+      <p>有些事，要把字放在一起才看得出来。同样是日和木，换个位置就是三个字。光是最常用的一百个构件，反复用，就搭出了 <b data-n="认得" data-of="100"></b> 个字。</p>
+      <p>造字的人很少从头画起，多半拿现成的字接着搭。每个字最少要几步才搭得出来，是可以算的，前提是拆法都对。所以每校准一个字，这笔账就更准一点。</p>
+    </article>
+
+    <article data-page="来历">
+      <h2>用了谁的东西</h2>
+      <dl>
+        <dt>字和解释</dt><dd>《说文解字》，东汉许慎著，用的是北宋徐铉校订的本子。电子文本取自维基文库（<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans" target="_blank" rel="noopener">CC BY-SA 4.0</a>）。</dd>
+        <dt>字形</dt><dd>照《说文》的小篆原图描出笔画，再把同一个构件在各个字里的样子归纳成标准写法，按位置和宽窄放回每个字；跟原图对不上的，用那个字自己的笔画理顺了画。粗细是统一的。原图大多跟中研院「小學堂」公布的字形图一致（CC0）。</dd>
+        <dt>故事</dt><dd><b data-n="故事"></b> 条，Claude 依据《说文》和通行的古文字解释写的，还没有请专家看过。甲骨文、金文和许慎说法不同的地方，都写明了。</dd>
+        <dt>简体和繁体</dt><dd>对照表取自 OpenCC（Apache-2.0）。</dd>
+        <dt>页面字体</dt><dd>思源宋体（SIL OFL 1.1），少见的字用 Jigmo 字雲（CC0）补上。</dd>
+        <dt>音乐</dt><dd>程序现场合成，没有用录音。</dd>
+        <dt>拿去用</dt><dd>可以转发、改编、上课用，注明出自「汉字银河」，不用于商业目的（<a href="https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hans" target="_blank" rel="noopener">CC BY-NC 4.0</a>）。</dd>
+        <dt>数据的日期</dt><dd data-n="日期"></dd>
+      </dl>
+    </article>
+
+  </div>
+</section>
+
+<script src="设置.js"></script>
+<script src="几何.js"></script>
+<script src="数据.js"></script>
+<script src="银河.js"></script>
+<script src="星空.js"></script>
+<script src="拆字.js"></script>
+<script src="合字.js"></script>
+<script src="构件.js"></script>
+<script src="校字.js"></script>
+<script src="介绍.js"></script>
+<script src="音乐.js"></script>
+<script src="页面.js"></script>
+</body>
+</html>

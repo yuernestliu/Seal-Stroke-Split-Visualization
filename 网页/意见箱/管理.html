@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="robots" content="noindex">
+<title>整理意见 · 汉字银河</title>
+<link rel="stylesheet" href="/字体.css">
+<style>
+:root { --ink: #efe7d8; --soft: #d2c9b9; --mute: #978f82; --gold: #ffd9a0; --bg: #0a0d14; --line: rgba(236, 226, 208, .15); --serif: '银河宋', 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', serif; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.75 var(--serif); }
+button, input { font: inherit; color: inherit; }
+button { background: none; border: 0; cursor: pointer; }
+button:focus-visible, input:focus-visible, a:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; border-radius: 6px; }
+a { color: inherit; }
+[hidden] { display: none !important; }
+header { position: sticky; top: 0; z-index: 2; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 22px; padding: 14px max(24px, calc((100% - 1040px) / 2)); background: rgba(10, 13, 20, .95); border-bottom: 1px solid var(--line); }
+h1 { font: 400 20px/1.4 var(--serif); letter-spacing: .08em; margin: 0; }
+#sum { color: var(--mute); font-size: 14px; flex: 1 1 240px; }
+.btn { min-height: 40px; padding: 0 18px; border: 1px solid var(--line); border-radius: 20px; font-size: 14px; color: var(--soft); transition: color .2s, border-color .2s, background .2s; }
+.btn:hover { color: var(--gold); border-color: rgba(255, 217, 160, .45); }
+.btn.main { color: var(--gold); border-color: rgba(255, 217, 160, .5); }
+.btn.main:hover { background: rgba(255, 217, 160, .1); }
+.btn:disabled { opacity: .4; cursor: default; }
+main { padding: 18px max(24px, calc((100% - 1040px) / 2)) 120px; }
+#tabs { display: flex; flex-wrap: wrap; gap: 0 20px; margin-bottom: 6px; }
+#tabs button { min-height: 44px; color: var(--mute); }
+#tabs [aria-pressed=true] { color: var(--gold); }
+#find { margin-left: auto; width: 130px; padding: 6px 2px; background: none; border: 0; border-bottom: 1px solid var(--line); }
+#find::placeholder { color: #7d776c; opacity: 1; }
+.word { display: grid; grid-template-columns: 176px minmax(0, 1fr); gap: 0 34px; padding: 26px 0; border-top: 1px solid var(--line); }
+.word > aside { text-align: center; }
+svg { stroke: currentColor; fill: none; stroke-linecap: round; stroke-linejoin: round; stroke-width: .034; overflow: visible; }
+.word > aside svg { width: 120px; height: 120px; stroke-width: .03; }
+.word h2 { font: 400 19px/1.6 var(--serif); margin: 8px 0 0; }
+.word h2 a { text-decoration: none; }
+.word h2 a:hover { color: var(--gold); }
+small, .small { font-size: 13px; color: var(--mute); }
+.idea { display: grid; grid-template-columns: 64px minmax(0, 1fr) auto; gap: 4px 18px; align-items: center; padding: 10px 0; }
+.idea + .idea { border-top: 1px dashed var(--line); }
+.idea > svg { width: 58px; height: 58px; }
+.idea b { font-weight: 400; font-size: 17px; }
+.idea .do { display: flex; gap: 8px; align-items: center; }
+.idea .note { grid-column: 2 / -1; margin: 0; color: var(--soft); white-space: pre-wrap; overflow-wrap: anywhere; }
+.idea .note small { white-space: normal; }
+.link { color: var(--mute); text-decoration: underline; text-underline-offset: 4px; text-decoration-color: rgba(236, 226, 208, .3); padding: 4px 2px; font-size: 13px; }
+.link:hover { color: var(--gold); }
+.done { color: var(--gold); font-size: 14px; }
+.off { opacity: .5; }
+#empty, #ask { padding: 14vh 0; text-align: center; color: var(--mute); }
+#ask input { width: min(420px, 90%); padding: 8px 2px; background: none; border: 0; border-bottom: 1px solid var(--line); text-align: center; }
+#run { margin: 0 0 18px; padding: 14px 18px; border: 1px solid var(--line); border-radius: 12px; }
+#run pre { margin: 6px 0 0; font: 12.5px/1.6 ui-monospace, 'Noto Sans Mono CJK SC', monospace; color: var(--mute); white-space: pre-wrap; overflow-wrap: anywhere; }
+#toast { position: fixed; left: 50%; bottom: 34px; transform: translateX(-50%); padding: 9px 22px; border-radius: 22px; background: #1a1f2a; border: 1px solid var(--line); opacity: 0; pointer-events: none; transition: opacity .3s; }
+#toast.on { opacity: 1; }
+@media (max-width: 700px) {
+  .word { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  .word > aside { display: grid; grid-template-columns: 84px 1fr; text-align: left; gap: 0 18px; align-items: center; }
+  .word > aside svg { width: 78px; height: 78px; grid-row: 1 / 4; }
+  .idea { grid-template-columns: 50px minmax(0, 1fr); } .idea > svg { width: 46px; height: 46px; } .idea .do { grid-column: 2; } .idea .note { grid-column: 1 / -1; }
+}
+</style>
+</head>
+<body>
+<header hidden>
+  <h1>整理意见</h1>
+  <span id="sum"></span>
+  <button class="btn" id="take" title="别人存成文件发来的 .jsonl">收文件</button>
+  <button class="btn" id="save">导出表格</button>
+  <button class="btn main" id="build" disabled>重新生成页面</button>
+  <input id="file" type="file" accept=".jsonl,.txt,application/x-ndjson" multiple hidden>
+</header>
+<main>
+  <div id="ask" hidden>
+    <p>请写下钥匙。它印在终端里，也存在「意见箱/意见/钥匙」这个文件里。</p>
+    <input id="key" type="password" autocomplete="off" aria-label="钥匙">
+    <p id="wrong" class="small"></p>
+  </div>
+  <div id="tabs" hidden></div>
+  <div id="run" hidden><span></span><pre></pre></div>
+  <div id="list"></div>
+  <p id="empty" hidden></p>
+</main>
+<div id="toast" role="status"></div>
+<script src="/几何.js"></script>
+<script src="/数据.js"></script>
+<script src="/管理.js"></script>
+</body>
+</html>
