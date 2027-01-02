@@ -15,7 +15,7 @@
   function Table({ info, groups, sky, star }) {
     const cells = [], heads = groups.map(([name], k) => ({ name, k, x: 0, y: 0 }));
     groups.forEach(([, list], k) => list.forEach((i, j) => cells.push({ i, k, j, x: 0, y: 0, s: 30, t: 0, grow: 0, a: 1, no: 0 })));
-    const order = cells.slice().sort((a, b) => info(b.i).used - info(a.i).used || a.i - b.i), most = Math.log1p(info(order[0].i).used);
+    const order = cells.slice().sort((a, b) => info(b.i).used - info(a.i).used || a.i - b.i), most = Math.max(1,Math.log1p(info(order[0].i).used));
     order.forEach((c, n) => { c.no = n; c.lum = 0.36 + 0.74 * Math.log1p(info(c.i).used) / most; c.wait = 0.55 * ((c.i * 7919) % 97) / 97; });
     let open = 0, want = 0, clock = 0, hover = null, N = cells.length, laid = '', scroll = 0, high = 0, drag = null, slide = 0, B = { x: 0, y: 0, w: 1, h: 1 }, room = 1;
 
@@ -29,6 +29,7 @@
       cols.forEach((l, q) => {
         const x0 = b.x + (b.w - wide) / 2 + q * (w + gap) + pad; let y = b.y + top;
         for (const k of l) {
+          if(!groups[k][1].length)continue;
           heads[k].x = x0 + c * 0.2; heads[k].y = y + HEAD * 0.64; y += HEAD;
           for (const m of cells) if (m.k === k) { m.x = x0 + (m.j % per + 0.5) * c; m.y = y + (Math.floor(m.j / per) + 0.5) * c * 1.06; m.s = c * 0.60; }
           y += Math.ceil(groups[k][1].length / per) * c * 1.06;
@@ -45,7 +46,7 @@
       if (slide) { scroll += slide * dt; slide *= Math.exp(-dt * 3.2); if (Math.abs(slide) < 8) slide = 0; }
       scroll = clamp(scroll, 0, max); let busy = open !== want || slide !== 0;
       const top = B.y + (B.w < 760 ? 64 : 0), low = B.y + B.h - (B.w < 760 ? 112 : 88), edge = y => (max ? clamp((y - top) / 26, 0, 1) * clamp((low - y) / 40, 0, 1) : 1);      // 滑出上下边的淡掉
-      for (const h of heads) { const y = h.y - scroll; pen.text(h.name, h.x, y, 14, 0.85 * open * open * edge(y), '#b9b09f', 'left'); }
+      for (const h of heads) { if(!groups[h.k][1].length)continue; const y = h.y - scroll; pen.text(h.name, h.x, y, 14, 0.85 * open * open * edge(y), '#b9b09f', 'left'); }
       for (const c of cells) {
         c.t = clamp(c.t + dt * (want ? 0.78 : -1.5), 0, 1 + c.wait); const lead = c.wait * (want ? 1 : 0), u = c.t >= 1 + lead ? 1 : clamp(c.t - lead, 0, 1), e = ease(u); if (u < 1) busy = true; if (u <= 0) continue;
         const on = c.no < N, hot = c === hover, y1 = c.y - scroll, f = 1 - Math.exp(-dt * 8); c.grow += ((hot ? 1 : 0) - c.grow) * f; c.a += ((on ? 1 : 0.17) - c.a) * f; if (Math.abs(c.a - (on ? 1 : 0.17)) + Math.abs(c.grow - (hot ? 1 : 0)) > 0.01) busy = true;

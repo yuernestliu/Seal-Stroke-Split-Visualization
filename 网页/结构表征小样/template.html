@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>小篆结构表征小样</title>
-<meta name="claude:search" content="小篆（说文篆文）结构化表征的研究小样：15 个字的骨架图、构件标注和由程序推出的构件关系，可逐字切换查看节点、笔画与构件。页面还汇总了假设检验结果、镜像检测、数据分层方案和相关文献，形式类似一份带交互图的研究报告。">
+<meta name="description" content="小篆（说文篆文）结构化表征的研究小样：15 个字的骨架图、构件标注和由程序推出的构件关系，可逐字切换查看节点、笔画与构件。页面还汇总了假设检验结果、镜像检测、数据分层方案和相关文献，形式类似一份带交互图的研究报告。">
 <style>/*__FONT__*/</style>
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1217);--ink:light-dark(#10131a,#e7e9ec);--mute:light-dark(#596170,#9da6b2);--rule:light-dark(#e2e5e9,#272d36);--soft:light-dark(#f4f6f8,#171b22);--car:light-dark(#c1121f,#ff6b6b);--pru:light-dark(#0b4f8a,#6fb0ee);--och:light-dark(#9a6400,#e2a94a);--inv:0}
@@ -217,7 +217,7 @@ footer{font-size:14px;color:var(--mute)}
     <div class="cards" id="rvcards"></div>
     <p class="small">各部之间差别不小。艸部全部对上的比例最低（20%）：艸头的竖笔常与下面的构件连成一笔，它的两个屮也与别的构件里的屮形相似，容易认错。言部其次（25%）：言旁写法与单字不同，用学到的写法也只找回 5 字。待核的结果主要出在人、金、艸三部，程序在别的构件里认出了形似的替身。</p>
     <h3>逐字查看</h3>
-    <p class="small">每个部、每类结果各随机放 8 个例字（全部结果见 <code>_资料/Cluade讨论1-26y1216/05-部首跑批/结果/全部结果.jsonl</code>）。红色是主构件（部首），蓝色、橙色是《说文》说的其他构件，灰色是没能分给任何构件的笔段。</p>
+    <p class="small">每个部、每类结果各随机放 8 个例字（全部结果见 <code>_资料 下的早期讨论存档 / 05-部首跑批/结果/全部结果.jsonl</code>）。红色是主构件（部首），蓝色、橙色是《说文》说的其他构件，灰色是没能分给任何构件的笔段。</p>
     <div class="ctrl" id="bbu" role="group" aria-label="部"></div>
     <div class="ctrl" id="bcat" role="group" aria-label="结果类别"></div>
     <div class="bgrid" id="bgrid"></div>
@@ -244,7 +244,7 @@ footer{font-size:14px;color:var(--mute)}
       </table>
     </div>
     <h3>「本」的数据片段</h3>
-    <p class="small">节选自 <code>_资料/Cluade讨论1-26y1216/03-小样/结果/本.json</code>：两个节点、两条边、木的主干、两个构件和推出的一条关系。</p>
+    <p class="small">节选自 <code>_资料 下的早期讨论存档 / 03-小样/结果/本.json</code>：两个节点、两条边、木的主干、两个构件和推出的一条关系。</p>
     <button id="copy">复制这段</button> <span class="small" id="copied"></span>
     <pre id="excerpt">__EXCERPT__</pre>
   </div>
@@ -253,10 +253,10 @@ footer{font-size:14px;color:var(--mute)}
 <section class="band rule" id="lit">
   <div class="wrap">
     <h2>已有研究：各自解决了哪一层</h2>
-    <p>完整清单和原文核对记录在 <code>_资料/Cluade讨论1-26y1216/02-文献/文献清单.md</code>，PDF 存在同目录 <code>pdf/</code> 下。</p>
+    <p>完整清单和原文核对记录在 <code>_资料 下的早期讨论存档 / 02-文献/文献清单.md</code>，PDF 存在同目录 <code>pdf/</code> 下。</p>
     <div class="lit">
       <div><h3>构意层与构件层</h3><ul>
-        <li>中研院《汉字构形资料库》：《说文诂林》小篆及重文 11,100 个，「构字式」有三种连接符号和八种重叠符号，其中「三角状」「四角状」可直接描述品、茻。<a href="https://cdp.sinica.edu.tw/service/documents/T090904.pdf">研发报告</a></li>
+        <li>《汉字构形资料库》：《说文诂林》小篆及重文 11,100 个，「构字式」有三种连接符号和八种重叠符号，其中「三角状」「四角状」可直接描述品、茻。<a href="https://cdp.sinica.edu.tw/service/documents/T090904.pdf">研发报告</a></li>
         <li>Hu & Wang 2014：用树模型描述《说文》全部字的结构。<a href="https://www.degruyterbrill.com/document/doi/10.1515/glot-2014-0005/html">Glottotheory</a></li>
         <li>Morioka 2020：区分功能结构与表观结构，并能由前者自动改写出后者。<a href="https://repository.kulib.kyoto-u.ac.jp/dspace/handle/2433/266600">京都大学</a></li>
         <li>Cook 2003：《说文》的数字化版本，主张字源构件与外观结构分作「相互关联的两层」。<a href="https://www.unicode.org/irg/docs/n0986-CDL.pdf">IRG N986</a></li>
@@ -310,7 +310,7 @@ footer{font-size:14px;color:var(--mute)}
 
 <footer class="band rule">
   <div class="wrap">
-    <p>原图取自项目 <code>字库/原始字形</code>，项目内未登记其来源和授权，公开分享前需要先确认。《说文》原文据维基文库《說文解字》（大徐本）。骨架提取、分析和跑批的脚本在 <code>_资料/Cluade讨论1-26y1216/</code> 的 <code>03-小样</code>、<code>05-部首跑批</code>，本页的构建脚本在 <code>网页/结构表征小样</code>。</p>
+    <p>原图取自项目 <code>字库/原始字形</code>，项目内未登记其来源和授权，公开分享前需要先确认。《说文》原文据维基文库《說文解字》（大徐本）。骨架提取、分析和跑批的脚本在 <code>_资料 下的早期讨论存档 / </code> 的 <code>03-小样</code>、<code>05-部首跑批</code>，本页的构建脚本在 <code>网页/结构表征小样</code>。</p>
   </div>
 </footer>
 

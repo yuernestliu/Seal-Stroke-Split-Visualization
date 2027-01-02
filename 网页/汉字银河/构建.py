@@ -19,6 +19,7 @@ sys.dont_write_bytecode = True
 import 字库  # noqa: E402
 import 排布  # noqa: E402
 import 新字  # noqa: E402
+import 笔段整合
 
 START = '木日一人口火水土'       # 「合字」一开始手里的构件
 HEAD = 60                     # 手下有这么多字的部首，远看时写得最大
@@ -139,6 +140,13 @@ def main():
     lost = [chars[i] for i in leaf if total[i] and chars[i] not in cls]
     table = [[k, sorted((at[c] for c in v if c in at and not kids[at[c]]), key=lambda i: -total[i])] for k, v in base.items()]      # 「构件」一页：九类，每类里用得最多的在前
     size = collections.Counter(sky['home'])
+    # 保留手工切段、借形、待校错图与合成字。段序不进入写法学习和新字拼合。
+    protect = {c for c, _ in 读表('切开.txt')}
+    protect.update(re.findall(r'^!(.+?)=', (HERE/'新字.txt').read_text(encoding='utf8'), re.M))
+    protect.update(re.findall(r'^\| [XS]\d{5} \| (\S+) \|', (HERE/'字库待校.md').read_text(encoding='utf8'), re.M))
+    alias = (HERE/'字形.mjs').read_text(encoding='utf8').split('const 借形 = {', 1)[1].split('};', 1)[0]
+    protect.update(re.findall(r'(\S+?):\s*\[', alias))
+    used_strokes, stroke_log = 笔段整合.apply(chars, geo, look, 字库.笔段参考(), protect)
     rows = []
     for i, c in enumerate(chars):
         g, tell = look.get(c) or {**geo[c], 'to': range(len(geo[c]['s']))}, story.get(c, '')
@@ -149,7 +157,7 @@ def main():
         if r[10]:
             r[10] = {k: [[at.get(x, x) for x in v[0]], v[1], ''.join(map(str, v[2]))] for k, v in r[10].items()}
     extra = [[c, g['w'], g['h'], '!'.join(g['s']), 0, 0, 0, 0, [seat.get(x, x) for x in g['p']], ''.join(map(str, g['o'])), 0, '', f'《说文》里没有这个字，是今天照{"".join(f"「{x}」" for x in dict.fromkeys(g["p"]))}的小篆拼出来的。', 0, '', 4, 0, ''] for c, g in made.items()]
-    data = {'built': date.today().isoformat(),
+    data = {'built': date.today().isoformat(), 'strokeRefs': used_strokes,
             'fields': ['字', '宽', '高', '笔画', 'x', 'y', '常用', '最终用在几个字里', '部件', '每笔归第几个部件', '再分', '故事', '说文', '放大多少才写成字', '字形编号', '拆法来源：0 说文 1 字库人工 2 众人 3 订正 4 今人拼合', '分色的差距×100', '字形.json 里的每一段画在第几笔上'],
             'river': [排布.LONG, round(排布.TILT, 5), 排布.BEND], 'zones': sky['zones'], 'zone': ''.join(str(排布.ORDER.index(sky['kind'][h])) for h in sky['home']), 'heads': [at[b] for b, n in size.items() if n >= HEAD and b in at],
             'stats': 排布.量(chars, kids, sky['xy'], sky['home'], ranks), 'table': table, 'start': [at[c] for c in START], 'unlock': order, 'simp': simp, 'note': note, 'chars': rows, 'made': extra}
@@ -157,6 +165,7 @@ def main():
     new = HERE / '数据.js.新'                             # 先写在旁边再换名：后台一边发网页一边重建时，不会有人读到半个文件
     new.write_text(js, encoding='utf-8')
     os.replace(new, HERE / '数据.js')
+    (HERE/'笔段采用.json').write_text(json.dumps(stroke_log, ensure_ascii=False, indent=2), encoding='utf8')
     print(f'字 {len(chars)}；基本构件 {sum(len(v) for _, v in table)}，没归类的：{"".join(lost) or "无"}，没写故事的：{"".join(chars[i] for _, v in table for i in v if chars[i] not in story) or "无"}')
     print(f'故事 {sum(1 for r in rows if r[11])}（没有用上的：{"".join(c for c in story if c not in at) or "无"}），原文 {sum(1 for r in rows if r[12])}')
     print(f'合字：解锁 {len(order)} 个构件，最多能合出 {reach} 个字；简体和异写 {len(simp)}，今字 {len(note)}；数据.js {len(js.encode()) / 1e6:.1f} MB')

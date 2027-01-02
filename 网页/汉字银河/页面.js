@@ -8,26 +8,25 @@
   const RM = window.matchMedia('(prefers-reduced-motion: reduce)'), narrow = () => window.innerWidth <= 760, plain = () => location.pathname + location.search;
 
   // ---------------------------------------------------------------- 字
-  const rows = U.chars.concat(U.made || []), stars = U.chars.length;      // made：《说文》里没有、照部件拼的字，排在后面。它们没有星，只在找字、写名字时出现
-  const at = new Map(rows.map((r, i) => [r[0], i])), cache = new Map(), by = [];
-  U.chars.forEach((r, i) => { for (const k of new Set(r[8])) if (typeof k === 'number') (by[k] ||= []).push(i); });
+  const study=window.Study(U,window.STUDY_DATA), {rows,at,by}=study, stars=U.chars.length, cache=new Map();
   function info(i) {
     let c = cache.get(i);
     if (!c) {
       const r = rows[i]; let g = null, f = null;
-      c = { i, label: r[0], raw: r[3], rank: r[6], used: r[7], kids: r[8], own: r[9], more: r[10] || null, story: r[11], old: r[12], code: r[14], from: r[15], fit: r[16], to: r[17], made: i >= stars,
+      c = { i, label: r[0], raw: r[3], get rank(){return study.rank(i)}, get used(){return study.uses[i]}, kids: r[8], own: r[9], more: r[10] || null, story: r[11], old: r[12], code: r[14], from: r[15], fit: r[16], to: r[17], made: i >= stars && i < study.vectors,
         get g() { return g || (g = G.glyph(r[3], r[9])); }, fine() { return f || (f = G.glyph(r[3], r[9], true)); } };      // 用到时才解开
       cache.set(i, c);
     }
     return c;
   }
-  function users(i) { const seen = new Set([i]), todo = [i]; while (todo.length) for (const j of by[todo.pop()] || []) if (!seen.has(j)) { seen.add(j); todo.push(j); } seen.delete(i); return [...seen]; }      // 用到它的字，隔几层都算
+  function users(i) { const seen = new Set([i]), todo = [i]; while (todo.length) for (const j of by[todo.pop()] || []) if (!seen.has(j)) { seen.add(j); todo.push(j); } seen.delete(i); return [...seen].filter(k=>study.set.has(k)); }      // 用到它的字，隔几层都算
   const heads = new Set(U.heads);
-  const nodes = U.chars.map((r, i) => {
-    const gold = !r[8].length, used = Math.min(1, Math.log1p(r[7]) / (gold ? 6 : 4.1));
+  const nodes = rows.map((r, i) => {
+    const gold = i<study.vectors && !r[8].length, used = Math.min(1, Math.log1p(r[7]) / (gold ? 6 : 4.1));
     return { i, label: r[0], x: r[4], y: r[5], d: r[13], gold, big: heads.has(i), mag: gold ? 0.12 + 0.88 * used : r[6] === 2 ? 0.92 : r[6] ? 0.56 : 0.08 + 0.42 * used };
   });
 
+  study.positions(nodes);
   // ---------------------------------------------------------------- 场景
   const link = decodeURIComponent(location.hash.slice(1)).match(/^(?:(字|件|拆|校|页)=(.+)|合字|构件|帮忙看看)$/);
   const later = get => {                                    // 构件表和合字要等星空建好才能建，先占个位置
@@ -50,11 +49,10 @@
     onEmpty: scene => { if (!scene) closeSearch(); else if (scene === split) shut(); else if (scene === sheet) hideParts(); },
     onFrame: place,
   });
-  const star = i => nodes[i] || star(info(i).kids[info(i).kids.length - 1]), mode = () => (split.active ? 'read' : merge && merge.active ? 'merge' : table && table.active ? 'parts' : 'sky');
-  table = window.Table({ info, groups: U.table, sky, star });
-  merge = window.Merge({ info, count: U.chars.length, start: U.start, unlock: U.unlock, sky, star,
-    onFind(i, first) { say([i], true); hint(''); music.chime(first ? 0.35 + Math.random() * 0.5 : 0.2); if (first) body.add('met'); },
-    onState() { const n = merge.found; $('#count').textContent = n ? `点亮 ${n}` : ''; } });
+  const star = i => nodes[study.anchor(i)], mode = () => (split.active ? 'read' : merge && merge.active ? 'merge' : table && table.active ? 'parts' : 'sky');
+  sky.select(study.ids,true);
+  table = window.Table({ info, groups:study.groups, sky, star });
+  merge = makeMerge();
   const music = window.Music({ button: $('#music'), onNote: (u, v) => sky.glint(0.06 + 0.88 * u, 0.6 + 0.6 * v) });
 
   // ---------------------------------------------------------------- 底下的滑杆
@@ -72,8 +70,10 @@
 
   // ---------------------------------------------------------------- 看一个字（或几个字）
   function open(list, node, from) {
+    if(!list.length)return;
     if (merge.active) endMerge();
-    if (table.active) { home = 'parts'; table.hide(); sky.glow(null); body.remove('parting'); hint(''); } else if (!split.active) { home = null; sky.keep(); }
+    $('#tryWord').hidden=list.length!==1||!merge.can(list[0]);
+    if (table.active) { home = 'parts'; table.hide(); sky.glow(null); body.remove('parting'); $('#parts').setAttribute('aria-pressed','false'); hint(''); } else if (!split.active) { home = null; sky.keep(); }
     const first = split.roots.length ? split.roots[0] : null; tip.hidden = true; relate(null); body.add('reading', 'met');
     const n = node || star(list[0]);
     if (!from) from = list.length > 1 ? null : first ? { x: window.innerWidth / 2, y: window.innerHeight * 0.3 } : sky.where(n);
@@ -91,10 +91,23 @@
   window.addEventListener('popstate', () => route(true));
 
   // 释文和故事。没有写故事的，放一句《说文》原文
+  const entry=$('#entry'), original=$('#original');
+  original.onclick=()=>{
+    const c=split.roots[0]?.label, record=window.STUDY_DATA.entries?.[c];
+    if(!record)return;
+    $('#entryTitle').textContent='《说文解字》 · '+c;
+    entry.querySelector('p').textContent=record[0];
+    entry.querySelector('small').textContent='首条说解 · 项目整理本 '+record[1];
+    entry.showModal();
+  };
+  entry.querySelector('button').onclick=()=>entry.close();
   function say(list, mid) {
-    const c = info(list[0]); word.className = mid ? 'mid' : ''; if (list.length > 1) return;
+    const c = info(list[0]); word.className = mid ? 'mid' : '';
+    original.hidden=!!mid || list.length!==1 || !window.STUDY_DATA.entries?.[c.label];
+    if(list.length>1){word.querySelector('b').textContent=word.querySelector('p').textContent='';return;}
     word.querySelector('b').textContent = c.label; const p = word.querySelector('p');
-    p.textContent = (mid ? c.label + '　' : '') + (c.story || c.old); p.className = c.story ? '' : 'old'; word.dataset.at = mid ? 'mid' : 'side';
+    const tag=!study.set.has(c.i)?'本层所用构件':study.pending(c.i)?'繁简对应待核':study.source(c.i)==='替换字形'?'替换字形':'';
+    p.textContent = (mid ? c.label + '　' : '') + (tag?tag+' · ':'') + (c.story || c.old); p.className = c.story ? '' : 'old'; word.dataset.at = mid ? 'mid' : 'side';
   }
   function place() {
     dial();
@@ -112,7 +125,7 @@
   let settle = 0;
   function family(list) {
     kin.textContent = ''; kin.className = ''; const i = list[0]; if (list.length > 1 || !split.simple) return;
-    const l = (by[i] || []).slice().sort((a, b) => (info(b).story ? 2 : 0) + info(b).rank - (info(a).story ? 2 : 0) - info(a).rank);
+    const l = (by[i] || []).filter(k=>study.set.has(k)).sort((a, b) => (info(b).story ? 2 : 0) + info(b).rank - (info(a).story ? 2 : 0) - info(a).rank);
     for (const k of l.slice(0, narrow() ? 7 : 11)) { const b = document.createElement('button'); b.title = info(k).label; b.setAttribute('aria-label', info(k).label); b.append(svg(k)); b.addEventListener('click', () => open([k], null, { x: b.getBoundingClientRect().x + 28, y: b.getBoundingClientRect().y + 30 })); kin.append(b); }
     if (l.length) { kin.className = 'on'; clearTimeout(settle); settle = setTimeout(() => { if (kin.className) kin.className = 'on live'; }, 450); }      // 等一下再能点：不然手指点构件的同一下会落到刚冒出来的按钮上
   }
@@ -129,7 +142,7 @@
     if (n === held) return; held = n; clearTimeout(hang);
     hang = setTimeout(() => {
       if (!n || mode() !== 'sky') return sky.mark(null);
-      const l = [...new Set(info(n.i).kids.filter(k => typeof k === 'number'))]; sky.mark((l.length ? l : users(n.i)).map(star).concat(n), l.length ? '构' : '用');
+      const l = [...new Set(info(n.i).kids.filter(k => typeof k === 'number'))]; sky.mark((l.length ? l.filter(i=>study.set.has(i)) : users(n.i)).map(star).concat(n), l.length ? '构' : '用');
     }, n ? 170 : 90);
   }
   function showTip(n, x, y, scene) {
@@ -141,21 +154,26 @@
 
   // ---------------------------------------------------------------- 找字、写名字：写着写着就拆开
   const searching = () => box.classList.contains('open');
-  function find(s) {
+  function find(s, global=false) {
     const list = [], none = [], old = [], made = [];
     for (const c of [...s.replace(/\s/g, '')].slice(0, 6)) {
-      const i = U.note[c] ?? at.get(c) ?? U.simp[c]; if (i !== undefined) list.push(i); else if (/\p{Script=Han}/u.test(c)) none.push(c);
-      if (U.note[c] !== undefined) old.push(`「${c}」写作「${info(i).label}」`); else if (i >= stars) made.push(info(i).label);
+      const i = study.resolve(c,global); if (i !== undefined) list.push(i); else if (/\p{Script=Han}/u.test(c)) none.push(c);
+      if (i!==undefined && U.note[c]===i && info(i).label!==c) old.push(`「${c}」写作「${info(i).label}」`); else if (i!==undefined && info(i).made) made.push(info(i).label);
     }
     return { list, none, old, made };
   }
-  const remark = r => [r.none.length && `《说文》里没有「${r.none.join('')}」`, r.made.length && r.list.length > 1 && `「${r.made.join('')}」《说文》里没有，是照部件拼的`, r.old.length && `《说文》里，${r.old.join('，')}`].filter(Boolean).slice(0, 2).join('；');
-  function openSearch() { if (merge.active) endMerge(); box.classList.add('open'); $('#qopen').setAttribute('aria-expanded', 'true'); q.tabIndex = 0; q.focus(); }
-  function closeSearch() { if (!searching()) return; box.classList.remove('open'); $('#qopen').setAttribute('aria-expanded', 'false'); q.tabIndex = -1; q.value = ''; q.blur(); hint(''); }
-  function hint(s) { const h = $('#note'); if (s) h.textContent = s; h.classList.toggle('on', !!s); }
+  const remark = r => [r.none.length && `当前范围未收「${r.none.join('')}」`, r.made.length && r.list.length > 1 && `「${r.made.join('')}」《说文》里没有，是照部件拼的`, r.old.length && `《说文》里，${r.old.join('，')}`].filter(Boolean).slice(0, 2).join('；');
+  function openSearch() { if (merge.active) return choose('merge'); box.classList.add('open'); $('#qopen').setAttribute('aria-expanded', 'true'); q.tabIndex = 0; q.focus(); }
+  function closeSearch() { if (!searching()) return; box.classList.remove('open'); $('#qopen').setAttribute('aria-expanded', 'false'); q.tabIndex = -1; q.value = ''; asked=''; q.blur(); hint(''); }
+  function hint(s) { const h = $('#note'); h.textContent = s; h.classList.toggle('on', !!s); }
   let asked = '';
   function ask() {
-    const r = find(q.value), key = r.list.join(); if (r.list.length && key !== asked) open(r.list); hint(remark(r)); asked = key;
+    const r = find(q.value), key = r.list.join();
+    if (r.list.length && key !== asked) open(r.list);
+    if (!key && asked) { shut(true); sky.back(); go(plain()); }
+    const levels=r.none.length===1 ? study.matches(r.none[0],true).map(i=>study.levels.get(i)) : [];
+    hint(remark(r)+(levels.length?'，可在「'+study.titles[Math.min(...levels)]+'」查看':''));
+    asked = key;
   }
   $('#ask').addEventListener('click', openSearch);
   $('#qopen').addEventListener('click', () => (searching() ? closeSearch() : openSearch()));
@@ -164,17 +182,17 @@
   q.addEventListener('keydown', e => { if (e.isComposing || e.keyCode === 229) return; if (e.key === 'Enter') { asked = ''; ask(); q.blur(); } if (e.key === 'Escape') closeSearch(); e.stopPropagation(); });
 
   // ---------------------------------------------------------------- 构件：所有的基本构件排成一张表
-  const place0 = new Map(table.order.map((i, n) => [i, n + 1])), need = new Uint16Array(U.chars.length);      // need：最少要认得用得最多的前几个构件，才看得懂这个字
+  let place0 = new Map(table.order.map((i, n) => [i, n + 1])), need = new Uint16Array(rows.length);      // need：最少要认得用得最多的前几个构件，才看得懂这个字
   function want(i) {
     if (need[i]) return need[i]; const c = info(i); if (!c.kids.length) return (need[i] = place0.get(i) || 9999);
     let m = 0; need[i] = 9999; c.kids.forEach((k, j) => { const l = typeof k === 'number' ? [k] : c.more && c.more[j] ? c.more[j][0] : k[0] === '*' ? [] : [at.get([...k][0])]; for (const x of l) m = Math.max(m, typeof x === 'number' ? want(x) : x === undefined ? 9999 : 0); });
     return (need[i] = m || 9999);
   }
   let known = null;
-  function count() { if (known) return; known = new Uint16Array(table.size + 1); for (let i = 0; i < U.chars.length; i++) { const w = want(i); if (info(i).kids.length && w <= table.size) known[w]++; } for (let k = 1; k <= table.size; k++) known[k] += known[k - 1]; }
+  function count() { if (known) return; known = new Uint16Array(table.size + 1); for (const i of study.ids) { const w = want(i); if (info(i).kids.length && w <= table.size) known[w]++; } for (let k = 1; k <= table.size; k++) known[k] += known[k - 1]; }
   function learn(n) {
     count(); const all = n >= table.size; table.top(n); sky.glow(all ? null : x => need[x.i] <= n);
-    hint(all ? `近万个字，拆到最后，几乎都是这 ${table.size} 个构件` : `认得最常用的 ${n} 个，就拆得开 ${known[n]} 个字`);
+    hint(all ? `本层用到 ${table.size} 个构件` : `认得最常用的 ${n} 个，就拆得开 ${known[n]} 个字`);
   }
   function showParts() {
     if (merge.active) endMerge(); shut(true); closeSearch(); home = null; relate(null); body.add('parting', 'met'); $('#parts').setAttribute('aria-pressed', 'true'); sky.fit(); table.show(); learn(table.size); go('#构件'); sky.wake();
@@ -183,12 +201,148 @@
   $('#parts').addEventListener('click', () => (table.active ? hideParts() : showParts()));
 
   // ---------------------------------------------------------------- 合字
-  function startMerge() { shut(true); hideParts(true); closeSearch(); relate(null); word.className = ''; body.add('merging'); $('#merge').setAttribute('aria-pressed', 'true'); sky.quest(true); sky.fit(); merge.start(); hint(merge.found ? '' : '找出它的构件，点一点，合起来'); go('#合字'); sky.wake(); }
+  function startMerge() { shut(true); hideParts(true); closeSearch(); relate(null); word.className = ''; body.add('merging'); $('#merge').setAttribute('aria-pressed', 'true'); sky.quest(true); sky.fit(); merge.start(); hint(''); go('#合字'); sky.wake(); }
   function endMerge() { merge.stop(); body.remove('merging'); $('#merge').setAttribute('aria-pressed', 'false'); sky.quest(false); word.className = ''; hint(''); sky.wake(); }
   $('#merge').addEventListener('click', () => { if (merge.active) { endMerge(); go(plain()); } else startMerge(); });
 
+  // 每个层次有自己的星、题库和构件统计。合字成果按字共用。
+  const layerSelect=$('#level'), picker=$('#picker'), pickQ=$('#pickQ'), pickFilter=$('#pickFilter');
+  function button(label,action){
+    const b=document.createElement('button'); b.textContent=label;b.onclick=action;return b;
+  }
+  function refreshPractice(){
+    if(!merge)return;
+    const title=$('#exercise'), choices=$('#choices'), part=merge.target, answer=merge.answer;
+    $('#count').textContent='本层已合成 '+merge.found.toLocaleString('zh-CN')+' / '+merge.total.toLocaleString('zh-CN')+' 字 · 重复只计一次';
+    $('#freePlay').setAttribute('aria-pressed',String(merge.free));
+    $('#freePlay').textContent=merge.free?'找构件':'自由合字';
+    title.replaceChildren();choices.replaceChildren();
+    const sayText=document.createElement('strong');title.append(sayText);
+    if(merge.choices.length){
+      sayText.textContent='同一组构件可以合成几个字，选一个';
+      for(const i of merge.choices)choices.append(button(info(i).label,()=>merge.choose(i)));
+    }else if(merge.solved){
+      sayText.textContent=merge.message;
+      if(answer!=null)title.append(button('看拆法',()=>open([answer])));
+      title.append(button(merge.free?'再拼一次':'下一题',()=>merge.free?merge.sandbox():merge.random()));
+    }else{
+      const progress=merge.picked.join(' ＋ ');
+      sayText.textContent=merge.message || progress || (merge.free?'点下面的构件，可重复选':'合「'+info(part).label+'」 · 选 '+info(part).kids.length+' 个构件，可重复');
+      if(progress)title.append(button('撤回',()=>merge.undo()));
+      if(!merge.free)title.append(button('提示',()=>merge.hint()));
+    }
+  }
+  function makeMerge(){
+    return window.Merge({info,ids:study.ids,legacyCount:stars,sky,star,
+      onFind(i,first){say([i],true);hint('');music.chime(first ? .5 : .2);body.add('met');},
+      onState:refreshPractice});
+  }
+  function changeLayer(n,remember=true){
+    if(n===study.level)return;
+    const previous=mode(), current=split.active?split.roots.map(x=>x.i):[];
+    if(picker.open)picker.close();
+    if(entry.open)entry.close();
+    if(mend.asking)mend.quiz(false);
+    mend.shut();shut(true);hideParts(true);if(merge.active)endMerge();
+    closeSearch();hint('');tip.hidden=true;relate(null);sky.mark(null);
+    randomDeck=[];study.choose(n);layerSelect.value=n;
+    if(remember){
+      study.persist();
+      try{const u=new URL(location.href);u.searchParams.set('layer',n+1);u.hash='';history.pushState(null,'',u);}catch{}
+    }
+    sky.select(study.ids);
+    table=window.Table({info,groups:study.groups,sky,star});
+    merge=makeMerge();place0=new Map(table.order.map((i,k)=>[i,k+1]));need.fill(0);known=null;
+    if(!remember)return;
+    if(previous==='merge')startMerge();
+    else if(previous==='parts')showParts();
+    else if(current.length && current.every(i=>study.set.has(i)))open(current);
+    else if(current.length)hint('已切换至'+study.name+'，请在本层选字');
+    sky.wake();
+  }
+  layerSelect.value=study.level;
+  if(location.protocol!=='file:' && !new URLSearchParams(location.search).has('layer')){
+    const u=new URL(location.href);u.searchParams.set('layer',study.level+1);history.replaceState(null,'',u);
+  }
+  layerSelect.onchange=()=>{changeLayer(+layerSelect.value);layerSelect.blur();};
+  let pickMode='read',pickPage=0,pickHits=[],randomDeck=[];
+  function choose(mode){
+    pickMode=mode;pickPage=0;pickQ.value='';pickFilter.value=mode==='merge'?'merge':'all';
+    pickFilter.hidden=mode==='piece';
+    for(const o of pickFilter.options)o.disabled=mode==='merge'&&!['new','merge'].includes(o.value);
+    $('#pickHeading').textContent=({merge:'搜字练习',read:'本层字表',piece:'选择构件'})[mode]+'　'+study.name;
+    pickQ.placeholder=mode==='piece'?'输入构件名称':'输入简体、繁体或多个字';
+    picker.showModal();pickQ.focus();pickWords();
+  }
+  function pickWords(){
+    const filter=pickFilter.value,q=[...pickQ.value.trim()].filter(c=>!/\s/.test(c));
+    const valid=i=>pickMode==='piece'?merge.pool.has(i):
+      filter==='new'?merge.can(i)&&!merge.done(i):filter==='merge'?merge.can(i):
+      filter==='split'?info(i).kids.length>=2:filter==='made'?info(i).made:filter==='raw'?i>=study.vectors:true;
+    const list=pickMode==='piece'?[...merge.pool]:study.ids;
+    pickHits=q.length?[...new Set(q.flatMap(c=>study.matches(c,pickMode==='piece')))].filter(valid):list.filter(valid);
+    const help=$('#pickHelp');help.replaceChildren();
+    if(!pickHits.length&&q.length){
+      const i=study.resolve(q[0])??study.matches(q[0],true).sort((a,b)=>study.levels.get(a)-study.levels.get(b))[0];
+      if(i!==undefined && !study.set.has(i) && pickMode!=='piece'){
+        const level=study.levels.get(i);
+        help.append('「'+q[0]+'」从'+study.titles[level]+'起收录。',button('切到这一层',()=>{
+          picker.close();changeLayer(level); if(pickMode==='merge'&&merge.can(i))merge.task(i);else open([i]);
+        }));
+      }else if(i!==undefined&&pickMode==='merge'&&merge.can(i)&&merge.done(i)){
+        help.append('这个字已经合成过。',button('再练一次',()=>{picker.close();merge.task(i);}));
+      }else if(i!==undefined&&pickMode==='merge'&&!merge.can(i)){
+        help.append('「'+info(i).label+'」'+(study.source(i)==='基本构件'?'是基本构件，可以直接看字形。':'还没有完整的合字拆法。'),button('看字形',()=>{picker.close();open([i]);}));
+      }else help.textContent='当前条件没有匹配项，请换一个字或切换筛选。';
+    }else help.textContent=pickHits.length.toLocaleString('zh-CN')+' 项 · '+(pickMode==='piece'?'点构件加入，左右滑动也能选':pickMode==='merge'?'点字开始练习，已合成的字也可以再练':'点字看拆法，再点「合这个字」可练习');
+    pickPage=0;renderPage();
+  }
+  function renderPage(){
+    const list=$('#pickList'),n=24,end=Math.ceil(pickHits.length/n);
+    list.replaceChildren();
+    for(const i of pickHits.slice(pickPage*n,pickPage*n+n)){
+      const b=button('',()=>{picker.close();if(pickMode==='piece')merge.insert(i);else if(pickMode==='merge')merge.task(i);else open([i]);});
+      const c=info(i), modern=study.modernOf.get(i);
+      const label=document.createElement('span');label.textContent=c.label+(modern&&modern!==c.label?' · '+modern:'');
+      const usage=document.createElement('small');
+      usage.textContent=pickMode==='piece'?'加入':pickMode==='merge'?(merge.done(i)?'已合成':c.kids.length+' 个构件'):study.source(i)+(study.pending(i)?' · 待核':'');
+      b.append(svg(i),label,usage);list.append(b);
+    }
+    list.scrollTop=0;$('#pickPage').textContent=(end?pickPage+1:0)+' / '+end;
+    $('#prevWords').disabled=!pickPage;$('#nextWords').disabled=pickPage+1>=end;
+  }
+  $('#prevWords').onclick=()=>{pickPage--;renderPage();};
+  $('#nextWords').onclick=()=>{pickPage++;renderPage();};
+  pickQ.oninput=e=>{if(!e.isComposing)pickWords();};pickQ.oncompositionend=pickWords;pickFilter.onchange=pickWords;
+  pickQ.onkeydown=e=>{if(!e.isComposing&&e.key==='Enter'&&pickHits.length)$('#pickList button').click();};
+  $('#dismiss').onclick=()=>picker.close();
+  picker.onclick=e=>{if(e.target===picker){const r=picker.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)picker.close();}};
+  $('#browse').onclick=()=>choose('read');
+  $('#chooseWord').onclick=()=>choose('merge');
+  $('#freePlay').onclick=()=>merge.free?choose('piece'):merge.sandbox();
+  $('#drawOne').onclick=()=>merge.random();
+  function drawRead(amount=1){
+    const previous=new Set(split.active?split.roots.map(x=>x.i):[]), list=[];
+    while(list.length<Math.min(amount,study.drills.length)){
+      if(!randomDeck.length){
+        randomDeck=study.drills.slice();
+        for(let j=randomDeck.length-1;j>0;j--){
+          const k=Math.floor(Math.random()*(j+1));
+          [randomDeck[k],randomDeck[j]]=[randomDeck[j],randomDeck[k]];
+        }
+      }
+      const next=randomDeck.pop();
+      if(list.includes(next) || (previous.has(next)&&study.drills.length>=previous.size+amount))continue;
+      list.push(next);
+    }
+    closeSearch();hint('');open(list);
+  }
+  $('#randomRead').onclick=$('#again').onclick=()=>drawRead();
+  $('#batch').onclick=()=>drawRead(3);
+  $('#tryWord').onclick=()=>{const i=split.roots[0]?.i;if(merge.can(i)){startMerge();merge.task(i);}};
+
   // ---------------------------------------------------------------- 校字
-  mend = window.Mend({ panel: $('#mend'), bar: $('#quiz'), info, find: s => { const r = find(s); return { ...r, list: r.list.filter(k => k < stars) }; }, svg, groups: U.table, built: U.built, count: U.chars.length,
+  mend = window.Mend({ panel: $('#mend'), bar: $('#quiz'), info, find: s => { const r = find(s,true); return { ...r, list: r.list.filter(k => k < stars&&study.deps.has(k)) }; }, svg, study, built: U.built, count: U.chars.length,
     onOpen(on) { body.toggle('mending', on); sky.inset(on && !narrow() ? [376, 0] : [0, 0]); },
     onShow(i) { if (i === null) return shut(); open([i]); split.done(); },
     onAsk(on) { body.toggle('asking', on); } });
@@ -220,8 +374,8 @@
   $('#save').addEventListener('click', () => picture().toBlob(b => { const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = split.roots.map(r => r.label).join('') + '.png'; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 4000); }));
 
   // ---------------------------------------------------------------- 介绍
-  const guide = window.Book({ el: book, U, info, find, svg, known: n => (count(), known[n]), totals: () => mend.totals(),
-    act: { open(s) { guide.shut(); const r = find(s); if (r.list.length) open(r.list); }, parts() { guide.shut(); showParts(); }, merge() { guide.shut(); startMerge(); }, quiz() { guide.shut(); if (merge.active) endMerge(); hideParts(true); mend.quiz(true); go('#帮忙看看'); }, name() { guide.shut(); openSearch(); } },
+  const guide = window.Book({ el: book, U, info, find:s=>find(s,true), svg, study, known: n => (count(), known[Math.min(n,table.size)]), totals: () => mend.totals(),
+    act: { level(n){guide.shut();changeLayer(n);}, open(s) { guide.shut(); const r = find(s); if (r.list.length) open(r.list); else {choose('read');pickQ.value=s;pickWords();} }, parts() { guide.shut(); showParts(); }, merge() { guide.shut(); startMerge(); }, quiz() { guide.shut(); if (merge.active) endMerge(); hideParts(true); mend.quiz(true); go('#帮忙看看'); }, name() { guide.shut(); openSearch(); } },
     onOpen(on, page) { body.toggle('booking', on); $('#menu').setAttribute('aria-expanded', String(on)); sky.quiet(on); if (on) { tip.hidden = true; relate(null); closeSearch(); } go(on ? '#页=' + encodeURIComponent(page) : last || (table.active ? '#构件' : plain())); } });
   $('#menu').addEventListener('click', () => (guide.active ? guide.shut() : guide.open()));
 
@@ -229,25 +383,27 @@
   const back = () => { if (guide.active) return guide.shut(); if (mend.active) return mend.shut(); if (merge.active) { endMerge(); go(plain()); } closeSearch(); if (split.active) shut(); else hideParts(); };
   $('#close').addEventListener('click', back); $('h1').addEventListener('click', () => { home = null; mend.shut(); back(); sky.fit(); });
   document.addEventListener('keydown', e => {
-    if (e.target === q || e.ctrlKey || e.metaKey || e.altKey) return;
+    if (entry.open||picker.open||e.target===layerSelect||e.target === q || e.ctrlKey || e.metaKey || e.altKey) return;
     if (e.key === 'Escape') return back(); if (guide.active) return;
     if (e.key === '/' || e.code === 'Slash') { e.preventDefault(); openSearch(); }      // 用 e.code 认键位：开着中文输入法时，按 / 得到的可能是「、」
     if (e.key === '+' || e.key === '=') sky.zoom(1.6); if (e.key === '-') sky.zoom(1 / 1.6);
     if (e.code === 'KeyM' && !e.repeat) music.toggle();
   });
   let rest = 0;                                             // 在银河里放着不动，界面就淡去，只剩星空
-  const stir = () => { if (body.contains('idle')) { body.remove('idle'); sky.quiet(false); } clearTimeout(rest); rest = setTimeout(() => { if (mode() === 'sky' && !searching() && !guide.active) { body.add('idle'); sky.quiet(true); } }, 14000); };
+  const stir = () => { if (body.contains('idle')) { body.remove('idle'); sky.quiet(false); } clearTimeout(rest); rest = setTimeout(() => { if (!picker.open && mode() === 'sky' && !searching() && !guide.active) { body.add('idle'); sky.quiet(true); } }, 14000); };
   for (const type of ['pointermove', 'pointerdown', 'wheel', 'keydown']) window.addEventListener(type, stir, { passive: true });
   stir();
 
   // 网址里 # 后面的：#拆=湘、#校=湘、#构件、#合字、#帮忙看看、#页=怎么玩
   function route(again) {
+    if(again&&study.requested()!==study.level)changeLayer(study.requested(),false);
+    if(entry.open)entry.close();
     const h = decodeURIComponent(location.hash.slice(1)), m = h.match(/^(字|件|拆|校|页)=(.+)$/); if (guide.active && !(m && m[1] === '页')) guide.shut(true);
     if (m && m[1] === '页') return guide.open(m[2]);
-    if (m) { const r = find(m[2]); if (r.list.length) { open(r.list); hint(remark(r)); if (m[1] === '校' && r.list.length === 1 && !info(r.list[0]).made) mend.open(r.list[0]); } return; }
+    if (m) { const r = find(m[2]); if (!r.list.length){shut(true);hint(remark(r));return;} if (r.list.length) { open(r.list); hint(remark(r)); if (m[1] === '校' && r.list.length === 1 && !info(r.list[0]).made) mend.open(r.list[0]); } return; }
     if (h === '构件') return table.active || showParts(); if (h === '合字') return merge.active || startMerge(); if (h === '帮忙看看') return mend.quiz(true);
     if (again) { shut(true); hideParts(true); if (merge.active) endMerge(); sky.fit(); }
   }
   if (link) route();
-  window.汉字银河 = { sky, split, merge, table, mend, guide, info, find, open, picture, mode, learn, users, known: n => { count(); return known[n]; } };       // 调试和自动检查用
+  window.汉字银河 = { sky, split, study, get merge(){return merge;}, get table(){return table;}, mend, guide, info, find, open, picture, mode, learn, users, known: n => { count(); return known[Math.min(n,table.size)]; } };       // 调试和自动检查用
 }

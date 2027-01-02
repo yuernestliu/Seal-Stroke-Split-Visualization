@@ -1,9 +1,9 @@
 """网页读小篆字库的唯一入口。各页面的构建脚本都从这里取数据，不自己写字库的路径。
 
   import 字库
-  字库.分析('宇宙.json')      读 小篆字库/6-分析/宇宙.json
+  字库.分析('宇宙.json')      读 小篆字库/6-分析-[自动]/宇宙.json
   字库.说文()                 《说文》逐字解析，已叠上勘误：{字: [条目…]}
-  字库.文件('0-字库/目录.csv')  其余只读文件的路径
+  字库.文件('0-字库-[冻结]/目录.csv')  其余只读文件的路径
 
 约定：网页只读字库，不往字库里写；不直接读 4-部件、5-拆字（要用时读 6-分析 的导出）。
 原图、骨架图和《说文》解析在 6-分析 里没有导出，汉字银河 直接读它们，读法都写在这里和 字形.mjs 里。
@@ -19,6 +19,8 @@ from pathlib import Path
 
 
 def 文件(rel):
+    if str(rel).startswith('0-字库/'):
+        rel = '0-字库-[冻结]/' + str(rel).split('/', 1)[1]
     p = 目录 / rel
     if not p.is_file():
         sys.exit(f'找不到 {p}\n字库不在默认位置时，设环境变量 XZK_DIR')
@@ -26,7 +28,7 @@ def 文件(rel):
 
 
 def 分析(name):
-    p = 目录 / '6-分析' / name
+    p = 目录 / '6-分析-[自动]' / name
     if not p.is_file():
         sys.exit(f'找不到 {p}\n先在小篆字库里运行：python 工具/生成分析.py；字库不在默认位置时，设环境变量 XZK_DIR')
     with open(p, encoding='utf-8') as fh:
@@ -58,5 +60,11 @@ def 说文():
 
 
 def 目录表():
-    with open(文件('0-字库/目录.csv'), encoding='utf-8') as fh:
+    with open(文件('0-字库-[冻结]/目录.csv'), encoding='utf-8') as fh:
         return list(csv.DictReader(fh))
+
+
+def 笔段参考():
+    """旧字库的逐笔几何，仅用于最终展示，不改变自动骨架和拆字状态。"""
+    f = 目录 / '2-字形' / '笔段核对.json'
+    return json.loads(f.read_text(encoding='utf8')) if f.is_file() else {}

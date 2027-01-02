@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>小篆字库 · 旧笔段对照</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5f0;color:#242b27;font:15px/1.65 system-ui,"PingFang SC",sans-serif}
+main{max-width:1220px;margin:auto;padding:32px 4vw}h1,h2{font-family:"Songti SC",serif}h1{font-size:32px;margin:0}
+p{margin:.4em 0;color:#555e57}nav{position:sticky;top:0;background:#f6f5f0fa;z-index:1;padding:18px 0;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+input,button{font:inherit;padding:6px 13px;border:1px solid #cacdc5;border-radius:6px;background:white;color:inherit}
+input{width:168px}button{cursor:pointer}button[aria-pressed=true]{color:white;background:#245346;border-color:#245346}
+article{border-top:1px solid #cdd0c8;padding:22px 0;display:grid;grid-template-columns:220px 1fr;gap:20px;break-inside:avoid}
+h2{font-size:30px;line-height:1.2;margin:0 0 10px}small{font:13px system-ui;color:#666}
+.pics{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}figure{margin:0;text-align:center;background:white;border-radius:4px;padding:12px 4px 6px}
+svg{height:130px;width:100%;display:block}figcaption{margin-top:8px;font-size:13px;color:#606960}.warn{color:#9e401e}.ok{color:#216148}#more{display:block;margin:auto}#more[hidden]{display:none}
+@media(max-width:760px){article{display:block}.pics{grid-template-columns:1fr 1fr}nav{position:static}svg{height:114px}}
+</style>
+<main><h1>小篆字库 · 旧笔段对照</h1>
+<p>灰色为原图墨迹，彩线区分旧笔号。末栏用蓝线表示原笔、红色虚线表示拟合后的标准体。黑点是没有长度的笔段。</p>
+<p>墨迹覆盖按中心线周围 3 像素计算。偏差超过 5 像素会单独列出。筛选结果供复查，不代表文字学定论。</p>
+<nav><input id="query" type="search" placeholder="字、代号或笔号" aria-label="查找字形"><span id="num"></span></nav>
+<section id="list"></section><button id="more">再看 24 字</button></main>
+<script>
+const data=/*DATA*/[];
+const $=s=>document.querySelector(s),palette=['#b73327','#126b99','#d48619','#437d42','#904cb0','#158c89'];
+const modes={'全部':r=>true,'笔段待核':r=>r.issues.length,'标准体偏差大':r=>r.gaps.length,'有待整理笔画':r=>r.pending.length,'银河已采用':r=>r.used,'银河保留原版':r=>!r.used&&r.reason!=='未收录此字形'};
+let mode='全部',result=[],count=0;
+function node(tag,box,text,cl){const n=document.createElement(tag);box.append(n);if(text)n.textContent=text;if(cl)n.className=cl;return n}
+function draw(r){
+ const a=node('article',$('#list')),info=node('div',a),title=node('h2',info,r.char);
+ node('small',title,'　'+r.glyph+' · #'+r.id);
+ node('p',info,r.source+' · '+r.strokes.length+' 笔 · 覆盖 '+(100*r.cover).toFixed(1)+'%');
+ node('p',info,r.used?'银河已采用':r.reason,r.used?'ok':'');
+ if(r.issues.length)node('p',info,r.issues.join(' · '),'warn');
+ if(r.gaps.length)node('p',info,r.gaps.join('，'),'warn');
+ if(r.pending.length)node('p',info,'待整理 '+r.pending.join('、'));
+ const pics=node('div',a,null,'pics');
+ const svg=(tag,box,attrs)=>{const el=document.createElementNS('http://www.w3.org/2000/svg',tag);for(const k in attrs)el.setAttribute(k,attrs[k]);box.append(el);return el};
+ ['原图','旧笔段','原图与笔段','标准体对照'].forEach((name,i)=>{
+   const fig=node('figure',pics),w=r.width,h=r.height,view=svg('svg',fig,{viewBox:[-4,-4,w+8,h+8].join(' '),fill:'none','stroke-linecap':'round','stroke-linejoin':'round'});
+   if(i===0||i===2)svg('image',view,{href:'data:image/png;base64,'+r.png,width:w,height:h,opacity:i?.32:1});
+   if(i)r.strokes.forEach((s,j)=>{
+     for(const line of s.lines){
+       svg('polyline',view,{points:line.join(' '),stroke:i===3?'#126b99':palette[j%6],'stroke-width':i===1?1.8:1.05});
+       if(line.every(p=>String(p)===String(line[0])))svg('circle',view,{cx:line[0][0],cy:line[0][1],r:1.6,fill:'#191b19'});
+     }
+     if(i===3&&s.fit)svg('polyline',view,{points:s.fit.join(' '),stroke:'#c22b20','stroke-width':1,'stroke-dasharray':'1.8 1.4'});
+   });
+   if(i===3&&!r.strokes.some(s=>s.fit)){view.replaceChildren();name='暂无标准体'}
+   node('figcaption',fig,name);
+ });
+}
+function more(){result.slice(count,count+24).forEach(draw);count+=24;$('#more').hidden=count>=result.length}
+function filter(){
+ const q=$('#query').value.trim().toUpperCase();
+ result=data.filter(r=>modes[mode](r)&&[r.char,r.word,r.glyph,...r.issues,...r.gaps,...r.strokes.map(s=>s.sid)].join(' ').includes(q));
+ if(mode==='标准体偏差大')result.sort((a,b)=>Math.max(...b.strokes.map(s=>s.gap||0))-Math.max(...a.strokes.map(s=>s.gap||0)));
+ $('#num').textContent=result.length+' 字';$('#list').replaceChildren();count=0;
+ document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-pressed',String(b.textContent===mode)));
+ more();
+}
+for(const m in modes){const b=node('button',$('nav'),m);b.onclick=()=>{mode=m;filter()}}
+$('#query').oninput=filter;$('#more').onclick=more;filter();
+</script>
+</html>

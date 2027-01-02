@@ -1,7 +1,7 @@
 /* 汉字银河 · 校字：觉得哪个字拆得不对，在这里改。换构件、点笔画换颜色、写句话，寄给整理的人。
    另有「帮忙看看」：一个字一个字地问「这样拆，对吗」，点一下就寄出一票。
 
-   Mend({ panel, bar, info, find, svg, groups, built, count, onOpen, onShow, onAsk })
+   Mend({ panel, bar, info, find, svg, study, built, count, onOpen, onShow, onAsk })
      panel、bar   放面板、放问答条的元素
      groups       构件分类表（数据里的 table），打不出来的构件从这里挑
      onOpen(开着吗)  面板开合时，页面给它让地方；onShow(i)  「帮忙看看」要看第 i 个字；onAsk(开着吗)
@@ -23,7 +23,7 @@
     try { return await fetch(BASE + path, body ? { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body), signal: c.signal } : { signal: c.signal }); } finally { clearTimeout(t); }
   }
 
-  function Mend({ panel, bar, info, find, svg, groups, built, count, onOpen, onShow, onAsk }) {
+  function Mend({ panel, bar, info, find, svg, study, built, count, onOpen, onShow, onAsk }) {
     let i = null, parts = [], own = [], was = null, solid = false, queue = store('寄件') || [], going = Promise.resolve();
     const me = store('编号') || code(); store('编号', me);
     const seen = new Set(store('看过') || []), full = l => (l[0] === '*' ? l.slice(1) || '其余的笔画' : l);
@@ -106,8 +106,8 @@
         const f = el('input'), g = el('div', 'grid'); f.placeholder = '打一个字，或在下面挑'; f.maxLength = 8; f.setAttribute('aria-label', '加哪个构件');
         const take = () => { const v = f.value.trim(); if (!v) return; const r = find(v); if (r.list.length) add(r.list[0], info(r.list[0]).label); else if (/^\p{Script=Han}$/u.test(v)) add(null, v); else return; f.value = ''; };
         f.addEventListener('keydown', e => { if (e.isComposing || e.keyCode === 229) return; if (e.key === 'Enter') take(); if (e.key !== 'Escape') e.stopPropagation(); }); f.addEventListener('compositionend', () => setTimeout(take, 0));
-        const often = []; for (let k = 0; k < count; k++) if (info(k).kids.length && info(k).used > 24) often.push(k); often.sort((a, b) => info(b).used - info(a).used);
-        for (const [t, l] of [['常见的合体构件', often.slice(0, 48)], ...groups]) { g.append(el('h3', '', t)); const box = el('div', 'set'); for (const k of l) { const b = el('button'); b.title = info(k).label; b.setAttribute('aria-label', info(k).label); b.append(svg(k)); b.addEventListener('click', () => add(k, info(k).label)); box.append(b); } g.append(box); }
+        const often = []; for (let k = 0; k < count; k++) if (study.deps.has(k) && info(k).kids.length && info(k).used > 24) often.push(k); often.sort((a, b) => info(b).used - info(a).used);
+        for (const [t, l] of [['常见的合体构件', often.slice(0, 48)], ...study.groups]) { g.append(el('h3', '', t)); const box = el('div', 'set'); for (const k of l) { const b = el('button'); b.title = info(k).label; b.setAttribute('aria-label', info(k).label); b.append(svg(k)); b.addEventListener('click', () => add(k, info(k).label)); box.append(b); } g.append(box); }
         pick.append(f, g); list = f;
       }
       if (window.innerWidth > 760) list.focus();
@@ -141,7 +141,7 @@
     let asking = false, now = null, done = 0, deck = [], timer = 0;
     const line = el('span'), yes = el('button', '', '对'), no = el('button', '', '不对'), skip = el('button', '', '说不准'), stop = el('button', 'x', '×'); stop.setAttribute('aria-label', '不看了'); bar.append(line, yes, no, skip, stop);
     function deal() {
-      const l = []; for (let k = 0; k < count; k++) { const c = info(k); if (!c.kids.length || c.from === 1 || !c.rank || seen.has(c.label)) continue; const gap = c.kids.some(p => typeof p === 'string'); l.push([c.fit + (gap ? 6 : 0) + (c.kids.length > 2 ? 3 : 0) + Math.random() * 9, k]); }
+      const l = []; for (let k = 0; k < count; k++) { const c = info(k); if (!study.set.has(k) || !c.kids.length || c.from === 1 || !c.rank || seen.has(c.label)) continue; const gap = c.kids.some(p => typeof p === 'string'); l.push([c.fit + (gap ? 6 : 0) + (c.kids.length > 2 ? 3 : 0) + Math.random() * 9, k]); }
       return l.sort((a, b) => b[0] - a[0]).slice(0, 60).map(q => q[1]);
     }
     function next(wait) { clearTimeout(timer); timer = setTimeout(() => { if (!asking) return; shut(); if (!deck.length) deck = deal(); now = deck.shift(); if (now === undefined) { quiz(false); return; } line.textContent = done ? `已经看了 ${done} 个。这样拆，对吗？` : '这样拆，对吗？'; onShow(now); }, wait || 0); }

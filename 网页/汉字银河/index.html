@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#05070c">
 <title>汉字银河</title>
-<meta name="description" content="《说文解字》近万个小篆排成一条银河。点一个字，看它一层层拆成最基本的构件；写下名字，看名字由什么构成；拆得不对，还可以告诉我们。">
+<meta name="description" content="从经典入门 24 字到项目全库，按学习范围看小篆、拆字、合字和校字。">
 <link rel="stylesheet" href="字体.css">
 <link rel="stylesheet" href="页面.css">
 </head>
@@ -15,6 +15,11 @@
 
 <header id="top">
   <h1>汉字银河</h1>
+  <label id="levelBox"><select id="level" aria-label="学习范围">
+    <option value="0">经典入门 · 24 字</option><option value="1">说文常用 · 500 字</option>
+    <option value="2">常用扩展 · 2,500 字</option><option value="3">项目全库 · 13,773 字</option>
+  </select></label>
+  <button id="browse">字表</button>
   <button id="parts" aria-pressed="false">构件</button>
   <button id="merge" aria-pressed="false">合字</button>
   <div class="search" id="search">
@@ -30,11 +35,31 @@
   <button id="close" title="回到银河（Esc）" aria-label="回到银河"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button>
 </div>
 
-<div id="word" aria-live="polite"><b></b><p></p></div>
+<div id="word" aria-live="polite"><b></b><p></p><button id="original" hidden>《说文》原文</button></div>
+<dialog id="entry" aria-labelledby="entryTitle">
+  <header><h2 id="entryTitle"></h2><button aria-label="关闭原文">×</button></header>
+  <p></p><small></small>
+</dialog>
 <div id="kin"></div>
 <p id="hint">点一颗星，或<button id="ask">写下你的名字</button></p>
 <p id="note" aria-live="polite"></p>
-<p id="count"></p>
+<div id="practice">
+  <div class="actions">
+    <button id="freePlay">自由合字</button><button id="chooseWord">搜字练习</button>
+    <button id="drawOne">随机出题</button><button id="randomRead">随机拆字</button>
+  </div>
+  <div id="count" title="当前范围内已成功合成的不同字数。重复练习只算一次。"></div>
+  <div id="exercise" aria-live="polite"></div>
+  <div id="choices"></div>
+</div>
+<div id="readTools"><button id="again">随机拆字</button><button id="batch">随机拆三字</button><button id="tryWord">合这个字</button></div>
+<dialog id="picker" aria-labelledby="pickHeading">
+  <header><h2 id="pickHeading">本层字表</h2><button id="dismiss" aria-label="关闭选择">×</button></header>
+  <div class="pickSearch"><input type="search" id="pickQ" placeholder="输入简体或繁体字" aria-label="查找练习字" autocomplete="off">
+    <select id="pickFilter" aria-label="筛选字表"><option value="all">本层全部</option><option value="split">可拆字</option><option value="merge">可合字</option><option value="new">还没合过</option><option value="made">今人补拼</option><option value="raw">原图待核</option></select></div>
+  <div id="pickHelp"></div><div id="pickList"></div>
+  <footer><button id="prevWords">上一页</button><span id="pickPage"></span><button id="nextWords">下一页</button></footer>
+</dialog>
 <div id="scrub"><span></span><input type="range" min="0" max="1000" value="0"><span></span></div>
 <button id="mendopen">拆得不对？</button>
 <div id="tip" hidden></div>
@@ -47,29 +72,30 @@
 
     <article data-page="这是什么">
       <h2>一条由字组成的银河</h2>
-      <p>天上每一颗星都是一个小篆。小篆是两千两百多年前，秦朝统一文字时定下的写法。三百多年后，东汉的许慎把能收集到的字编成《说文解字》，一个一个讲它们是怎么造出来的。这里的 <b data-n="字"></b> 颗星，大多从那本书里来。</p>
+      <p>天上每一颗星都是一个小篆。小篆是两千两百多年前，秦朝统一文字时定下的写法。三百多年后，东汉的许慎把能收集到的字编成《说文解字》，一个一个讲它们是怎么造出来的。当前范围有 <b data-n="本层"></b> 颗星。用左上角的菜单换一层，或打开字表选字。</p>
       <figure data-fig="拆" data-of="湘"></figure>
-      <p>金色的星不能再拆，叫基本构件，只有 <b data-n="构件"></b> 个。别的字都由它们搭成：「湘」拆成水和相，相又拆成木和目。点哪颗星，哪个字就走到面前，一层一层拆给你看。</p>
-      <p>所以认字不必从几千张不相干的图画开始。先认得最常用的一百个构件，就看得懂 <b data-n="认得" data-of="100"></b> 个字是用什么搭成的。</p>
-      <p class="do"><button data-do="name">写下你的名字</button><button data-do="parts">看全部构件</button></p>
+      <p>金色的星表示基本构件。本层的字用到 <b data-n="本层构件"></b> 个表内基本构件。有拆法的字可以逐层展开。例如「湘」拆成水和相，相又拆成木和目。点哪颗星，哪个字就走到面前，一层一层拆给你看。</p>
+      <p>所以认字不必从几千张不相干的图画开始。在本层先认得最常用的 <b data-n="前百"></b> 个构件，就看得懂 <b data-n="认得" data-of="100"></b> 个字是用什么搭成的。</p>
+      <p class="do"><button data-do="name">写下你的名字</button><button data-do="parts">看本层构件</button><button data-page-to="分层字表">看分层字表</button></p>
     </article>
 
     <article data-page="怎么玩">
       <h2>怎么玩</h2>
       <dl>
+        <dt>学习范围</dt><dd>用左上角选择 24、500、2,500 字或全库。字表、找字、构件、合字和随机拆字随之切换。拆字时会保留本层字所需的全部构件。没有拆法的原图可以看字、存图和提意见。</dd>
         <dt>看一个字</dt><dd>点一颗星。拖底下的滑杆，可以把字合上，再慢慢拆开。拆出来的构件也能点，点了就接着看它。</dd>
         <dt>写你的名字</dt><dd>点放大镜，打几个字，它们会并排拆到底，右上角可以存成图片。今天的有些写法《说文》里没有，比如「刘」，页面会换成书里的「<a data-open="刘">鐂</a>」，并告诉你一声。「<a data-open="她">她</a>」「<a data-open="婷">婷</a>」这样的字，书里根本没有，就用女、也、亭的小篆现拼一个，旁边写明是今天拼的。</dd>
         <dt>拉近，拉远</dt><dd>用滚轮、两根手指，或者底下的滑杆。远处只看得见几十个大部首，越往近处走，字越多，也越细。</dd>
         <dt>停在一颗星上</dt><dd>鼠标停在金色的构件上，用到它的字会一起亮起来。停在别的字上，亮起来的是它的构件。</dd>
-        <dt>构件</dt><dd>全部基本构件排成一张表，越亮的用得越多。拖滑杆试试：认得前几个，就能看懂多少字。</dd>
-        <dt>合字</dt><dd>反过来玩。手里先有八个构件，把它们合成字；合出来的字会点亮银河里的一颗星，又能拿去合更大的字。</dd>
+        <dt>构件</dt><dd>本层用到的基本构件排成一张表，越亮的用得越多。拖滑杆试试：认得前几个，就能看懂多少字。</dd>
+        <dt>合字</dt><dd>选「搜字练习」指定目标，或选「随机出题」。想先观察，可以点「随机拆字」，再点「随机拆三字」并排比较。点下面的构件合字，同一个构件可以点多次。也能用「自由合字」随手试拼。「本层已合成」显示已合成字数和本层可练习字数。进度保存在当前浏览器，重复练习只记一次。</dd>
         <dt>音乐</dt><dd>右上角的四根细线，或者按 M。曲子是现场编的，每次都不一样。</dd>
       </dl>
     </article>
 
     <article data-page="星星怎么排">
       <h2>星星怎么排</h2>
-      <p>每颗星待在哪里，都是按四条规矩算出来的。</p>
+      <p>入门层把 24 个字依次排开，方便比较。其余各层沿用原主图的位置，补入的字尽量靠近同部或共用构件的字。下面是原主图的排布方法。</p>
       <h3>沿着河走，看它说的是哪一类事</h3>
       <p>从左下到右上，依次是天地、鸟兽、草木、人、身体、衣食、屋舍、器物，最后是数字、天干地支这些记号。次序照许慎讲造字的一段话：抬头看天，低头看地，看鸟兽身上的花纹和地上长的东西，近处看自己的身体，远处看各种器物。</p>
       <figure data-fig="河"></figure>
@@ -80,32 +106,32 @@
       <figure data-fig="团" data-of="手" data-with="挂推拙扶按探揮打"></figure>
       <p>全部量下来，<b data-n="同侧"></b>% 的字站在朝着自己另一半的那一侧。随便放的话，只会有一半。</p>
       <h3>离团心多远，看它常不常用</h3>
-      <p>常用的、简单的靠里，笔画多的、少见的靠外。最常用的五百个字，平均排在自己那一团从里往外数的前 <b data-n="靠里"></b>%。最冷僻的几个散在河外面，单独亮着。</p>
+      <p>常用的、简单的靠里，笔画多的、少见的靠外。按早期常用表排在前列的字，平均排在自己那一团从里往外数的前 <b data-n="靠里"></b>%。最冷僻的几个散在河外面，单独亮着。</p>
       <h3>所以邻居多半沾亲带故</h3>
-      <p>随便挑一个字，看离它最近的八颗星，平均有 <b data-n="邻居"></b> 颗和它共用构件。要是把所有的字打乱了随便撒，平均只有 <b data-n="乱撒"></b> 颗。</p>
-      <p class="aside">（每个构件归哪一类，是 Claude 照《说文》的解释分的，有些放两处都说得通，比如「肉」。分好以后，位置由规则算出。每颗星另外留了一点参差，免得排成方阵；这点参差是从字的编码算来的，所以重算多少遍，它都还在原处。）</p>
+      <p>在原主图中挑一个字，看离它最近的八颗星，平均有 <b data-n="邻居"></b> 颗和它共用构件。要是把所有的字打乱了随便撒，平均只有 <b data-n="乱撒"></b> 颗。</p>
+      <p class="aside">（每个构件归哪一类，是程序照《说文》的解释分的，有些放两处都说得通，比如「肉」。分好以后，位置由规则算出。每颗星另外留了一点参差，免得排成方阵；这点参差是从字的编码算来的，所以重算多少遍，它都还在原处。）</p>
     </article>
 
     <article data-page="字怎么拆">
       <h2>字怎么拆</h2>
       <p>许慎在每个字底下，都写了一句它是怎么来的。「湘」底下写的是「从水，相聲」：水说明它的意思，相告诉你读音。这里的拆法，就是照着这些话一层一层往下读，读到许慎说「象形」、不能再拆的字为止。</p>
       <p>有些笔画自己不成字，比如「<a data-open="父">父</a>」手里拿的那根杖，「<a data-open="金">金</a>」里的几点金粒。它们不算构件，只在旁边注上画的是什么。</p>
-      <p>会拆的字有 <b data-n="会拆"></b> 个，其中 <b data-n="一层"></b> 个拆一层就到底，<b data-n="两层"></b> 个要拆两层。「薄」看起来平常，却要拆<b data-n="层数" data-of="薄"></b>层。</p>
+      <p>本层能拆的字有 <b data-n="会拆"></b> 个，其中 <b data-n="一层"></b> 个拆一层就到底，<b data-n="两层"></b> 个要拆两层。「薄」看起来平常，却要拆<b data-n="层数" data-of="薄"></b>层。</p>
       <p class="do"><button data-open="薄">拆「薄」给我看</button></p>
       <h3>同一个木，放进不同的字</h3>
       <figure data-fig="框" data-of="木" data-with="相休李集"></figure>
-      <p>「木」站在左边，就压窄；顶在头上，就压扁。样子还是那个样子。所以一个构件只要记住怎么写，再记住它在字里的位置和宽窄，就能拼出整个字。你在这里看到的字，都是这样照着原图拼回去的，拼不像的地方，才顺着原图画。</p>
+      <p>「木」站在左边，就压窄；顶在头上，就压扁。样子还是那个样子。所以一个构件只要记住怎么写，再记住它在字里的位置和宽窄，就能拼出整个字。主图尽量照原图拼回去。今人补拼和只有原图骨架的字，在字表里分别标明。</p>
       <h3>会错在哪里</h3>
       <p>程序会读错。「泬」底下写着「水从孔穴疾出也。从水从穴」。前半句在说水从洞里喷出来，程序却把「从孔」也当成了拆法。这一个已经改正，别的字里可能还有。</p>
       <p>许慎自己也有说错的。他说「<a data-open="爲">爲</a>」是一只母猴，后来出土的甲骨文里，它是一只手牵着大象。这里的拆法跟着许慎走；出土文字和他说的不一样，就写在字旁边的故事里。</p>
       <h3>谁看过</h3>
-      <p>常用的一千七百个字，还有三百八十个读出来不合常例的，Claude 把拆法逐个看过一遍。其余的是程序读出来的，还没有人看过。你要是看到不对的，正好可以帮忙。</p>
+      <p>拆法结合了原文解析和人工订正。程序能检查构件和笔段的对应关系，字理是否讲得通还要逐字核对。你要是看到不对的，正好可以帮忙。</p>
       <p class="do"><button data-page-to="一起校字">怎么帮忙</button></p>
     </article>
 
     <article data-page="一起校字">
       <h2>看见不对的，告诉我们</h2>
-      <p>近万个字，靠一两个人看不过来。看到哪个字拆得不对，点开它，按底下的「拆得不对？」。</p>
+      <p>校字时按当前学习范围选字。看到哪个字拆得不对，点开它，按底下的「拆得不对？」。</p>
       <ol>
         <li>去掉错的构件，加上对的。</li>
         <li>哪一笔的颜色分错了，就点那一笔。</li>
@@ -123,19 +149,34 @@
 
     <article data-page="为什么做">
       <h2>研究小篆的书已经很多了，为什么还要这条银河</h2>
-      <p>近万个小篆怎么拆，中研院二十多年前就整理成了资料库；2026 年，小篆也有了自己的 Unicode 编码。查一个字已经很方便，只是你得先知道要查哪个字。</p>
+      <p>近万个小篆怎么拆，早期的构形资料库已有整理；2026 年，小篆也有了自己的 Unicode 编码。查一个字已经很方便，只是你得先知道要查哪个字。</p>
       <p>这里想让没学过的人也看见：字是怎样从几百个构件一层一层搭起来的。你不用知道要查什么，点一颗星，或者写下自己的名字，就看见了。</p>
       <figure data-fig="比" data-of="東杲杳" data-say="日在树中间，是東|日在树上，是杲：亮|日在树下，是杳：暗"></figure>
-      <p>有些事，要把字放在一起才看得出来。同样是日和木，换个位置就是三个字。光是最常用的一百个构件，反复用，就搭出了 <b data-n="认得" data-of="100"></b> 个字。</p>
+      <p>有些事，要把字放在一起才看得出来。同样是日和木，换个位置就是三个字。本层最常用的 <b data-n="前百"></b> 个构件，反复用，就搭出了 <b data-n="认得" data-of="100"></b> 个字。</p>
       <p>造字的人很少从头画起，多半拿现成的字接着搭。每个字最少要几步才搭得出来，是可以算的，前提是拆法都对。所以每校准一个字，这笔账就更准一点。</p>
+    </article>
+
+    <article data-page="分层字表">
+      <h2>从二十四个字开始</h2>
+      <p>先看「本」和「末」。同样用木和一，横画挪到树梢，字义就变了。每一层都包含前一层，点层名可切换到该层银河。</p>
+      <dl>
+        <dt><button data-level="0" class="link">经典入门</button></dt><dd>24 字。先看人、女、山、火等 12 个部件，再看本、末、松、桂等 12 个组合。</dd>
+        <dt><button data-level="1" class="link">说文常用</button></dt><dd>500 字。按现代汉语字频补入 476 字。每个字都能在《说文解字》原文中找到字头，打开单字，点「《说文》原文」可查首条说解和出处。</dd>
+        <dt><button data-level="2" class="link">常用扩展</button></dt><dd>2,500 字。其中 1,981 字有同名字头，519 字未匹配，后者包括「你、她」等 243 个今人补拼字。</dd>
+        <dt><button data-level="3" class="link">项目全库</button></dt><dd>候选 13,773 字。收录原图库中标为「說文」的字，再补入银河主图、今人补拼和前面各层尚未收录的字。每字只计一次。</dd>
+      </dl>
+      <h3>为什么几个数字不同？</h3>
+      <p>原主图有 <b data-n="字"></b> 字。全库另收 574 个补拼字及 3,371 个从原图骨架补入的字。缺少拆法的字标为待核，不作为合字题。</p>
+      <p>原图库按旧文件标签分为两组，分别有 13,090 张和 1,029 张。两组有 7 个字相同，合起来是 14,112 个不同的字。原图标签不能代替原文字头核对。</p>
     </article>
 
     <article data-page="来历">
       <h2>用了谁的东西</h2>
       <dl>
         <dt>字和解释</dt><dd>《说文解字》，东汉许慎著，用的是北宋徐铉校订的本子。电子文本取自维基文库（<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans" target="_blank" rel="noopener">CC BY-SA 4.0</a>）。</dd>
-        <dt>字形</dt><dd>照《说文》的小篆原图描出笔画，再把同一个构件在各个字里的样子归纳成标准写法，按位置和宽窄放回每个字；跟原图对不上的，用那个字自己的笔画理顺了画。粗细是统一的。原图大多跟中研院「小學堂」公布的字形图一致（CC0）。</dd>
-        <dt>故事</dt><dd><b data-n="故事"></b> 条，Claude 依据《说文》和通行的古文字解释写的，还没有请专家看过。甲骨文、金文和许慎说法不同的地方，都写明了。</dd>
+        <dt>字形</dt><dd>照《说文》的小篆原图描出笔画，再把同一个构件在各个字里的样子归纳成标准写法，按位置和宽窄放回每个字；跟原图对不上的，用那个字自己的笔画理顺了画。粗细是统一的。旧项目抽查了 44 张标为「說文」的图，其中 40 张与「小學堂」公布的图相符。两批原图的完整采集记录仍待核实。</dd>
+        <dt>故事</dt><dd>本层 <b data-n="故事"></b> 条，程序依据《说文》和通行的古文字解释写的，还没有请专家看过。甲骨文、金文和许慎说法不同的地方，都写明了。</dd>
+        <dt>现代字频</dt><dd>北京语言大学 BCC 多领域语料单字频序，用于分层选字。字频反映现代写法的使用情况。</dd>
         <dt>简体和繁体</dt><dd>对照表取自 OpenCC（Apache-2.0）。</dd>
         <dt>页面字体</dt><dd>思源宋体（SIL OFL 1.1），少见的字用 Jigmo 字雲（CC0）补上。</dd>
         <dt>音乐</dt><dd>程序现场合成，没有用录音。</dd>
@@ -150,6 +191,8 @@
 <script src="设置.js"></script>
 <script src="几何.js"></script>
 <script src="数据.js"></script>
+<script src="分层数据.js"></script>
+<script src="学习.js"></script>
 <script src="银河.js"></script>
 <script src="星空.js"></script>
 <script src="拆字.js"></script>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>小篆字库模块化架构</title>
-<meta name="claude:search" content="小篆字库按模块重组的架构总览。页首可以选一个小篆字、选中它的一个部件，拖动锚点和横纵拉伸的滑块，看部件写法怎样放进字里。下面依次是九个模块的数据流、现有初稿的数字、部件与写法两级、分工和协作规则，以及待团队决定的事。白底墨字配朱红，像一份带交互插图的设计说明书。">
+<meta name="description" content="小篆字库按模块重组的架构总览。页首可以选一个小篆字、选中它的一个部件，拖动锚点和横纵拉伸的滑块，看部件写法怎样放进字里。下面依次是九个模块的数据流、现有初稿的数字、部件与写法两级、分工和协作规则，以及待团队决定的事。白底墨字配朱红，像一份带交互插图的设计说明书。">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#141210);--panel:light-dark(#f4f1ec,#1e1b18);--ink:light-dark(#1a1714,#ece6dc);--muted:light-dark(#6d665d,#a59d91);--line:light-dark(#e3ddd3,#35302a);--zhu:light-dark(#c8371e,#ef6a4f);--qing:light-dark(#2a5d8f,#78a9dc);--huang:light-dark(#a9740a,#e0ad48);--lv:light-dark(#2e7d5b,#6cc39b)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -137,7 +137,7 @@ code{font-size:.92em;overflow-wrap:anywhere}
     <h2>部件分两级：同一个部件可以有几种固定写法</h2>
     <p>跑批发现，同一部件在不同位置常有固定的不同写法。所以部件库里，一个部件下面挂几种写法，拆字引用的是写法。程序已经找出一部分，例如：</p>
     <div class="forms" id="forms"></div>
-    <p class="small" style="margin-top:14px"><b>已定：基本单元先以《说文》的部件为准。</b>《说文》里不再分的部件就是基本单元，单笔的一、丨、丿、丶等只要《说文》点名，也算部件：本、末、朱都是木加一个「一」。初稿据此推定了 124 个基本单元、836 个合成部件，91 个未定。部件也可以由别的部件组成：松记作木 + 公，公自己的拆字再记八 + 厶。生成分析时程序一层层展开，得到每个字拆到底的层级树；某个部件还没有自己的拆字时，暂按《说文》展开。</p>
+    <p class="small" style="margin-top:14px"><b>已定：基本单元先以《说文》的部件为准。</b>按程序初分，124 个基本单元候选中，90 个标为象形，5 个只读到自身，29 个构形未解析。后两组需要优先复核。示例中，单笔的一、丨、丿、丶等只要《说文》点名，也算部件：本、末、朱都是木加一个「一」。初稿据此推定了 124 个基本单元、836 个合成部件，91 个未定。部件也可以由别的部件组成：松记作木 + 公，公自己的拆字再记八 + 厶。生成分析时程序一层层展开，得到每个字拆到底的层级树；某个部件还没有自己的拆字时，暂按《说文》展开。</p>
   </div>
 </section>
 

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>小篆标注台</title>
-<meta name="claude:search" content="小篆字库的本地标注工具。学生在原图上拖动、缩放部件框，把一个小篆字拼成若干部件写法的组合，并整理部件库里每个部件的标准写法。白底墨字、朱红强调，左边字表、中间画布、右边部件与记录。也叫拆字台、部件标注器。">
+<meta name="description" content="小篆字库的本地标注工具。学生在原图上拖动、缩放部件框，把一个小篆字拼成若干部件写法的组合，并整理部件库里每个部件的标准写法。白底墨字、朱红强调，左边字表、中间画布、右边部件与记录。也叫拆字台、部件标注器。">
 <link rel="stylesheet" href="/static/style.css">
 </head>
 <body>
@@ -30,6 +30,14 @@
         <option value="rank">按常用字频序</option>
         <option value="dev">偏差从大到小</option>
         <option value="cover">覆盖从小到大</option>
+      </select>
+      <select id="fRef" aria-label="旧笔段筛选">
+        <option value="">不限笔段来源</option>
+        <option value="all">有旧笔段参考</option>
+        <option value="人工拆笔">人工拆笔</option>
+        <option value="清理笔段">清理笔段</option>
+        <option value="check">笔段待核</option>
+        <option value="gap">标准笔画偏差大</option>
       </select>
       <label class="check"><input type="checkbox" id="fHas" checked> 只看有拆字记录的</label>
       <label class="check"><input type="checkbox" id="f500"> 只看常用 500 字</label>
@@ -57,6 +65,16 @@
         <label class="toggle"><input type="checkbox" id="showBox" checked><span>框</span></label>
       </div>
     </div>
+    <section id="refPanel" hidden aria-label="旧笔段参考">
+      <div class="row"><label class="check"><input type="checkbox" id="showRef"> 旧笔段</label>
+        <label class="check" id="fitLabel"><input type="checkbox" id="showFit"> 标准笔画虚线</label>
+        <span id="refInfo" class="small"></span></div>
+      <div id="refDetails" hidden>
+        <div class="small muted">选右侧部件，再点笔号多选。颜色区分笔段，框的位置可撤销，保存后才写入拆字。</div>
+        <div class="row" id="refButtons"></div>
+        <div class="row"><button id="useRef">按所选笔段放框</button><button id="clearRef">清除选择</button></div>
+      </div>
+    </section>
     <div class="canvasWrap"><svg id="canvas" xmlns="http://www.w3.org/2000/svg" aria-label="编辑画布"></svg></div>
     <p class="hint">
       点框选中部件，拖框移动，拖角或边改大小（<kbd>Shift</kbd> 保持比例）。

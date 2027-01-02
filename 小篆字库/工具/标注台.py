@@ -35,6 +35,11 @@ class State:
     def __init__(self):
         self.lock = threading.Lock()
         self.catalog = X.load_catalog()
+        refs = X.ROOT / '2-字形/笔段核对.json'
+        self.refs = X.load_json(refs) if refs.is_file() else {}
+        self.flags = {g: [r['source'], bool(r['issues']),
+                          any(s.get('gap', 0) > 5 for s in r['strokes'])]
+                      for g, r in self.refs.items()}
         self.shuowen = X.load_shuowen()
         self.skel_raw = {}
         import gzip
@@ -161,7 +166,7 @@ class Handler(BaseHTTPRequestHandler):
         if path == '/api/init':
             cat = [[r['glyph'], r['char'], r['source'], r['bu'], int(r['width']), int(r['height']), r['rank500']]
                    for r in S.catalog.values()]
-            return self.send(200, {'catalog': cat, 'meta': S.chai_meta, 'components': S.components,
+            return self.send(200, {'catalog': cat, 'refs': S.flags, 'meta': S.chai_meta, 'components': S.components,
                                    'usage': {k: len(v) for k, v in S.usage.items()},
                                    'statuses': X.STATUS, 'statusZh': X.STATUS_ZH, 'roles': X.ROLES,
                                    'kinds': X.KINDS})
@@ -172,7 +177,7 @@ class Handler(BaseHTTPRequestHandler):
             p = X.chai_path(g)
             chai = X.load_json(p) if p.exists() else None
             return self.send(200, {'chai': chai, 'draft': None if chai else draft_from_shuowen(g),
-                                   'skeleton': S.skel(g), 'shuowen': S.shuowen.get(S.catalog[g]['char'], [])})
+                                   'reference': S.refs.get(g), 'skeleton': S.skel(g), 'shuowen': S.shuowen.get(S.catalog[g]['char'], [])})
         if path == '/api/fits':
             return self.send(200, S.fits)
         if path == '/api/usage':

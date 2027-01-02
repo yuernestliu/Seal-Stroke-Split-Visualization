@@ -1,0 +1,120 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>小篆字库 · 部件与拆字</title>
+<style>
+:root{--ink:#23261f;--red:#a62f1e;--sea:#175e59;--line:#d9d4c6;--sub:#625f55;--light:#f6f4ed;--paper:#fffef9;--song:"Songti SC","STSong","Noto Serif CJK SC",serif}
+*{box-sizing:border-box}body{margin:auto;max-width:1190px;padding:26px 36px;background:var(--light);font:15px/1.72 "PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink)}button,input,select{cursor:pointer;color:inherit;font:inherit;background:none;border:1px solid var(--line);padding:7px 13px;border-radius:4px}button:hover,button[aria-pressed=true],a:hover{background:#f6e7db;color:var(--red);border-color:var(--red)}button:focus-visible,a:focus-visible{outline:2px solid var(--sea)}a{color:var(--red);text-decoration:none}header,nav,.bar,.title,.steps,footer{display:flex;align-items:center;gap:18px}header{padding:0 0 21px}h1,h2,h3,p{margin:0}h1,h2,h3,.song{font-family:var(--song)}h1{font-size:31px;line-height:1.3;letter-spacing:.14em}h2{font-size:clamp(24px,3vw,36px);letter-spacing:.04em;line-height:1.4}h3{font-size:21px}header span{border-left:1px solid var(--line);padding-left:18px;color:var(--sub);letter-spacing:.2em}header a,footer a,.right{margin-left:auto}.stamp{border:2px solid var(--red);border-radius:4px;color:var(--red);font:bold 26px/1 var(--song);padding:5px;box-shadow:inset 0 0 0 2px var(--light),inset 0 0 0 3px var(--red)}nav{border-block:1px solid #898578;gap:0}nav a{flex:1;text-align:center;color:inherit;font-size:17px;padding:12px 0;box-shadow:inset 0 -3px transparent}nav b{font:italic 20px Georgia;margin-right:12px}nav a[aria-current]{color:var(--red);box-shadow:inset 0 -3px var(--red);font-weight:bold}nav small{margin-left:10px}small,.sub,footer{font-size:13px;color:var(--sub)}.title{align-items:end;justify-content:space-between;margin:26px 0 18px}.title p{margin-top:5px;color:var(--sub)}.spread{display:grid;grid-template-columns:1.23fr 1fr;gap:36px}.rack h3{display:flex;align-items:center;justify-content:space-between;margin:0 0 10px}.tiles{display:grid;grid-template-columns:repeat(6,1fr);gap:7px;margin-bottom:19px}.tiles button{display:grid;place-items:center;background:var(--paper);padding:10px 0 4px;border-radius:2px;gap:6px}.tiles button:hover,.tiles button[aria-pressed=true]{border-color:var(--red);background:#fff2e5;box-shadow:inset 0 0 0 1px var(--red)}.tiles img{height:49px;width:75%;object-fit:contain;mix-blend-mode:multiply}.panel{align-self:start;background:var(--paper);padding:18px 26px;border-block:3px solid var(--red);border-bottom-width:1px}.panel h2{font-size:39px}.panel .bar{gap:12px}.bar button{padding:4px 10px}.figs{display:flex;gap:14px;margin:15px 0}.figs figure{margin:0;text-align:center;flex:1}.box{height:176px;display:grid;place-items:center;background:linear-gradient(#dfd8c9,#dfd8c9) center/1px 100% no-repeat,linear-gradient(#dfd8c9,#dfd8c9) center/100% 1px no-repeat,#f8f6ee;border:1px solid #e6e0d2}.box>*{width:80%;height:145px;object-fit:contain;mix-blend-mode:multiply}figcaption{font-size:13px;color:var(--sub);margin-top:5px}.label{color:var(--red);font-weight:bold}.teal{color:var(--sea)}blockquote{margin:12px 0;padding:12px 0;border-block:1px solid var(--line);font:18px/1.6 var(--song)}.steps{margin-top:10px}.steps a{margin-left:auto}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-bottom:16px}.stats button{background:var(--paper);text-align:left;padding:15px 18px;border:none;border-radius:0}.stats button:hover,.stats button[aria-pressed=true]{box-shadow:inset 0 -3px var(--red)}.stats b{font:32px Georgia;display:block;color:var(--red)}.stats small{display:block}details{padding:12px 0;border-bottom:1px solid var(--line)}summary{cursor:pointer;font-weight:bold}details p{margin-top:8px;max-width:900px}.filters{display:flex;gap:10px;margin:20px 0 12px;flex-wrap:wrap}.filters>*{background:var(--paper)}input{flex:1;min-width:155px;cursor:text}select{max-width:100%}.wrap{overflow:auto}table{border-collapse:collapse;width:100%;text-align:left;white-space:nowrap}td,th{padding:7px 12px;border-bottom:1px solid var(--line)}th{font-weight:400;font-size:13px;background:#eae7dc}td button{font:bold 21px var(--song);padding:2px 10px;background:var(--paper)}tbody tr:hover{background:var(--paper)}.pages{display:flex;align-items:center;justify-content:flex-end;gap:12px;margin-top:15px}button:disabled{opacity:.4;cursor:default}footer{margin-top:28px;padding:16px 0;border-top:1px solid #a69f91}dialog{width:min(510px,95vw);color:inherit;background:var(--paper);border:none;border-top:4px solid var(--red);padding:24px}dialog::backdrop{background:#24251e77}dialog p{margin:12px 0;overflow-wrap:anywhere}dialog b{color:var(--sea)}[hidden]{display:none!important}
+@media(max-width:830px){body{padding:18px}.spread{grid-template-columns:1fr;gap:4px}.title,.steps,footer{flex-wrap:wrap;gap:6px}.stats{grid-template-columns:repeat(2,1fr)}nav small,header span{display:none}.tiles button{padding:6px 0;gap:2px}.tiles img{height:37px}.panel{padding:14px}.box{height:145px}.box>*{height:115px}nav a{font-size:14px}nav b{font-size:14px;margin-right:4px}header{gap:10px}h1{font-size:24px}.bar{flex-wrap:wrap;gap:8px}.stats button{padding:10px}.stats b{font-size:26px}.tiles{gap:4px}.title p{font-size:14px}.rack h3{font-size:18px}.filters select{flex:1}footer a{margin:0}}
+@media(max-width:610px){nav{display:grid;grid-template-columns:1fr 1fr}nav small{display:inline;font-size:11px;margin-left:4px}nav a{padding:7px 0}nav b{font-size:12px}}
+.seal{display:inline-block;vertical-align:middle;width:38px;height:38px;object-fit:contain;mix-blend-mode:multiply}
+#facts .seal{display:block;width:112px;height:112px;margin:8px auto}
+td:first-child button{display:flex;align-items:center;gap:10px;min-width:95px}td:first-child button>*{pointer-events:none}
+</style>
+<header><div class="stamp">篆</div><h1>小篆字库</h1><span>部件与拆字</span><a href="说明.md">统计说明 ↗</a></header>
+<nav><a href="#start"><b>01</b>经典入门<small>24 字</small></a><a href="#common"><b>02</b>说文常用<small>500 字</small></a><a href="#expand"><b>03</b>常用扩展<small>2,500 字</small></a><a href="#all"><b>04</b>项目全库<small>13,773 字</small></a></nav>
+<main>
+<section id="start"><div class="title"><div><h2>从「本」和「末」看部件的位置</h2><p>同样是木和一，横画移到树梢，字就从「本」变成了「末」。点选下方例字，比较原图和标准写法。</p></div><a href="01-经典24字.csv" download>下载 24 字 ↓</a></div>
+<div class="spread"><div class="rack"><h3>先看单个部件<small>4-部件 · 看写法</small></h3><div class="tiles" id="single"></div><h3>再看两件拼合<small>5-拆字 · 看位置与比例</small></h3><div class="tiles" id="pairs"></div></div>
+<article class="panel" id="example" aria-live="polite"></article></div>
+<details><summary>为什么这 12 个入门部件里，有些还能再拆？</summary><p>入门字按熟悉程度和对照效果挑选。「木」常用来拼字，《说文》又有「从屮」的分析，所以部件库中暂列合成。看完 24 字，可以到全库查阅里筛选「基本候选」，比较「山」「十」「水」的不同依据。</p></details>
+</section>
+<section id="lookup" hidden>
+<div id="common" hidden><div class="title"><div><h2>在《说文》里读今天常用的字</h2><p>保留 24 个经典字，再按现代字频补入 476 字。每字都有同名字头和 S 类原图。点字看原文和出处。</p></div><a href="02-说文常用500字.csv" download>下载 500 字 ↓</a></div>
+<div class="stats"><button data-key="common"><b>500</b>本层合计<small>全部可查原文</small></button><button data-key="added"><b>476</b>本层新增<small>按现代字频选入</small></button><button data-key="draft"><b>112</b>已有拆字<small>76 字写法配齐</small></button><button data-key="queue"><b>36</b>优先复核<small>32 字含推定，4 字缺写法</small></button></div>
+<p class="sub">字表按层次排列。字频来自现代字，繁简对应不能说明古今词义相同。　<a href="首批拆字复核.csv" download>复核表 ↓</a></p></div>
+<div id="expand" hidden><div class="title"><div><h2>再添 2,000 个现代常用字</h2><p>包括前 500 字。点字查看原图、展示字形或补拼结构。现代字有多个对应字时，标注待核。</p></div><a href="03-常用扩展2500字.csv" download>下载 2,500 字 ↓</a></div>
+<div class="stats"><button data-key="expand"><b>2,500</b>本层合计<small>514 字已有拆字</small></button><button data-key="hasHead"><b>1,981</b>匹配《说文》<small>按所选字头比对</small></button><button data-key="noHead"><b>519</b>未匹配字头<small>包括 243 个补拼字</small></button><button data-key="made3"><b>243</b>今人补拼<small>例如「你、她、嗎」</small></button></div>
+<p class="sub">另有 4 个主图替换字形。下方可单选新增字、替换字、仅有原图的字和简繁多候选。</p></div>
+<div id="all" hidden><div class="title"><div><h2>项目全库候选 · 13,773 字</h2><p>纳入 S 类目录、银河主图、补拼和常用扩展，按字去重。含前面三层，库外资料可另查。</p></div><a href="04-项目全库.csv" download>下载全库 ↓</a></div>
+<div class="stats"><button data-key="all"><b>13,773</b>全库候选<small>9,688 字匹配字头</small></button><button data-key="sky"><b>10,402</b>银河展示与检索<small>9,828 主图及 574 补拼</small></button><button data-key="comp"><b>1,051</b>部件<small>1,127 种写法</small></button><button data-key="split"><b>2,553</b>已有拆字<small>均有同名《说文》字头</small></button></div>
+<details open><summary>14,112 个原图字与全库候选有什么关系？</summary><p>原图库有 13,090 张 S 类图和 1,029 张 X 类图，7 个字各有两图。14,119 张图对应 14,112 个字。S、X 是项目旧标签，原始采集出处尚未完全核实。</p><p>从 13,090 个 S 类字出发，依次补入未收的 57 个主图字、556 个补拼字和 70 个扩展字，共 13,773 字。原图中还有 901 字留作备查。下拉框中标有「对照」的范围可查库外记录。 <a href="原图与字头对照.csv" download>下载跨表对照 ↓</a></p></details>
+<details><summary>为什么只有 124 个基本单元候选？</summary><p>十个部的拆字初稿共引用 1,051 种部件。按首条同名字头初分，836 个还能拆，91 个未匹配，余下 124 个中只有 90 个被解析为象形，5 个只读到自身，29 个未解析。先核「水」，它的写法被 474 个字引用。 <a href="部件初分依据.csv" download>部件清单 ↓</a>　<a href="基本单元复核.csv" download>优先复核 34 个 ↓</a></p></details>
+<details><summary>怎样区分原图、展示主图与今人补拼？</summary><p>原图库中有 9,649 个字对上了同名《说文》字头。主图收 9,828 字，其中 17 个用拼合字形替换原图。另有 574 字供检索和写名字，共有 591 个拼合方案。补拼说明字形的做法，无法据此判断汉字的年代。 <a href="补拼与替换.csv" download>拼合清单 ↓</a></p></details></div>
+<div class="filters"><select aria-label="选择范围" id="scope"></select><select aria-label="拆字状态" id="state"><option value="">全部拆字状态</option><option>已有拆字</option><option>未建档</option><option>已配齐</option><option>含推定</option><option>缺写法</option></select><input type="search" id="query" placeholder="搜字、部件或原图代号" aria-label="搜索"><button id="clear">重置</button></div>
+<div class="bar"><span id="count" class="label" aria-live="polite"></span><small>点字看依据 · ＊ 表示推定余部 · 频序按语料排列</small></div>
+<div class="wrap"><table><thead><tr><th>字</th><th>现代字 / 频序</th><th>图号</th><th>《说文》</th><th>作为部件</th><th>拆字</th><th>展示</th></tr></thead><tbody id="list"></tbody></table></div>
+<div class="pages"><button id="prev">上一页</button><span id="page"></span><button id="next">下一页</button></div>
+</section></main><dialog id="detail"><form method="dialog"><div class="bar"><h2 id="letter"></h2><button class="right">关闭</button></div></form><div id="facts"></div></dialog>
+<footer>内部核对用　·　自动初稿，尚待复核<a href="部件初分依据.csv" download>部件清单 ↓</a><a href="补拼与替换.csv" download>补拼与替换 ↓</a></footer>
+<script>__GEO__</script>
+<script>
+'use strict'
+const data=__DATA__
+const $=s=>document.getElementById(s), keys=Object.keys(data.examples), rows=data.rows
+const byChar=new Map(rows.map(r=>[r.c,r]))
+const esc=x=>String(x??'—').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
+const notes=['单看一横，再看它在「本、末」中标出的位置。','说解提到纵横两个方向，程序只取到「十」本身，值得复核。','比较「什、信」中的人，留意它们实际引用的写法。','再看「姐、妹」，两字左边都改用了偏旁形「女-2」。','留意中间的高峰和两侧的笔势。','观察两侧短笔与中间线条的间隔。','原文既说「从囗一」又说「象形」。程序取出了囗和一，暂列合成。','与「日」并看，比较外轮廓的弯曲方向。','说解有「从屮」。木能继续分析，也能整体放进别的字。','程序未解析出构形。这一项值得先核，它的写法被 474 字引用。','看中间的弯曲轮廓，再核对内部短笔。','接着看「打、扣」，留意手在左边怎样收窄。','看木的下部。横画标出根的位置，再点「末」对照。','横画移到木的上部。对照原图，检查它离树梢有多远。','木表义，公表声。先比左右宽度，再核两边是否对齐。','右边引用组合形「圭-2」，留意两个土之间的空隙。','人和十左右放置。对照单独的「人」，看它变窄了多少。','人和言合在一起。比较上一字「什」，看看右侧留白。','水表义，工表声。看看左右两边的高度差。','同样从水，右边换成青。和「江」比较水旁的位置。','手表义，丁表声。对比原图与拼合图的交接位置。','右边换成口。和「打」比较，看手旁是否要挪动。','左边用了女的偏旁形，右边是且。与单字形「女」对照。','左边和「姐」共用女的偏旁形，右边换成未。']
+function example(i){
+ const c=keys[i],e=data.examples[c],r=byChar.get(c)
+ document.querySelectorAll('.tiles button').forEach(b=>b.setAttribute('aria-pressed',b.title===c))
+ $('example').innerHTML='<div class="bar"><h2>'+c+'</h2><small>'+r.bu+'部　'+r.target+'</small><span class="right sub">'+(i+1)+' / 24</span></div><div class="figs"><figure><div class="box"><img alt="'+c+'的原图" src="data:image/png;base64,'+e.pic+'"></div><figcaption>字库原图</figcaption></figure><figure><div class="box">'+e.svg+'</div><figcaption>'+(i<12?'部件写法':'按记录拼合')+'</figcaption></figure></div><div class="bar"><span class="label">'+e.labels[0]+'</span>'+(i<12?'<small>'+r.kind+' · '+r.why+'</small>':'＋ <span class="label teal">'+e.labels[1]+'</span>')+'</div><blockquote>'+esc(e.text)+'</blockquote><p>'+notes[i]+'</p><div class="steps"><button id="back">← 上一字</button><button id="forward">下一字 →</button><a href="#common">看常用字 ›</a></div>'
+ $('back').onclick=()=>example((i+23)%24);$('forward').onclick=()=>example((i+1)%24)
+}
+keys.forEach((c,i)=>{const b=document.createElement('button');b.title=c;b.innerHTML='<img alt="" src="data:image/png;base64,'+data.examples[c].pic+'">'+c;b.onclick=()=>{example(i);if(innerWidth<=830)$('example').scrollIntoView({block:'nearest'})};$(i<12?'single':'pairs').append(b)})
+example(12)
+const scopes={
+ common:['说文常用',r=>r.level<=2],added:['新增常用',r=>r.level===2],draft:['本层已有拆字',r=>r.level<=2&&r.split],queue:['本层优先复核',r=>r.level<=2&&['含推定','缺写法'].includes(r.state)],
+ expand:['常用扩展',r=>r.rank],more:['本层新增',r=>r.level===3],hasHead:['匹配字头',r=>r.rank&&r.bu],noHead:['未匹配字头',r=>r.rank&&!r.bu],made3:['今人补拼',r=>r.rank&&r.display==='补拼'],rep3:['主图替换',r=>r.rank&&r.display==='主图替换'],photo3:['仅有原图',r=>r.rank&&!r.display],amb:['多候选待核',r=>r.how==='多候选待核'],
+ all:['项目全库',r=>r.level],sky:['银河主图与补拼',r=>r.display],new4:['本层新增',r=>r.level===4],raw4:['只在原图库',r=>r.level&&!r.display],sw4:['全库匹配字头',r=>r.level&&r.bu],
+ comp:['全部部件',r=>r.kind],basic:['基本候选',r=>r.kind==='基本候选'],pic:['解析为象形',r=>r.why==='象形'],self:['仅自身',r=>r.why==='仅自身'],review:['未解析待核',r=>r.why==='未解析'],compound:['合成部件',r=>r.kind==='合成'],unknown:['类别未定',r=>r.kind==='未定'],split:['已有拆字',r=>r.split],main:['展示主图',r=>r.display?.startsWith('主图')],made:['补拼字',r=>r.display==='补拼'],fix:['主图替换',r=>r.display==='主图替换'],built:['全部拼合方案',r=>r.ids],
+ image:['对照 · 所有原图字',r=>r.g],outside:['对照 · 库外原图字',r=>r.g&&!r.level],sw:['对照 · 说文字头',r=>r.bu],both:['对照 · 原图同名字头',r=>r.g&&r.bu],missing:['对照 · 字头无同名图',r=>r.bu&&!r.g],union:['对照 · 各表并集',()=>true]
+}
+let hits=[],page=0,mode='start'
+const size=24,fmt=n=>n.toLocaleString('en-US')
+function seal(c){
+ if(data.photos[c])return '<img class="seal" alt="" src="data:image/png;base64,'+data.photos[c]+'">'
+ if(!data.glyphs[c])return ''
+ const g=Geo.glyph(data.glyphs[c],null,true).segs
+ let path=''
+ for(let j=0;j<g.length;j+=8){
+ if(g[j+4]===0)path+='M'+g[j].toFixed(4)+' '+g[j+1].toFixed(4)
+ path+='L'+g[j+2].toFixed(4)+' '+g[j+3].toFixed(4)
+ }
+ return '<svg aria-hidden="true" class="seal" viewBox="-.56 -.56 1.12 1.12"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width=".045" fill="none" d="'+path+'"/></svg>'
+}
+function show(c){
+ const r=byChar.get(c),u=data.used[c]||''
+ $('letter').textContent=c+'　U+'+c.codePointAt(0).toString(16).toUpperCase()
+ const fields=[['入选',r.level?'第 '+r.level+' 层起 · '+r.origin:'仅作对照'],['现代字',r.modern?r.modern+' · 频序 '+r.rank+' · '+r.how:'不在本次常用表内'],['同名原图',r.g||'无'],['展示',r.display?(r.display+' '+(r.ids||'')):'暂无展示字形'],['《说文》',r.ref||'未找到同名字头，异体等另核']]
+ if(r.text)fields.push(['首条说解',r.text])
+ fields.push(['部件',r.kind?r.kind+' · '+r.why+' · '+r.forms:'没有独立部件记录'],['拆字',r.split?r.split+' · '+r.state+' · '+r.review+' · '+r.parts:'未建档'])
+ if(u)fields.push(['引用它的 '+r.uses+' 个字',u])
+ $('facts').innerHTML=seal(c)+fields.map(([k,v])=>'<p><b>'+k+'</b>　'+esc(v)+'</p>').join('')
+ $('detail').showModal()
+}
+function draw(){
+ $('count').textContent=fmt(hits.length)+' 字'
+ $('list').innerHTML=hits.slice(page*size,(page+1)*size).map(r=>'<tr><td><button>'+seal(r.c)+esc(r.c)+'</button></td><td>'+(r.modern?esc(r.modern)+' / '+r.rank+(r.how.endsWith('待核')?' 待核':''):'—')+'</td><td>'+esc(r.g)+'</td><td>'+(r.bu?esc(r.bu)+'部':'—')+'</td><td>'+esc(r.kind)+(r.kind?' · '+r.uses+' 字':'')+'</td><td title="'+esc(r.parts||'')+'">'+esc(r.state||'未建档')+'</td><td>'+esc(r.display)+'</td></tr>').join('')||'<tr><td colspan="7">没有匹配项，试试重置筛选。</td></tr>'
+ $('page').textContent=(hits.length?page+1:0)+' / '+Math.ceil(hits.length/size)
+ $('prev').disabled=!page;$('next').disabled=(page+1)*size>=hits.length
+}
+$('list').onclick=e=>{if(e.target.tagName==='BUTTON')show(e.target.textContent)}
+function filter(){
+ const scope=$('scope').value,state=$('state').value,q=$('query').value.trim().toUpperCase()
+ hits=rows.filter(scopes[scope][1]).filter(r=>!state||(state==='已有拆字'?r.split:state==='未建档'?!r.split:r.state===state))
+ if(q){
+ const exact=r=>r.c===q||r.modern===q
+ hits=hits.filter(r=>exact(r)||r.g?.includes(q)||r.parts?.includes(q)||r.ids?.includes(q)||r.forms?.includes(q)||'U+'+r.c.codePointAt(0).toString(16).toUpperCase()===q).sort((a,b)=>Number(exact(b))-Number(exact(a)))
+ }
+ document.querySelectorAll('[data-key]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.key===scope))
+ page=0;draw()
+}
+function pick(k){$('scope').value=k;$('state').value='';$('query').value='';filter()}
+function openTab(){
+ mode=['common','expand','all'].includes(location.hash.slice(1))?location.hash.slice(1):'start'
+ for(const id of ['start','common','expand','all'])$(id).hidden=id!==mode
+ $('lookup').hidden=mode==='start'
+ document.querySelectorAll('nav a').forEach(a=>{if(a.hash==='#'+mode)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})
+ if(mode!=='start'){
+ $('scope').innerHTML=Object.entries(scopes).filter(([k])=>(['common','added','draft','queue'].includes(k)?'common':['expand','more','hasHead','noHead','made3','rep3','photo3','amb'].includes(k)?'expand':'all')===mode).map(([k,[name,test]])=>'<option value="'+k+'">'+name+' · '+fmt(rows.filter(test).length)+'</option>').join('')
+ pick(mode)
+ }
+ window.scrollTo(0,0)
+}
+document.querySelectorAll('[data-key]').forEach(b=>b.onclick=()=>pick(b.dataset.key))
+$('clear').onclick=()=>pick(mode)
+$('state').onchange=$('scope').onchange=$('query').oninput=filter
+$('prev').onclick=()=>{page--;draw();$('scope').scrollIntoView()}
+$('next').onclick=()=>{page++;draw();$('scope').scrollIntoView()}
+window.onhashchange=openTab
+openTab()
+</script></html>

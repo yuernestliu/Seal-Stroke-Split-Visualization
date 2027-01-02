@@ -73,17 +73,25 @@ class Page:
         """数据.js 变了就重读：{字: (部件, 每段归谁, 字形编号, 来源, 共几段)}。段是原图骨架在交叉处切开的一小截，页面上的一笔可能是好几段。"""
         p = self.dir / '数据.js'
         with self.lock:
-            m = p.stat().st_mtime
+            extra = self.files.get('/分层数据.js')
+            m = (p.stat().st_mtime_ns, extra.stat().st_mtime_ns if extra else 0)
             if m != self.stamp:
                 try:
                     t = p.read_text(encoding='utf-8')
                     rows = json.loads(t[t.index('{'):t.rindex(';')])['chars']
+                    more = []
+                    if extra:
+                        layered = extra.read_text(encoding='utf-8')
+                        more = json.loads(layered[layered.index('{'):layered.rindex(';')])['archive']
                 except ValueError:                          # 正好在写：先用旧的
                     if self.now:
                         return self.now
                     raise
                 bits = lambda r: ''.join(r[9][ord(x) - 35] for x in r[17]) if r[9] and len(r) > 17 and r[17] else r[9]
                 self.now = {r[0]: ([rows[k][0] if isinstance(k, int) else k for k in r[8]], bits(r), r[14], r[15], len(r[17] if len(r) > 17 and r[17] else r[9])) for r in rows}
+                # 只有骨架的图仍可报错，原始笔段的顺序与分层数据保持一致。
+                for c, gid, lines, _, _ in more:
+                    self.now.setdefault(c, ([], '', gid, 5, lines.count('!') + 1))
                 self.names = set(self.now) | {x for v in self.now.values() for x in v[0]}
                 self.stamp = m
             return self.now

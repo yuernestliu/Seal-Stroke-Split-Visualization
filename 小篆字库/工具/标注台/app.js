@@ -89,7 +89,7 @@
     $('#me').value = localStorage.getItem('xz-me') || '';
     $('#me').addEventListener('change', () => { localStorage.setItem('xz-me', me()); applyFilter(); updateApprove(); });
     const [d, fits] = await Promise.all([api('/api/init'), api('/api/fits').catch(() => ({}))]);
-    Object.assign(S, { meta: d.meta, comps: d.components, usage: d.usage, fits, statuses: d.statuses, statusZh: d.statusZh, roles: d.roles, kinds: d.kinds });
+    Object.assign(S, { refs: d.refs, meta: d.meta, comps: d.components, usage: d.usage, fits, statuses: d.statuses, statusZh: d.statusZh, roles: d.roles, kinds: d.kinds });
     S.catalog = d.catalog.map(([glyph, char, source, bu, w, h, rank]) => ({ glyph, char, source, bu, w, h, rank: rank === '' ? null : +rank }));
     for (const r of S.catalog) S.byId.set(r.glyph, r);
     for (const s of S.statuses) {
@@ -103,8 +103,11 @@
     for (const k of S.kinds) { el('option', { value: k, text: KIND_ZH[k] }, $('#cKind')); el('option', { value: k, text: KIND_ZH[k] }, $('#exKind')); }
     const saved = JSON.parse(localStorage.getItem('xz-filters') || '{}');
     for (const [id, v] of Object.entries(saved)) { const e = $('#' + id); if (e) e.type === 'checkbox' ? (e.checked = v) : (e.value = v); }
+    $('#fRef').addEventListener('input', () => {
+      if ($('#fRef').value) $('#fHas').checked = false;
+    });
     refreshCompNames();
-    for (const id of ['q', 'fStatus', 'fBu', 'fHas', 'f500', 'fMine', 'fSort']) $('#' + id).addEventListener('input', () => { rememberFilters(); applyFilter(); });
+    for (const id of ['q', 'fStatus', 'fBu', 'fHas', 'fRef', 'f500', 'fMine', 'fSort']) $('#' + id).addEventListener('input', () => { rememberFilters(); applyFilter(); });
     for (const id of ['#cq', '#cKind', '#cStatus']) $(id).addEventListener('input', renderCompList);
     document.querySelectorAll('nav button').forEach(b => b.addEventListener('click', () => tab(b.dataset.tab)));
     $('#listToggle').addEventListener('click', () => toggleList());
@@ -117,7 +120,7 @@
   }
   function rememberFilters() {
     const o = {};
-    for (const id of ['fStatus', 'fBu', 'fHas', 'f500', 'fMine', 'fSort']) { const e = $('#' + id); o[id] = e.type === 'checkbox' ? e.checked : e.value; }
+    for (const id of ['fStatus', 'fBu', 'fHas', 'fRef', 'f500', 'fMine', 'fSort']) { const e = $('#' + id); o[id] = e.type === 'checkbox' ? e.checked : e.value; }
     localStorage.setItem('xz-filters', JSON.stringify(o));
   }
   function refreshCompNames() {
@@ -140,7 +143,10 @@
   function applyFilter() {
     const q = $('#q').value.trim(), st = $('#fStatus').value, bu = $('#fBu').value, sort = $('#fSort').value;
     const has = $('#fHas').checked, only500 = $('#f500').checked, mine = $('#fMine').checked, who = me();
+    const ref = $('#fRef').value;
     S.filtered = S.catalog.filter(r => {
+      const info = S.refs[r.glyph];
+      if (ref && (!info || !(ref === 'all' || ref === info[0] || ref === 'check' && info[1] || ref === 'gap' && info[2]))) return false;
       const m = S.meta[r.glyph];
       if (q && !(r.char.includes(q) || r.glyph.includes(q))) return false;
       if (has && !m) return false;
@@ -169,6 +175,8 @@
     const id = el('span', { class: 'id' }, li);
     el('b', { text: r.glyph + (r.rank ? `　常用 #${r.rank}` : '') }, id);
     id.append(r.bu ? r.bu + '部' : r.source);
+    const flag = S.refs[r.glyph];
+    if (flag) id.append(' · ' + (flag[1] ? '笔段待核' : flag[0]));
     if (f) el('span', { class: 'dev ' + fitClass.dev(f[0]), title: `偏差 ${f[0]} · 覆盖 ${Math.round(f[1] * 100)}%`, text: f[0].toFixed(2) }, li);
     el('span', { class: 'badge s-' + (m ? m[0] : 'none'), text: m ? S.statusZh[m[0]] : '未拆' }, li);
     return li;
@@ -207,6 +215,9 @@
     try { d = await api('/api/glyph?id=' + encodeURIComponent(g)); } catch (e) { say(e.message, true); return; }
     S.cur = g; S.skel = d.skeleton; S.shuowen = d.shuowen; S.sel = -1; S.undo = []; S.redo = [];
     S.rec = d.chai || d.draft;
+    S.ref = d.reference;
+    S.picked = new Set();
+    renderReference();
     S.isNew = !d.chai;
     S.saved = snap();
     history.replaceState(null, '', '#' + encodeURIComponent(g));
@@ -216,6 +227,48 @@
     $('#glyphId').textContent = `${g}　${r.source}${r.bu ? '‧' + r.bu + '部' : ''}　${r.w}×${r.h} 像素` + (S.isNew ? '　新建：按《说文》放了初始框' : '');
     $('#errors').textContent = '';
     renderSw(); renderMeta(); renderAll();
+  }
+  function renderReference() {
+    const r = S.ref;
+    $('#refPanel').hidden = !r;
+    if (!r) return;
+    const hasFit = r.strokes.some(s => s.fit);
+    $('#fitLabel').hidden = !hasFit;
+    const warnings = [...r.issues];
+    const far = r.strokes.filter(s => s.gap > 5);
+    if (far.length) warnings.push('标准化偏差较大 ' + far.map(s => s.sid).join('、'));
+    const info = $('#refInfo');
+    info.textContent = [r.source + ' · ' + r.strokes.length + ' 笔', '墨迹覆盖 ' + (r.cover * 100).toFixed(1) + '%', ...warnings].join('　');
+    info.classList.toggle('bad', !!warnings.length);
+    $('#refDetails').hidden = !$('#showRef').checked;
+    const buttons = $('#refButtons');
+    buttons.textContent = '';
+    r.strokes.forEach((s, i) => {
+      const b = el('button', { text: s.sid + (s.template ? ' · ' + s.template : hasFit ? ' · 待整理' : ''),
+        title: s.gap != null ? '与标准笔画最大距离 ' + s.gap + ' 像素' : s.sid,
+        'aria-pressed': String(S.picked.has(i)), style: 'border-bottom:3px solid ' + PALETTE[i % PALETTE.length] }, buttons);
+      b.onclick = () => {
+        if (S.picked.has(i)) S.picked.delete(i); else S.picked.add(i);
+        b.setAttribute('aria-pressed', String(S.picked.has(i)));
+        renderCanvas();
+      };
+    });
+  }
+  function useReference() {
+    const p = S.rec?.parts[S.sel];
+    if (!S.ref || S.ref.issues.length || !S.picked.size || !p || ['reviewed', 'done'].includes(S.rec.status)) return;
+    const strokes = [...S.picked].map(i => S.ref.strokes[i]);
+    const xy = strokes.flatMap(s => s.lines.flat());
+    const x = xy.map(q => q[0]), y = xy.map(q => q[1]), h = swOf()/2;
+    const [W,H] = S.rec.canvas;
+    checkpoint();
+    setBox(p, { x0: Math.max(0, Math.min(...x)-h), y0: Math.max(0, Math.min(...y)-h),
+      x1: Math.min(W, Math.max(...x)+h), y1: Math.min(H, Math.max(...y)+h),
+      fx: p.scaleX < 0, fy: p.scaleY < 0 }, W, H);
+    p.origin = 'manual';
+    (S.rec.history ||= []).push({ date: today(), by: me() || '未署名',
+      what: p.component + ' 放框参考 ' + S.cur + ' 标准库 #' + S.ref.id + ' ' + strokes.map(s => s.sid).join('、') });
+    S.picked.clear(); renderReference(); renderMeta(); touch(); renderAll();
   }
   function renderSw() {
     const box = $('#sw'); box.textContent = '';
@@ -311,6 +364,20 @@
           'stroke-linecap': 'round', 'stroke-linejoin': 'round', opacity: S.sel < 0 || i === S.sel ? 0.7 : 0.35, 'pointer-events': 'none' }, ov);
       });
     }
+    if (S.ref) {
+      const blocked = S.ref.issues.length || ['done', 'reviewed'].includes(S.rec.status);
+      $('#useRef').disabled = !!blocked || S.sel < 0 || !S.picked.size;
+      $('#useRef').textContent = blocked ? '仅供对照' : '按所选笔段放框' + (S.sel >= 0 ? ' · ' + S.rec.parts[S.sel].component : '');
+      const layer = el('g', { fill: 'none', 'pointer-events': 'none', 'stroke-linejoin': 'round', 'stroke-linecap': 'round' }, ov);
+      S.ref.strokes.forEach((s, i) => {
+        const opacity = !S.picked.size || S.picked.has(i) ? 1 : 0.16;
+        if ($('#showRef').checked) for (const line of s.lines) el('polyline', {
+          points: line.map(q => q.join(',')).join(' '), stroke: PALETTE[i % PALETTE.length],
+          'stroke-width': Math.max(0.6, sw * 0.42), opacity }, layer);
+        if ($('#showFit').checked && s.fit) el('polyline', { points: s.fit.map(q => q.join(',')).join(' '),
+          stroke: '#1b1b1b', 'stroke-width': 0.55, 'stroke-dasharray': '1.2 0.9', opacity }, layer);
+      });
+    }
     const unit = screenUnit(svg);
     if (!$('#showBox').checked) return;
     const order = S.rec.parts.map((_, i) => i).filter(i => i !== S.sel);
@@ -386,6 +453,10 @@
     if (window.ResizeObserver) { const ro = new ResizeObserver(() => renderCanvas()); ro.observe(svg.parentElement); }
     else addEventListener('resize', () => renderCanvas());
     for (const id of ['#opImg', '#showSkel', '#showComp', '#showBox']) $(id).addEventListener('input', renderCanvas);
+    $('#showRef').oninput = () => { renderReference(); renderCanvas(); };
+    $('#showFit').oninput = renderCanvas;
+    $('#clearRef').onclick = () => { S.picked.clear(); renderReference(); renderCanvas(); };
+    $('#useRef').onclick = useReference;
     document.addEventListener('keydown', onKey);
     $('#undo').addEventListener('click', () => restore(S.undo, S.redo));
     $('#redo').addEventListener('click', () => restore(S.redo, S.undo));

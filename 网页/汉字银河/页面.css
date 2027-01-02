@@ -24,7 +24,7 @@ svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width:
 #top, #tools { animation: rise 1.8s ease backwards .8s; }
 #hint, #scrub { animation: rise 1.8s ease backwards 3.4s; }
 @keyframes rise { from { opacity: 0; } }
-body.idle #top, body.idle #tools, body.idle #hint, body.idle #scrub { opacity: 0; transition-duration: 2.4s; }
+body.idle #hint, body.idle #scrub { opacity: 0; transition-duration: 2.4s; }
 body.idle #sky { cursor: none; }
 
 #top { position: fixed; top: max(16px, env(safe-area-inset-top, 0px)); left: max(26px, env(safe-area-inset-left, 0px)); z-index: 2; display: flex; align-items: center; pointer-events: none; }
@@ -242,3 +242,87 @@ body.booking #top > * { pointer-events: none; }
   #kin button { width: 48px; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before { transition: none !important; animation: none !important; } }
+
+/* 学习范围与本层字表 */
+#levelBox {display:flex;align-items:center;margin:0 10px 0 3px;position:relative}
+#levelBox:after{content:"⌄";position:absolute;right:10px;color:var(--gold);pointer-events:none;top:3px}
+#level,#pickFilter {appearance:none;background:#101522d9;color:var(--gold);border:1px solid #d7bb883f;border-radius:18px;font:14px/1.5 var(--serif);height:35px;padding:0 28px 0 13px;cursor:pointer}
+#level option,#pickFilter option{background:#0b101a}
+#browse,#readTools button {color:var(--soft);height:44px;padding:0 10px;letter-spacing:.1em;font-size:14px}
+#browse:hover,#readTools button:hover,#practice button:hover,#practice button[aria-pressed=true]{color:var(--gold)}
+#readTools {display:flex;position:fixed;bottom:15px;left:22px;z-index:2;gap:5px}
+body:is(.booking,.mending,.merging,.parting,.asking,.idle) #readTools,body:not(.reading) :is(#tryWord,#batch), #tryWord[hidden]{display:none}
+#practice{display:none}
+body.merging #practice{display:flex;flex-direction:column;position:fixed;top:73px;width:100%;z-index:2;align-items:center;pointer-events:none;gap:7px}
+#practice button{pointer-events:auto;color:var(--soft);font-size:14px;padding:5px 12px;border-radius:20px;min-height:32px}
+#practice .actions{display:flex;background:rgba(7,11,18,.86);border:1px solid var(--line);border-radius:24px;padding:3px}
+#practice button:is(:hover,[aria-pressed=true]),#choices button{background:#ffd9a014}
+#practice #count{position:static;font-size:13px;color:var(--mute);letter-spacing:.1em;line-height:1.45;pointer-events:auto}
+#exercise,#choices{display:flex;justify-content:center;align-items:center;color:var(--soft);font-size:14px;line-height:1.5;gap:6px;text-shadow:0 0 10px #05070c}
+#exercise strong,#exercise button,#choices button{color:var(--gold);font-weight:400}
+#exercise button{padding:0 7px;font-size:13px;border:1px solid var(--line);min-height:26px}
+#choices{max-width:90%;flex-wrap:wrap;max-height:20vh;overflow:auto;pointer-events:auto}
+#choices button{font-size:19px}
+body.merging #word p{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+#picker{background:linear-gradient(155deg,#131b29fa,#090d16fa);color:var(--ink);width:min(750px,94vw);max-height:88dvh;border:1px solid #d6cbb839;border-radius:17px;box-shadow:0 22px 100px #0009;padding:22px 26px}
+#picker[open]{display:flex;flex-direction:column;gap:14px}
+#picker::backdrop{background:#02060caa;backdrop-filter:blur(7px)}
+#picker header,#picker footer,.pickSearch{display:flex;align-items:center;justify-content:space-between;gap:14px}
+#picker header h2 {font:normal 21px/1.4 var(--serif);letter-spacing:.09em;margin:0;color:var(--gold)}
+#picker #dismiss{font-size:26px;width:34px;color:var(--soft)}
+#pickQ{min-width:0;flex:1;background:#03081288;padding:9px 15px;outline:none;border:1px solid var(--line);border-radius:8px;font-size:16px}
+#pickQ:focus{border-color:#ffd9a073}
+#pickFilter{appearance:auto;padding-right:8px;border-radius:8px;height:42px}
+#pickHelp button{color:var(--gold);padding:3px 6px;text-decoration:underline}
+#pickHelp,#picker footer{font-size:13px;color:var(--soft)}
+#pickList{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));overflow:auto;gap:8px;scrollbar-color:#485057 transparent}
+#pickList button {border:1px solid var(--line);border-radius:7px;padding:10px 0;display:grid;justify-items:center;gap:3px;font-size:17px}
+#pickList button:hover{background:#ffd9a00f;border-color:#ffd9a078}
+#pickList svg{width:36px;height:36px;stroke-width:.037;overflow:visible;color:var(--gold)}
+#pickList small{color:#b4b2ab;font-size:12px}
+#picker footer button{padding:6px;color:var(--gold)}
+#picker button:disabled{opacity:.35;cursor:default}
+body:has(#picker[open]) #top{opacity:1}
+@media(max-width:940px){
+#top h1{display:none}
+#top{left:8px}#levelBox{margin:0 3px 0 0}
+#level{font-size:13px;padding:0 22px 0 8px}
+#merge,#parts,#browse{padding:0 6px;letter-spacing:0}#qopen{width:34px}
+#top:has(.search.open) :is(#levelBox,#browse,#parts,#merge){display:none}
+#top .search.open #q{width:min(55vw,220px)}
+#readTools{left:10px;bottom:55px}#readTools button{font-size:13px;letter-spacing:0;padding:0 6px}
+body:not(.reading) #readTools{bottom:11px}
+body.reading #readTools {left:50%;transform:translateX(-50%);bottom:57px;white-space:nowrap}
+body.reading #readTools button{height:30px}
+body.reading #note.on{bottom:90px}
+#pickList{grid-template-columns:repeat(4,minmax(0,1fr))}
+#picker{padding:15px;gap:9px}
+#picker header h2{font-size:16px;letter-spacing:0;text-wrap:balance}
+}
+@media(max-width:760px){
+body.merging #practice{top:54px;gap:4px}
+#practice .actions button{font-size:13px;padding:4px 9px}
+#exercise,#practice #count{font-size:12px;letter-spacing:0}
+#tools button{height:42px;width:33px}
+#pickList{grid-template-columns:repeat(3,minmax(0,1fr))}
+body.reading #kin {bottom:100px}
+}
+@media(max-width:420px){
+#level{font-size:12px;padding:0 17px 0 6px}#levelBox:after{right:6px}
+#top{left:6px}#merge,#parts,#browse{font-size:13px;padding:0 5px}
+#qopen{width:29px}#tools button{width:29px}
+}
+@media(max-width:355px){#level{width:107px}#top #browse,#top #merge,#top #parts{padding:0 3px}#tools{right:2px}#practice .actions button{padding:4px 6px}}
+@media(max-height:620px){body.merging #practice{top:48px;gap:2px}#practice #count{display:none}body.merging #word{display:none}}
+#original{display:none}
+body.reading.single:not(.booking,.mending,.asking) #word.on #original:not([hidden]){display:inline-block;color:var(--gold);font-size:14px;pointer-events:auto;padding:5px 0;text-shadow:0 0 8px var(--bg)}
+#original:hover{text-decoration:underline}
+#entry{color:var(--ink);width:min(92vw,470px);padding:22px 26px;border:1px solid var(--line);background:#0e1420;border-radius:16px}
+#entry::backdrop{background:#02060caa;backdrop-filter:blur(7px)}
+#entry header{display:flex;align-items:center;justify-content:space-between;color:var(--gold)}
+#entry h2{font:normal 21px/1.5 var(--serif);margin:0}
+#entry button{width:34px;font-size:24px}
+#entry p{font-size:18px;line-height:1.95;margin:16px 0}
+#entry small{font-size:13px;color:var(--soft)}
+
+#book:not(.on){pointer-events:none}

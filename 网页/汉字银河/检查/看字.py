@@ -30,7 +30,7 @@ def pick(name, which):
 
 
 def main(out, what, *rest):
-    d = json.load(open(os.path.join(PAGE, '字形.json'), encoding='utf-8')); parts = json.load(open(os.path.join(PAGE, '拆分.json'), encoding='utf-8'))['parts']; zf = zipfile.ZipFile(os.path.join(LIB, '0-字库', '原始字形.zip'))
+    d = json.load(open(os.path.join(PAGE, '字形.json'), encoding='utf-8')); parts = json.load(open(os.path.join(PAGE, '拆分.json'), encoding='utf-8'))['parts']; zf = zipfile.ZipFile(os.path.join(LIB, '0-字库-[冻结]', '原始字形.zip'))
     by = {}
     if what.endswith('.txt'):
         for n, r in pick(what, rest[0]): by.setdefault(r[1], []).append((n, r))

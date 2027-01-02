@@ -21,7 +21,7 @@ from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-D_LIB = ROOT / '0-字库'
+D_LIB = ROOT / '0-字库-[冻结]'
 F_IMG = D_LIB / '原始字形.zip'      # 原图打包在一个 zip 里，成员名是「代号.png」
 F_CATALOG = D_LIB / '目录.csv'
 D_SW = ROOT / '1-说文'
@@ -30,7 +30,7 @@ F_SW_FIX = D_SW / '勘误.csv'
 F_SKEL = ROOT / '2-字形' / '骨架图.jsonl.gz'
 D_COMP = ROOT / '4-部件'
 D_CHAI = ROOT / '5-拆字'
-D_ANA = ROOT / '6-分析'
+D_ANA = ROOT / '6-分析-[自动]'
 
 STATUS = ['auto', 'draft', 'done', 'reviewed']
 STATUS_ZH = {'auto': '自动', 'draft': '草稿', 'done': '待复核', 'reviewed': '已复核'}
@@ -147,6 +147,8 @@ def read_image(glyph):
 def read_ref(rel):
     """按仓库里的相对路径读文件；路径可以穿过 zip，如 2-字形/处理批次/current-167.zip/S06592/outline.svg。"""
     rel = str(rel).replace('\\', '/')
+    if rel.startswith('0-字库/'):
+        rel = D_LIB.name + rel[len('0-字库'):]
     if '.zip/' in rel:
         z, member = rel.split('.zip/', 1)
         return read_zip(ROOT / (z + '.zip'), member)
@@ -154,7 +156,7 @@ def read_ref(rel):
 
 
 def load_catalog():
-    """0-字库/目录.csv → {字形代号: 行}。"""
+    """0-字库-[冻结]/目录.csv → {字形代号: 行}。"""
     with open(F_CATALOG, encoding='utf-8') as fh:
         return {r['glyph']: r for r in csv.DictReader(fh)}
 
@@ -491,7 +493,7 @@ def check_component(name, c, catalog=None, skeletons=None):
                 break
         src = f.get('source') or {}
         if catalog is not None and src.get('glyph') and src['glyph'] not in catalog:
-            E.append(f'{fid}：来源字形 {src["glyph"]} 不在 0-字库/目录.csv')
+            E.append(f'{fid}：来源字形 {src["glyph"]} 不在 0-字库-[冻结]/目录.csv')
         if skeletons is not None and src.get('glyph') in skeletons:
             n = len(skeletons[src['glyph']]['edges'])
             if any(not (0 <= e < n) for e in src.get('edges', [])):
@@ -507,7 +509,7 @@ def check_chaizi(stem, r, catalog, forms):
         E.append(f'glyph 字段「{g}」与文件名不一致')
     row = catalog.get(g)
     if row is None:
-        E.append(f'字形 {g} 不在 0-字库/目录.csv')
+        E.append(f'字形 {g} 不在 0-字库-[冻结]/目录.csv')
     elif r.get('char') != row['char']:
         E.append(f'char「{r.get("char")}」与目录里的「{row["char"]}」不一致')
     cv = r.get('canvas')

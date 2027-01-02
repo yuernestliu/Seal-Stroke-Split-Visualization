@@ -11,21 +11,21 @@
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; };
   const line = (x0, y0, x1, y1, color, w) => { const e = document.createElementNS(NS, 'line'); for (const [k, v] of Object.entries({ x1: x0, y1: y0, x2: x1, y2: y1, stroke: color, 'stroke-width': w || 0.8 })) e.setAttribute(k, v); return e; };
 
-  function Book({ el: root, U, info, find, svg, known, totals, act, onOpen }) {
+  function Book({ el: root, U, info, find, svg, study, known, totals, act, onOpen }) {
     const nav = root.querySelector('nav'), page = root.querySelector('.page'), all = [...root.querySelectorAll('article')], at = c => find(c).list[0]; let on = false, now = all[0].dataset.page, ready = new Set();
 
     for (const a of all) { const b = el('button', '', a.dataset.page); b.addEventListener('click', () => turn(a.dataset.page)); b.dataset.to = a.dataset.page; nav.append(b); }
     root.addEventListener('click', e => {
-      const b = e.target.closest('[data-do], [data-open], [data-page-to]'); if (!b) { if (e.target === root) shut(); return; }
-      if (b.dataset.do) act[b.dataset.do](); else if (b.dataset.open) act.open(b.dataset.open); else turn(b.dataset.pageTo);
+      const b = e.target.closest('[data-do], [data-open], [data-page-to], [data-level]'); if (!b) { if (e.target === root) shut(); return; }
+      if(b.dataset.level!==undefined)act.level(+b.dataset.level); else if (b.dataset.do) act[b.dataset.do](); else if (b.dataset.open) act.open(b.dataset.open); else turn(b.dataset.pageTo);
     });
     for (const a of root.querySelectorAll('a[data-open]')) { a.tabIndex = 0; a.setAttribute('role', 'button'); a.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); a.click(); } }); }
 
     // ------------------------------------------------------------ 数
     const deep = {}, layers = i => deep[i] ?? (deep[i] = 0, deep[i] = info(i).kids.length ? 1 + Math.max(...info(i).kids.map(k => (typeof k === 'number' ? layers(k) : 0))) : 0);
     const NUM = {
-      字: () => U.chars.length, 构件: () => U.table.reduce((n, g) => n + g[1].length, 0), 认得: n => known(+n), 会拆: () => U.chars.filter(r => r[8].length).length,
-      一层: () => U.chars.filter((_, i) => layers(i) === 1).length, 两层: () => U.chars.filter((_, i) => layers(i) === 2).length, 层数: c => '零一二三四五六七八九'[layers(at(c))], 故事: () => U.chars.filter(r => r[11]).length, 日期: () => U.built,
+      本层:()=>study.ids.length, 前百:()=>Math.min(100,study.groups.reduce((n,g)=>n+g[1].length,0)), 本层构件:()=>study.groups.reduce((n,g)=>n+g[1].length,0), 字: () => U.chars.length, 构件: () => U.table.reduce((n, g) => n + g[1].length, 0), 认得: n => known(+n), 会拆: () => study.drills.length,
+      一层: () => study.drills.filter(i => layers(i) === 1).length, 两层: () => study.drills.filter(i => layers(i) === 2).length, 层数: c => '零一二三四五六七八九'[layers(at(c))], 故事: () => study.ids.filter(i => info(i).story).length, 日期: () => U.built,
     };
     const fill = a => { for (const b of a.querySelectorAll('[data-n]')) { const k = b.dataset.n, v = NUM[k] ? NUM[k](b.dataset.of) : U.stats[k]; b.textContent = v; } };
 
@@ -77,7 +77,7 @@
     // ------------------------------------------------------------ 翻页
     function turn(name, quiet) {
       const a = all.find(x => x.dataset.page === name) || all[0]; now = a.dataset.page; for (const x of all) x.hidden = x !== a; for (const b of nav.children) { if (b.dataset.to === now) { b.setAttribute('aria-current', 'page'); if (b.scrollIntoView) b.scrollIntoView({ block: 'nearest', inline: 'center' }); } else b.removeAttribute('aria-current'); }
-      if (!ready.has(now)) { ready.add(now); fill(a); for (const f of a.querySelectorAll('figure[data-fig]')) FIG[f.dataset.fig](f); }
+      fill(a); if (!ready.has(now)) { ready.add(now); for (const f of a.querySelectorAll('figure[data-fig]')) FIG[f.dataset.fig](f); }
       const t = a.querySelector('[data-total]'); if (t) { t.textContent = ''; totals().then(r => { if (r && r.人) t.textContent = `到现在，${r.人} 个人看过 ${r.字} 个字，提了 ${r.改} 条改法。`; }); }
       page.scrollTop = 0; if (on && !quiet) onOpen(true, now);
     }

@@ -200,3 +200,9 @@ dialog .actions .primary { flex: none; }
 @media (prefers-reduced-motion: no-preference) {
   aside.list { transition: transform .18s ease-out; }
 }
+
+#refPanel { padding: 6px 10px; border: 1px solid var(--line); border-radius: 6px; background: var(--side); max-height: 32%; overflow: auto; }
+#refPanel [hidden] { display: none; }
+#refPanel .row { flex-wrap: wrap; margin: 2px 0; }
+#refButtons button { padding: 3px 7px; font-size: 13px; }
+#refButtons button[aria-pressed=true] { background: var(--ink); color: var(--bg); }

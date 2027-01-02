@@ -9,3 +9,6 @@ research/拆笔画修改/拆笔画_修改/outputs/
 node_modules/
 _site/
 _site-display/
+
+# 本地意见箱的管理密钥、盐和投稿人联系方式
+/网页/意见箱/意见/

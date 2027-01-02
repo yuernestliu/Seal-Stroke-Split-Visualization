@@ -49,7 +49,7 @@ def main():
             errors.append((p, f'部件「{name}」的文件名应为 {X.comp_code(name)}.json'))
     for p in sorted(X.D_CHAI.iterdir()):
         if p.name != 'README.md' and (p.suffix != '.json' or p.stem not in catalog):
-            errors.append((p, '5-拆字 里只放「字形代号.json」（如 S13118.json），代号要在 0-字库/目录.csv 里'))
+            errors.append((p, '5-拆字 里只放「字形代号.json」（如 S13118.json），代号要在 0-字库-[冻结]/目录.csv 里'))
     seen_ids = {}
     for name, c in comps.items():
         path = X.comp_path(name)

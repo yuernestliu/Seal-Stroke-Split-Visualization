@@ -6,7 +6,7 @@
   python 工具/查.py U+516C        这个部件代号是哪个部件
   python 工具/查.py 松 柏 公       一次查几个
 
-字形代号：說文来源 S+原编号，小篆来源 X+原编号（原图原来的文件名记在 0-字库/目录.csv 的 original 列）。
+字形代号：說文来源 S+原编号，小篆来源 X+原编号（原图原来的文件名记在 0-字库-[冻结]/目录.csv 的 original 列）。
 部件代号：部件名的 Unicode 码位。
 """
 import sys
@@ -28,7 +28,7 @@ def show_glyph(r):
     where = f"{r['source']}‧{r['bu']}部" if r['bu'] else r['source']
     chai = X.chai_path(g)
     print(f"  字形 {g}  {r['char']}  {where}  {r['width']}×{r['height']}  原名 {r['original']}")
-    print(f"       原图 0-字库/原始字形.zip 里的 {g}.png；拆字 {rel(chai) if chai.exists() else '（还没有）'}")
+    print(f"       原图 0-字库-[冻结]/原始字形.zip 里的 {g}.png；拆字 {rel(chai) if chai.exists() else '（还没有）'}")
 
 
 def show_comp(name):

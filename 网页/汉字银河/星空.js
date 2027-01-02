@@ -82,6 +82,8 @@
       }
     }
 
+    const allNodes = nodes, original = nodes.map(n => [n.x,n.y,n.d]), bounds = {...ext}, allZones = zones;
+    let classic = false;
     const galaxy = window.Galaxy(canvas, { seeds: nodes.map(n => ({ x: n.hx, y: n.hy, w: 0.62 })), river: [len, tilt, bend] });
     canvas = galaxy.canvas || canvas;
     let shown = [], marked = null, MK = 0, glowing = false, GW = 0, hush = 0, hushTo = 0;      // 眼前写成了字的星；悬停时点亮的一群
@@ -92,7 +94,7 @@
     let flight = null, zooming = null, glide = null;
     const sx = x => (x - cam.x) * cam.k + vc.x, sy = y => (y - cam.y) * cam.k + vc.y;
     function fitCam() {
-      const v = view(), foot = v.h > v.w ? 84 : 40;         // 下面给说明文字留一点地方
+      if(classic)return {x:0,y:0,k:1}; const v = view(), foot = v.h > v.w ? 84 : 40;         // 下面给说明文字留一点地方
       return { x: (ext.x0 + ext.x1) / 2, y: (ext.y0 + ext.y1) / 2, k: Math.min(v.w / (ext.x1 - ext.x0), (v.h - foot * 2) / (ext.y1 - ext.y0)) * (v.h > v.w ? 0.86 : 0.925) };
     }
     function fly(to, D = 1200, out) {
@@ -106,7 +108,7 @@
       dpr = Math.min(window.devicePixelRatio || 1, 2);
       ink.width = Math.round(cw * dpr); ink.height = Math.round(ch * dpr);
       galaxy.resize(cw, ch);
-      const was = k0; k0 = fitCam().k;
+      if(classic) arrange24(); const was = k0; k0 = fitCam().k;
       if (first) { vc.x = v.cx; vc.y = v.cy; } else if (Math.abs(cam.k / was - 1) < 0.02) { flight = null; Object.assign(cam, fitCam()); }   // 看着全图时，窗口变了也保持全图
       wake();
     }
@@ -114,7 +116,7 @@
     /* 一颗星亮起来，把自己写成一个小篆字，再变回星。u 是沿河的位置（0 上游 – 1 下游），返回选中的星。 */
     let recent = [];
     function glint(u, strength = 1) {
-      if (RM.matches || front() || document.hidden || !cw || cam.k > k0 * 2.4 || age < 5) return null;
+      if (classic || RM.matches || front() || document.hidden || !cw || cam.k > k0 * 2.4 || age < 5) return null;
       const v = view(), m = Math.min(80, v.w * 0.12), busy = nodes.filter(n => n.g);
       if (busy.length > 5) return null;
       let best = null, bs = Infinity;
@@ -263,7 +265,7 @@
 
         const dark = F > 0.01 ? 1 - F * 0.86 * (1 - smooth(0.7, 1.7, Math.hypot(x - W / 2, (y - H / 2) * 0.9) / (Math.min(W, H) * 0.5))) : 1, tie = quest ? (n.lit ? 1 : 0.42) : 1;   // 场景后面的星更暗；玩合字时，还没合出来的字先暗着
         let fade = dim * dark * tie; const wide = n.d * k, room = Math.min(n.nn, 24) * k;
-        const label = Math.max(smooth(gap * 0.94, gap * 1.12, wide), marked && marked.why === '构' ? n.mk : 0) * (n.g ? 0 : 1);     // 周围空出的地方够写一个字，才化成字
+        const label = classic ? 1 : Math.max(smooth(gap * 0.94, gap * 1.12, wide), marked && marked.why === '构' ? n.mk : 0) * (n.g ? 0 : 1);     // 周围空出的地方够写一个字，才化成字
         if (MK > 0.01) { fade *= lerp(1, n.mk > 0.5 ? 1 : 0.42, MK); I = I * (1 + 1.4 * n.mk) + (0.75 + 0.5 * tw) * n.mk; halo = Math.max(halo, 11 * n.mk); spike = Math.max(spike, 0.12 * n.mk); }
         if (GW > 0.01) { fade = lerp(fade * lerp(1, 0.5, GW), 0.42, n.gw * GW); I = I * (1 + 0.5 * n.gw) + 0.42 * tw * n.gw; halo = Math.max(halo, 7 * n.gw); }
         if (n === hoverNode && F < 0.5) { I = Math.max(I * 1.8, 2.2); halo = Math.max(halo, 15); spike = Math.max(spike, 0.32); L = Math.max(L, 20); }
@@ -277,12 +279,12 @@
         // 字：周围写得下时，星就化成小篆。远处的粗，近处的细
         if (label > 0.02 && start > 2.4 && F < 0.98) {
           const show = label * (1 - F) * smooth(2.4, 4.4, start), hot = n === hoverNode, tone = n.gold || quest && n.lit ? GOLD : INK;
-          const s = Math.min(116, clamp(wide * 0.62, gap * 0.6, Math.max(gap * 0.84, room * 0.8))) * (n.mk > 0.5 && marked && marked.why === '构' ? 1.12 : 1);
+          const s = classic ? clamp(wide*.46,16,86) : Math.min(116, clamp(wide * 0.62, gap * 0.6, Math.max(gap * 0.84, room * 0.8))) * (n.mk > 0.5 && marked && marked.why === '构' ? 1.12 : 1);
           n.s = s; shown.push(n);
           shade(x, y, s * lerp(0.95, 1.1, far), lerp(0.4, 0.62, far) * show);
           write(glyph(n, s > 80), x, y, s, s, (hot ? 1.8 : lerp(n.gold ? 0.82 : 0.74, n.gold ? 1.25 : 1.1, far)) * show * lerp(1, n.mk > 0.5 || hot ? 1.25 : 0.5, MK), 1, tone, null, thick);
-          const say = Math.max(smooth(34, 44, s) * smooth(1.9, 2.8, r), hot ? 1 : 0, marked && marked.why === '构' ? n.mk : 0);
-          if (say > 0.02) texts.push([n.label, x, y + s * 0.5 + 12, clamp(s * 0.2, 11.5, 16), 0.58 * show * say, null, true]);
+          const say = classic ? 1 : Math.max(smooth(34, 44, s) * smooth(1.9, 2.8, r), hot ? 1 : 0, marked && marked.why === '构' ? n.mk : 0);
+          if (say > 0.02) texts.push([n.label, x, y + s * 0.5 + (classic?9:12), clamp(s * 0.2, 11.5, 16), 0.58 * show * say, null, true]);
         }
       }
       const where = (1 - smooth(1.3, 2.1, r)) * (1 - F) * (1 - hush) * smooth(4.5, 7, start) * (1 - 0.6 * MK);      // 河的九段各是什么：全图时淡淡写在河边
@@ -375,6 +377,34 @@
 
     window.addEventListener('resize', resize);
     resize();
+    function arrange24() {
+      // 入门层每个字都有独立的位置，在全景就能读出字形。
+      const cols=cw<540?4:cw<970?6:8, lines=24/cols;
+      const dx=Math.min(142,(cw-40)/cols), dy=Math.min(150,(ch-196)/lines);
+      for(const [j,n] of nodes.entries()){
+        const row=Math.floor(j/cols), col=j%cols;
+        n.hx=n.x=(col-(cols-1)/2)*dx;
+        n.hy=n.y=(row-(lines-1)/2)*dy;
+        n.d=Math.min(dx,dy); n.nn=n.d;
+      }
+      Object.assign(ext,{x0:-cw*.45,x1:cw*.45,y0:-ch*.35,y1:ch*.35});
+    }
+    function select(ids, initial=false) {
+      for (const n of nodes) {
+        const [x,y,d]=original[n.i]; n.x=n.hx=x; n.y=n.hy=y; n.d=d;
+        n.nn=n.originalNN??n.nn; n.g=null; n.mk=n.gw=n.lit=n.s=0; n.px=-1e5;
+      }
+      nodes=ids.map(i=>allNodes[i]); classic=ids.length===24;
+      for(const n of nodes) n.originalNN??=n.nn;
+      zones=classic?[]:allZones;
+      Object.assign(ext,bounds);
+      if(classic) arrange24();
+      else if(nodes.length<3000) for(const n of nodes) n.d=Math.min(n.d*(nodes.length===500?2.3:1.35),185);
+      hoverNode=marked=grip=glide=zooming=kept=null; recent=[]; MK=GW=0; glowing=false;
+      const target=fitCam(); k0=target.k;
+      if(!initial || classic) {flight=null;age=99;Object.assign(cam,target);}
+      wake();
+    }
     const home = fitCam();
     Object.assign(cam, home);
     if (intro && !RM.matches) { cam.k = home.k * 1.28; fly(home, 6000, true); } else age = 99;
@@ -383,7 +413,7 @@
     // 飞近一颗星，但不放得太大，免得背景乱
     function near(n) { fly({ x: n.hx, y: n.hy, k: clamp(cam.k, k0 * 1.25, k0 * 4) }, 1500); }
     return {
-      near, wake, glint, keep() { kept = { x: cam.x, y: cam.y, k: cam.k }; }, back() { fly(kept || fitCam()); }, inset(v) { lend = v; wake(); }, pen: PEN, box, fit: () => fly(fitCam()), zoom: f => zoomAt(vc.x, vc.y, f),
+      select, near, wake, glint, keep() { kept = { x: cam.x, y: cam.y, k: cam.k }; }, back() { fly(kept || fitCam()); }, inset(v) { lend = v; wake(); }, pen: PEN, box, fit: () => fly(fitCam()), zoom: f => zoomAt(vc.x, vc.y, f),
       level(t) {
         const top = Math.log(TUNE.near), v = zooming ? zooming.k : flight ? flight.to.k : cam.k;
         if (t === undefined) return clamp(Math.log(v / k0) / top, 0, 1);
@@ -393,7 +423,7 @@
       glow(f) { glowing = !!f; if (f) for (const n of nodes) n.want = !!f(n); wake(); }, quiet(on) { hushTo = on ? 1 : 0; wake(); },
       where: n => ({ x: sx(n.hx), y: sy(n.hy) }), size: () => ({ w: cw, h: ch }),
       lit(n, at) { n.lit = at ? clock : 0.001; wake(); }, quest(on) { quest = on; hoverNode = null; wake(); },
-      state: () => ({ r: cam.k / k0, F, segs: ng, stars: ns, texts: texts.map(x => x[0]).slice(0, 40), shown: shown.map(n => n.label), glints: nodes.filter(n => n.g).map(n => n.label), quality: galaxy.quality }),
+      state: () => ({ layerSize:nodes.length, r: cam.k / k0, F, segs: ng, stars: ns, texts: texts.map(x => x[0]).slice(0, 40), shown: shown.map(n => n.label), glints: nodes.filter(n => n.g).map(n => n.label), quality: galaxy.quality }),
     };
   }
 

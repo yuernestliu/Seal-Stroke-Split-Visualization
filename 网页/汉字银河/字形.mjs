@@ -299,7 +299,7 @@ function part(g, [u, v]) {
 }
 function* skeletons(cs) {                                    // 逐行读，内存只留用得到的字
   const need = new Set(cs), lend = {}; for (const c of cs) if (借形[c]) (lend[借形[c][0]] ||= []).push(c);
-  const ids = new Map([...cs.filter(c => !借形[c]), ...Object.keys(lend)].map(c => [plan.glyph[c], c])), zip = openZip(path.join(LIB, '0-字库', '原始字形.zip')), b = zlib.gunzipSync(fs.readFileSync(path.join(LIB, '2-字形', '骨架图.jsonl.gz')));
+  const ids = new Map([...cs.filter(c => !借形[c]), ...Object.keys(lend)].map(c => [plan.glyph[c], c])), zip = openZip(path.join(LIB, '0-字库-[冻结]', '原始字形.zip')), b = zlib.gunzipSync(fs.readFileSync(path.join(LIB, '2-字形', '骨架图.jsonl.gz')));
   for (let p = 0, e; p < b.length; p = e + 1) {
     e = b.indexOf(10, p); if (e < 0) e = b.length;
     const c = ids.get(b.toString('latin1', p + 12, p + 18)); if (!c) continue;

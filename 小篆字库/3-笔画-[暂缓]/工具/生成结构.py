@@ -48,6 +48,9 @@ def safe(relative):
         raise ValueError("Path outside permitted scope")
     result = ROOT
     for part in path.parts:
+        # 保留旧记录中的相对引用，只在读取或写入时转换目录名。
+        if result == ROOT:
+            part = {"0-字库": "0-字库-[冻结]", "3-笔画": "3-笔画-[暂缓]"}.get(part, part)
         result /= part
         if result.is_symlink():
             raise ValueError("Symbolic link outside permitted scope")
